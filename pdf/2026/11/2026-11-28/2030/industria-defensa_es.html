@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>INDUSTRIA DE DEFENSA — sábado, 28 de noviembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">INDUSTRIA DE DEFENSA</h1>
+      <p class="list-date">sábado, 28 de noviembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Sección:</strong> Industria de Defensa / Defence Industry</li>
+<li><strong>Periodo cubierto:</strong> desde las 13:00 aprox. hasta las 19:05 aprox. del sábado 28 de noviembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.</li>
+<li><strong>Elaborado a partir de:</strong> los informes de sección de CEAFE, las publicaciones de @F_CEAFE (ninguna nueva en el periodo) y el archivo de CEAFE en X.</li>
+</ul>
+<h2 id="s1">Francia amplía su pacto industrial de drones a los sistemas antidrón; se informa de la entrega de los primeros interceptores de Harmattan AI</h2>
+<p>El Ministerio de las Fuerzas Armadas francés ha extendido su pacto de drones aéreos a la lucha antidrón (C-UAS). Es un marco que reúne a la DGA, las asociaciones industriales y los fabricantes con los usuarios militares para acortar el plazo entre la necesidad y la entrada en servicio. Se anunció la última semana de noviembre y durará hasta el final del verano de 2027. Coincide con la entrega, según se informa, de los primeros drones interceptores Gobi Zephyr de la empresa francesa Harmattan AI.
+<strong>Valoración (positiva):</strong> una vía rápida europea (nacional) para una defensa aérea de bajo coste frente a los drones. Si se suma al impulso de la EDA a las compras conjuntas (edición de las 14:30), podría convertirse en un mercado europeo y no solo francés.
+Fuente: <a href="https://defencematters.eu/france-counter-drone-industrial-pact-military-procurement/">https://defencematters.eu/france-counter-drone-industrial-pact-military-procurement/</a></p>
+<h2 id="s2">Alemania fabricará el dron de reconocimiento ucraniano «Babka»: empresa conjunta Wingcopter–Shadow Flytech</h2>
+<p>Según DW (28 nov), tras la reunión de Boris Pistorius con el ucraniano Yevhenii Khmara en Berlín, Alemania fabricará el dron de reconocimiento ucraniano «Babka». Alemania invierte unos 34 millones de euros. La alemana Wingcopter y la ucraniana Shadow Flytech han creado una empresa conjunta para ello, dentro de la «Alianza de Drones» UE–Ucrania lanzada en julio de 2026. Ucrania tiene además acuerdos bilaterales «Drone Deal» con Países Bajos, Noruega, Finlandia y los países bálticos, así como con Catar, Arabia Saudí y Emiratos.
+<strong>Valoración (positiva):</strong> diseño ucraniano probado en combate y capacidad industrial europea, dentro de un marco de la UE.
+Fuente: <a href="https://www.dw.com/en/ukraines-expertise-comes-in-handy-for-international-drone-alliances/a-80075472">https://www.dw.com/en/ukraines-expertise-comes-in-handy-for-international-drone-alliances/a-80075472</a></p>
+<h2 id="s3">Stark presenta el USV Vanta 24 para la seguridad marítima del Báltico y del Atlántico Norte</h2>
+<p>La empresa europea de tecnología de defensa Stark, de origen alemán, ha presentado el Vanta 24, un buque de superficie no tripulado de 24 metros. Está pensado contra amenazas asimétricas en el Báltico y para proteger la infraestructura submarina. Stark prevé construirlo en astilleros del Reino Unido y de otros países europeos, con un diseño modular para la producción en serie y mando y control reforzado con IA. Podrá operar junto a buques tripulados de la Royal Navy y de la OTAN o de forma autónoma (Naval News, 28 nov).
+<strong>Valoración (positiva):</strong> suministro europeo para la «marina híbrida» de la OTAN en el Báltico, tras los incidentes con cables y gasoductos entre octubre de 2023 y enero de 2026.
+Fuente: <a href="https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/">https://www.navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security/</a></p>
+<h2 id="s4">Polonia: Grupa WB incorpora una empresa espacial, WB SPACE, que trabajará con la ESA</h2>
+<p>Grupa WB anuncia la incorporación de WB SPACE, que desarrollará proyectos espaciales con instituciones nacionales y regionales, entre ellas la Agencia Espacial Europea, y alianzas con empresas europeas del New Space (según ZBiAM).
+<strong>Valoración (positiva):</strong> un grupo privado de defensa polaco entra en el espacio dentro del ecosistema de la ESA, lo que suma capacidad espacial soberana europea.
+Fuente: <a href="https://x.com/WBGroup_PL/status/2126646196462625264">https://x.com/WBGroup_PL/status/2126646196462625264</a></p>
+<h2 id="s5">Espacio: los aceleradores P160C del Ariane 6, «ningún país los construyó solo»</h2>
+<p>La ESA repasó el vuelo VA271 (24 nov; ya cubierto como lanzamiento). Fue el cuarto vuelo de un Ariane 64, con aceleradores basados en el P160C, cada uno con 14 t más de propergol que un P120C (156 t y 14,5 m de altura), lo que da hasta un 15 % más de prestaciones (unas 2 t más a órbita baja). La estructura es italiana, la tobera francesa y el encendedor noruego, y en el Ariane 6 trabajan 13 países. Fue el décimo vuelo y la décima inserción en órbita con éxito consecutiva, y el Ariane 6 ha puesto ya en órbita 136 satélites Amazon Leo. Por otra parte, el carguero Cygnus XL NG-25 de Northrop Grumman despegará mañana (29 nov) hacia la ISS a bordo de un Falcon 9 de SpaceX.
+<strong>Valoración:</strong> el lanzador europeo es un modelo de reparto industrial intraeuropeo, pero su principal cliente comercial es una constelación estadounidense (Amazon Leo), y la carga estadounidense a la ISS depende de SpaceX.
+Fuentes: <a href="https://x.com/esa/status/2126722802543931845">https://x.com/esa/status/2126722802543931845</a> · <a href="https://www.ariane.group/en/news/ariane-6-successfully-transports-another-36-amazon-leo-satellites-into-orbit-on-its-10th-flight/">https://www.ariane.group/en/news/ariane-6-successfully-transports-another-36-amazon-leo-satellites-into-orbit-on-its-10th-flight/</a> · <a href="https://x.com/northropgrumman/status/2126692590510588327">https://x.com/northropgrumman/status/2126692590510588327</a></p>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Industria De Defensa. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

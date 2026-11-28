@@ -1,0 +1,46 @@
+# Conflictos — 28 de noviembre de 2026, edición de las 20:30
+
+- **Sección:** Conflictos / Conflicts
+- **Periodo cubierto:** desde las 13:00 aprox. hasta las 19:05 aprox. del sábado 28 de noviembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.
+- **Elaborado a partir de:** los informes de sección de CEAFE, las publicaciones de @F_CEAFE (ninguna nueva en el periodo) y el archivo de CEAFE en X.
+
+## Actualización: la guerra entre Arabia Saudí y Yemen se amplía — cinco misiles hutíes interceptados, alertas de defensa civil y cazas europeos en los bombardeos
+
+La coalición liderada por Arabia Saudí afirma haber interceptado y destruido desde el amanecer del sábado cinco misiles hutíes lanzados contra el reino, entre ellos uno balístico dirigido a Al-Shuqaiq. Protección Civil saudí emitió ocho alertas de emergencia, sobre todo en Jazán (Anadolu, agencia estatal turca). El portavoz militar hutí, Yahya Saree, afirma haber derribado frente a Jazán un dron de reconocimiento ScanEagle de fabricación estadounidense, «el octavo de este tipo» desde el inicio de la escalada. Asegura además que la aviación saudí lanzó en 24 horas 86 ataques aéreos y con misiles contra Saná, Taiz, Lahij, Saada, Hajjah y Al Bayda, con cazas F-15 y Typhoon despegados de Jamis Mushait y Taif. Son afirmaciones hutíes no verificadas de forma independiente. Frente a Yemen, la UKMTO informó de que hombres armados tomaron un buque de carga a 64 millas náuticas al suroeste de Balhaf y después lo abandonaron, con la tripulación a salvo. El ejército iraní afirma haber derribado un «dron de reconocimiento enemigo» sobre el estrecho de Ormuz (IRNA/IRIB, medios estatales iraníes), mientras el rial cae a un mínimo histórico de casi 3 millones por dólar (Reuters).
+
+**Por qué importa a Europa:** la guerra del Golfo ya implica a cazas de fabricación europea (el Eurofighter Typhoon, de un consorcio británico, alemán, italiano y español) y pone en riesgo rutas marítimas europeas. Eso eleva lo que está en juego en las decisiones europeas de exportación y, a la vez, la ausencia de Europa en la diplomacia.
+
+**Fuentes:** Anadolu https://x.com/i/status/2126731805663637696, https://x.com/i/status/2126689849751011457, https://x.com/i/status/2126681904476729725; Yahya Saree (portavoz hutí) https://x.com/i/status/2126715918151815346, https://x.com/i/status/2126725752695705815; UKMTO vía Anadolu https://x.com/i/status/2126705585835905123; IRNA (medio estatal iraní) https://x.com/i/status/2126709545963528612; Reuters https://x.com/i/status/2126735422638162418; antecedente: misil hutí contra Riad https://x.com/i/status/2126523001458078176.
+
+**También notificado desde la tarde:**
+- **Afirmaciones:** los hutíes aseguran haber derribado un ScanEagle saudí frente a Yizán, el octavo de este tipo desde el inicio de la escalada (comunicado vía @MenchOsint https://x.com/i/status/2126717763230236733); sus medios militares difundieron imágenes de combates en Al Madaribah y Ras al Arah, en la costa sur (https://x.com/i/status/2126670041005404661), y de ataques contra vehículos de las fuerzas del Consejo de Liderazgo Presidencial en Lahij (https://x.com/i/status/2126684476990222379).
+- **Golfo de Adén:** UKMTO recibió el aviso de que un buque a 64 millas náuticas al suroeste de Balhaf (Yemen) fue abordado por personas no autorizadas que tomaron temporalmente el control (@sentdefender https://x.com/i/status/2126691949079908452); después abandonaron el barco, la tripulación está ilesa y el viaje continúa (UKMTO vía @FaytuksNetwork https://x.com/i/status/2126727442521821491).
+- **Arabia Saudí:** la defensa civil saudí emitió una alerta de peligro para Yizán (Al Jazeera https://x.com/i/status/2126680374201712827); posible impacto en Al Shuqaiq (Yizán) después de que la coalición asegurara haber interceptado un misil balístico (@MenchOsint https://x.com/i/status/2126682682104967394); nueva perturbación del espacio aéreo sobre Riad a las 15:45 sin alerta pública (https://x.com/i/status/2126696468920594469). Los hutíes afirman haber derribado un dron saudí ScanEagle frente a Yizán (imagen: https://pbs.twimg.com/media/HYOeh30XAAEHeQ0.jpg).
+
+## Actualización: guerra del bloqueo de Irán — Teherán dice que Ormuz seguirá cerrado
+
+- **Hechos:** el jefe del Ejército iraní, el general de división Amir Hatami, afirma que el estrecho de Ormuz seguirá cerrado hasta que se cumplan las condiciones de Irán (Tasnim vía Al Jazeera https://x.com/i/status/2126730688531660916). El subcomandante Nozar Nemati sostiene que el «enemigo» no tiene ni la capacidad ni la voluntad de una guerra terrestre (Al Jazeera https://x.com/i/status/2126712155550478622). El rial cayó a casi 3 millones por dólar por las sanciones y el bloqueo (Reuters https://x.com/i/status/2126735422638162418).
+- **Europa:** Al Jazeera identifica a los dos italianos muertos el jueves en el ataque con dron contra una instalación militar en Kuwait como Antonio Saccoccio, de 65 años, y Emanuele Lo Russo, de 36; los expertos advierten de que puede empeorar las relaciones entre Teherán y la UE (https://x.com/i/status/2126678828651340116). Una aerolínea noruega de bajo coste ha quebrado por el coste del combustible derivado de la crisis de Ormuz (Al Jazeera https://x.com/i/status/2126673704168137013; la publicación no da el nombre).
+- **Irak:** una delegación iraquí de seguridad de alto nivel está en Teherán para tratar el contrabando y el control fronterizo (https://x.com/i/status/2126667053079650456) y Bagdad fortifica la frontera en las marismas de Hawizeh (https://x.com/i/status/2126693879537643543); Trump respaldó la campaña del primer ministro Ali al Zaidi contra el contrabando de petróleo mientras Bagdad se enfrenta a Kataib Hezbolá (Al Jazeera https://x.com/i/status/2126647951753900319).
+- **Por qué importa:** los precios de la energía y vidas europeas están directamente expuestos; un cierre prolongado golpea más a Europa que a Estados Unidos.
+
+**Qué vigilar:** si Teherán concreta sus condiciones para reabrir Ormuz, nuevos incidentes con petroleros cerca de Jasab y las relaciones UE–Irán tras la muerte de dos italianos en Kuwait.
+
+## Guerra de Ucrania: dinero de la UE, radares de Saab por 450 millones y las consecuencias en Libia
+
+- **UE:** en un discurso difundido por @ClashReport (original no comprobado), la presidenta de la Comisión, Von der Leyen, dijo que Ucrania tiene un déficit de financiación de 70.000 millones de euros, presentó el «Instrumento de Apoyo Coordinado a Ucrania» con 45.000 millones, afirmó que Ucrania solo devolverá el dinero cuando Rusia pague los daños de la guerra, cifró el apoyo de la UE desde el inicio de la guerra de Ucrania en más de 235.000 millones, aseguró que Rusia perdió más territorio del que ganó en septiembre y octubre y anunció que se prohibirá a los equipos rusos competir con bandera rusa en la UE (https://x.com/i/status/2126732633786744978, https://x.com/i/status/2126733011127537982, https://x.com/i/status/2126732601423777891, https://x.com/i/status/2126731805298483424, https://x.com/i/status/2126733864848740811).
+- **Industria:** Saab consigue un pedido de Ucrania de 450 millones de euros (492 millones de dólares) de radares móviles de vigilancia aérea Giraffe 1X, con entregas a partir de 2027 (Reuters https://x.com/i/status/2126731631104815592; @FaytuksNetwork https://x.com/i/status/2126726209224765477).
+- **Libia (Actualización):** Zelenski reconoció que la operación naval contra buques rusos en Libia no se coordinó previamente con los aliados europeos (@FaytuksNetwork https://x.com/i/status/2126726450426376271); el Gobierno del este de Libia pide a Ucrania una indemnización por el ataque de Bengasi (@ClashReport https://x.com/i/status/2126713538110492739).
+- **Frente:** imágenes geolocalizadas muestran presencia ucraniana continuada en el sureste de Kostiantínivka y posiciones al sureste de Dobropilia (@RALee85 https://x.com/i/status/2126717186802913616, https://x.com/i/status/2126716737861439772).
+
+**Qué vigilar:** el diseño jurídico y el apoyo de los Estados miembros al nuevo instrumento de 45.000 millones para Ucrania; la respuesta italiana y libia al ataque de Bengasi.
+
+## Defensa europea y amenazas híbridas
+
+- Bloomberg informa de que la UE prepara decenas de miles de millones de euros en préstamos y subvenciones para sustituir capacidades militares estadounidenses, con prioridad para la defensa aérea y antimisiles integrada y el ISR (vía @ClashReport https://x.com/i/status/2126698881945850107): en línea con la tesis del CEAFE de que solo el esfuerzo europeo conjunto puede cubrir esas carencias.
+- La OCCAR completó la fase de prediseño del VBAE para Francia y Bélgica, adjudicada a KNDS France y Arquus (@defpostmedia https://x.com/i/status/2126656542309073079).
+- IISS: los sabotajes vinculados a Rusia registrados en Europa aumentaron un 16 % en los 12 meses hasta septiembre de 2026 (https://x.com/i/status/2126697641828376677). RAND publicó un marco de disuasión frente a ataques a infraestructuras submarinas (https://x.com/i/status/2126731851465163034).
+
+**Por qué importa a Europa:** sustituir los medios estadounidenses (defensa aérea y antimisiles, ISR) por capacidades europeas es la prueba central de la autonomía estratégica.
+
+**Qué vigilar:** el tamaño y el modelo de financiación del paquete de la UE cuando se presente formalmente.

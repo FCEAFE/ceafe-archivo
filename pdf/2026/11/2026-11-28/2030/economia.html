@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ECONOMY — Saturday, 28 November 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ECONOMY</h1>
+      <p class="list-date">Saturday, 28 November 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Economy / Economía</li>
+<li><strong>Window covered:</strong> from about 13:00 to about 19:05 on Saturday 28 November, Europe/Madrid: everything new since the 14:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts of @F_CEAFE (none new in the window) and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Energy war — Ukraine hits the Samara pumping station, which handles up to half of Russia&rsquo;s oil exports, and the Novoshakhtinsk refinery again</h2>
+<p>Ukraine’s Security Service (SBU) said on Saturday that its “Alfa” special-operations drones struck three Russian oil sites overnight into 28 November (Ukrinform, 28 Nov, 17:55 Kyiv). The first was Transneft’s “Samara” pumping and dispatch station near Prosvet, in Samara region, where the Urals export blend is made up. The SBU says up to half of Russia’s oil exports pass through it, and its tank farm caught fire. The second was Transneft’s “Nurlino” station in Bashkortostan, more than 1,200 km from the Ukrainian border. The third was the Novoshakhtinsk refinery in Rostov region, which can process up to 7.5 million tonnes of oil a year (Ukrinform; Bloomberg). Rostov governor Yuri Slyusar said more than 50 drones were downed but did not say whether the refinery was damaged (Censor.NET; Kyiv Independent). It was the second attack on Novoshakhtinsk in a week. Ukraine’s General Staff says the 23 November strike destroyed 20 horizontal tanks and damaged 21 horizontal and 11 vertical tanks and a section of pipeline; the plant halted operations after it (Kyiv Post; RBC-Ukraine).</p>
+<p><strong>Why it matters for Europe:</strong> strikes on Russia’s export pipeline system come on top of the Hormuz mine attacks and Sunday’s OPEC+ meeting (see below), so oil supply risk is rising on two fronts at once. Even where Europe no longer buys Russian crude, it pays the world price, and Brent already posted its first weekly gain in November on 27 Nov.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>SBU: Samara station handles “up to half” of Russian oil exports (SBU claim, not independently verified); Nurlino more than 1,200 km from the border (Ukrinform, 28 Nov).</li>
+<li>Novoshakhtinsk refinery: capacity up to 7.5 Mt/yr; attacked 23 Nov and 28 Nov 2026; earlier shutdowns after strikes in August 2025 and on 25 Sep 2026 (Censor.NET, RBC-Ukraine).</li>
+<li>Russian side: governor says more than 50 drones downed over Rostov region; no damage statement (Censor.NET).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Bloomberg: <a href="https://x.com/i/status/2126716530058539246">https://x.com/i/status/2126716530058539246</a> ; <a href="https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia">https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia</a> (paywalled)</li>
+<li>Ukrinform (SBU statement): <a href="https://www.ukrinform.ua/rubric-ato/4189614-sbu-pidtverdila-urazenna-novosahtinskogo-npz-ta-naftovoi-stancii-u-samarskij-oblasti.html">https://www.ukrinform.ua/rubric-ato/4189614-sbu-pidtverdila-urazenna-novosahtinskogo-npz-ta-naftovoi-stancii-u-samarskij-oblasti.html</a></li>
+<li>Kyiv Independent: <a href="https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/">https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/</a></li>
+<li>Censor.NET: <a href="https://censor.net/en/news/4036017/novoshakhtinsk-oil-refinery-in-russia-s-rostov-regionhas-been-attacked-again-reports-indicate-fire">https://censor.net/en/news/4036017/novoshakhtinsk-oil-refinery-in-russia-s-rostov-regionhas-been-attacked-again-reports-indicate-fire</a></li>
+<li>Kyiv Post: <a href="https://www.kyivpost.com/post/91472">https://www.kyivpost.com/post/91472</a></li>
+</ul>
+<p><strong>Follow-up:</strong> any Transneft or Russian Energy Ministry statement on Urals loadings (Primorsk, Ust-Luga, Novorossiysk); effect on Urals and Brent prices on Monday. Military side belongs to Conflictos.</p>
+<h2 id="s2">Update: S&amp;P keeps France at A+ but cuts the outlook to negative, the day after the recession data</h2>
+<p>S&amp;P Global kept France’s sovereign rating at A+ but cut its outlook from stable to negative (Euronews, 28 Nov, 14:22 Madrid). Economy minister Roland Lescure called it “a warning” and “a very clear signal that we need to have a budget”, adding that “the world is monitoring us” (France Info, via Euronews). The National Assembly has rejected the first part of the 2027 budget bill (PLF), which is now in the Senate. Without further fiscal consolidation, S&amp;P expects a public deficit of 5.3% of GDP in 2027. This comes after INSEE confirmed on 27 November that GDP fell 0.2% in the third quarter of 2026, with the head of national accounts saying “we can say that we are in a recession” (topic 2 of the 27 Nov 20:30 edition).</p>
+<p><strong>Why it matters for Europe:</strong> the euro area’s second-largest economy goes into its 2027 presidential year in recession, with no budget and under pressure from the rating agencies. That leaves Paris with less fiscal room for defence and industrial policy, just as France is building strategic rare-earth stocks and opposing the US MATCH Act (28 Nov 14:30 edition). A France that cannot pay for its own priorities shows once more why the big investments have to be made at European level.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Rating A+ kept; outlook stable → negative (S&amp;P Global, reported 28 Nov 2026).</li>
+<li>S&amp;P sees a deficit of 5.3% of GDP in 2027 without further measures (Euronews).</li>
+<li>GDP −0.2% q/q in Q3 2026 (INSEE, 27 Nov).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Euronews: <a href="https://x.com/i/status/2126676652595822608">https://x.com/i/status/2126676652595822608</a> ; <a href="https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning">https://www.euronews.com/2026/11/28/frances-credit-outlook-cut-to-negative-by-sp-economy-minister-calls-it-warning</a></li>
+</ul>
+<p><strong>Follow-up:</strong> the Senate vote on the PLF; whether Moody’s and Fitch follow; the French 10-year spread over the Bund on Monday.</p>
+<h2 id="s3">Update: OPEC+ meets on Sunday with a deal in principle to keep output targets unchanged in Q1 2027</h2>
+<p>OPEC+ has an agreement in principle to keep production targets unchanged in the first quarter of 2027, three sources told Reuters on Friday. Ministers hold a series of four online meetings on Sunday 29 November (Reuters via Argentina Shale; Iran International). The group had planned to use its first review of members’ production capacity to set 2027 quotas, but disputes over the estimates have complicated that. Iraq rejects a preliminary capacity estimate of 4.9 million b/d, and Kazakhstan also wants a higher figure. Russian Deputy PM Alexander Novak says the review will be finished by the end of the year. Iraqi oil minister Basim Mohammed Khudair said on Friday that Baghdad was negotiating for a higher quota (update of topic 4, 27 Nov 20:30 edition). In a separate move, Trump on Friday backed Iraqi PM Ali al-Zaidi’s campaign to stop oil smuggling and put the Kurdish region’s border crossings and some oilfields under federal control. An adviser to Iran’s Supreme Leader warned Iraq not to become a “tool of Trump” (Al Jazeera, 28 Nov). Brent fell 1.2% to $95.44 on Friday but still made its first weekly gain in November (Iran International).</p>
+<p><strong>Why it matters for Europe:</strong> prices in Europe now depend on Gulf security (Hormuz mines, attacks on Saudi infrastructure) and on decisions by a cartel that includes Russia. Rystad still expects a global surplus of about 5 million b/d in 2027. The US is meanwhile also gaining influence over Iraqi oil.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>Agreement in principle: Q1 2027 targets unchanged; meetings on 29 Nov 2026 (Reuters via Argentina Shale; OPEC 1 Nov release on the monthly meeting of the seven voluntary-cut countries).</li>
+<li>Iraq capacity assessed at 4.9 million b/d (preliminary); Iraq has warned it could leave OPEC (Iran International).</li>
+<li>IEA: the war has caused cumulative losses of 2.8 billion barrels of Gulf supply so far (IEA via Iran International).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Iran International (Reuters report): <a href="https://www.iranintl.com/en/202611280097">https://www.iranintl.com/en/202611280097</a></li>
+<li>Argentina Shale (Reuters text): <a href="https://www.argentinashale.com/en/production/opec-set-to-keep-oil-production-targets-steady/">https://www.argentinashale.com/en/production/opec-set-to-keep-oil-production-targets-steady/</a></li>
+<li>OPEC: <a href="https://www.opec.org/pr-detail/2033620-1-november-2026.html">https://www.opec.org/pr-detail/2033620-1-november-2026.html</a></li>
+<li>Al Jazeera (Iraq): <a href="https://x.com/i/status/2126647951753900319">https://x.com/i/status/2126647951753900319</a> ; <a href="https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign">https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign</a></li>
+</ul>
+<p><strong>Follow-up:</strong> the OPEC+ communiqué on Sunday (goes into the Monday 08:30 edition); Baghdad–Erbil talks on 1 December.</p>
+<h2 id="s4">Europe–China: Switzerland&rsquo;s ABB will invest more in R&amp;D in China — &ldquo;We are here to stay&rdquo;</h2>
+<p>Giampiero Frisio, president of ABB Electrification, told Xinhua (Chinese state media) that the Swiss group will step up R&amp;D investment in China as AI data centres drive demand for more efficient power equipment (Xinhua, 28 Nov). China is ABB’s second-largest market. ABB says it has invested about US$1.3bn in research and manufacturing in China over the past decade and has more than 2,000 R&amp;D staff there. It is investing in its factories in Xiamen and Xinhui and hiring more researchers. “If somebody wants to learn how to manage the renewable energy… that’s the place to be,” Frisio said (Xinhua video shotlist via Aflo).</p>
+<p><strong>Why it matters for Europe:</strong> while Washington pushes allies to cut technology links with China (the MATCH Act, the BIS rules), a large European company publicly commits to China for R&amp;D and supply chains. This is a sign of commercial autonomy. It also points to a weakness: in grid and renewable-energy technology, China is now where the learning happens. Source caveat: Chinese state media, figures as stated by ABB.</p>
+<p><strong>Key facts</strong></p>
+<ul>
+<li>About US$1.3bn invested in China over the past decade; 2,000+ R&amp;D staff; factories in Xiamen and Xinhui (ABB executive, Xinhua, 28 Nov 2026).</li>
+</ul>
+<p><strong>Sources</strong></p>
+<ul>
+<li>Xinhua (Chinese state media): <a href="https://x.com/i/status/2126666895864770592">https://x.com/i/status/2126666895864770592</a> ; <a href="https://english.news.cn/20261128/ce5c9f75336d4cc28bc51886930f0117/c.html">https://english.news.cn/20261128/ce5c9f75336d4cc28bc51886930f0117/c.html</a></li>
+<li>Aflo (Xinhua TV shotlist): <a href="https://www.aflo.com/ja/contents/368274933">https://www.aflo.com/ja/contents/368274933</a></li>
+</ul>
+<p><strong>Follow-up:</strong> whether US export-control or outbound-investment rules start to affect European groups’ R&amp;D in China.</p>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

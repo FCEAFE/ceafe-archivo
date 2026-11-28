@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ACTUALIDAD — sábado, 28 de noviembre de 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">ACTUALIDAD</h1>
+      <p class="list-date">sábado, 28 de noviembre de 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Sección:</strong> Actualidad / World</li>
+<li><strong>Periodo cubierto:</strong> desde las 13:00 aprox. hasta las 19:05 aprox. del sábado 28 de noviembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.</li>
+<li><strong>Elaborado a partir de:</strong> los informes de sección de CEAFE, las publicaciones de @F_CEAFE (ninguna nueva en el periodo) y el archivo de CEAFE en X.</li>
+</ul>
+<h2 id="s1">Actualización: La Haya quiere sacar la ley MATCH del presupuesto de defensa de EE. UU.; la prensa estatal china amplifica la brecha</h2>
+<p>Tras el apoyo de Francia (edición de las 14:30), el Gobierno neerlandés dice que su «principal prioridad» es deshacer el vínculo entre la ley MATCH y la ley anual de defensa de EE. UU. (NDAA), que hace mucho más probable su aprobación. El ministro de Comercio, Sjoerd Sjoerdsma, dijo en el Parlamento que «a Países Bajos no se le van a dictar sus políticas». El primer ministro, Rob Jetten, calificó la ley de «desproporcionada» e «inaceptable» y la planteará a Trump en el G20 de Miami. «Es una de las pocas tecnologías en las que tanto los estadounidenses como los chinos dependen de Europa, y debemos hacer todo lo posible por proteger esa posición única», dijo (NL Times). Diez diputados neerlandeses presentaron una moción para que el Gobierno pida a la Comisión rechazar públicamente las disposiciones extraterritoriales. La agencia estatal china Xinhua publicó el sábado un resumen de la oposición neerlandesa.</p>
+<p><strong>Por qué importa a Europa:</strong> el planteamiento de Jetten es el de CEAFE: ASML es una baza, y Europa debería usarla en bloque. La reunión de ministros de Comercio de la UE del lunes, con el representante comercial de EE. UU., Greer, conectado a distancia, dirá si la respuesta es colectiva, incluido el instrumento anticoerción, o se queda en una petición franco-neerlandesa de exención.</p>
+<p><strong>Datos clave:</strong></p>
+<ul>
+<li>Ley MATCH: 150 días para que los aliados «igualen» los controles estadounidenses sobre exportación y mantenimiento de equipos de chips; después, controles unilaterales de EE. UU. sobre sus equipos (S. 4281).</li>
+<li>China supondrá en torno al 20 % de las ventas de ASML en 2026 (Reuters).</li>
+<li>Acción–reacción: sin nueva declaración del MOFCOM ni de Exteriores chino en esta ejecución; China ya había condenado la ley y advertido de contramedidas (Reuters).</li>
+</ul>
+<p><strong>Fuentes:</strong> Clash Report <a href="https://x.com/i/status/2126706431718273277">https://x.com/i/status/2126706431718273277</a>; Xinhua (prensa estatal china) <a href="https://english.news.cn/20261128/8aad794fea4641368fb0dd8e71eb1ac5/c.html">https://english.news.cn/20261128/8aad794fea4641368fb0dd8e71eb1ac5/c.html</a>; NL Times <a href="https://nltimes.nl/2026/11/27/dutch-pm-jetten-challenge-trump-proposed-us-restrictions-asml">https://nltimes.nl/2026/11/27/dutch-pm-jetten-challenge-trump-proposed-us-restrictions-asml</a>; RTL Nieuws <a href="https://www.rtl.nl/nieuws/economie/artikel/5667706/komt-vs-met-nieuwe-exportbeperking-asml-jetten-wil-er-alles-tegen">https://www.rtl.nl/nieuws/economie/artikel/5667706/komt-vs-met-nieuwe-exportbeperking-asml-jetten-wil-er-alles-tegen</a>; Reuters vía Investing.com <a href="https://www.investing.com/news/stock-market-news/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-5052431">https://www.investing.com/news/stock-market-news/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-5052431</a>.</p>
+<h2 id="s2">Malvinas: el tribunal del Derecho del Mar rechaza frenar las prospecciones con licencia británica; Londres habla de reivindicación</h2>
+<p>El Tribunal Internacional del Derecho del Mar (ITLOS), con sede en Hamburgo, rechazó el sábado por 18 votos contra 3 la petición argentina de medidas provisionales para paralizar el proyecto petrolífero Sea Lion, al norte de las Malvinas. Lo operan la israelí Navitas Petroleum (65 %) y la británica Rockhopper Exploration (35 %). El tribunal concluyó que carece de competencia <em>prima facie</em>: pronunciarse sobre las pretensiones argentinas exigiría decidir la soberanía de las islas, algo ajeno a la interpretación o aplicación de la Convención de la ONU sobre el Derecho del Mar. La resolución recoge los compromisos británicos de no perforar antes del 21 de marzo de 2027 ni extraer antes de marzo de 2028. El ministro de Exteriores y el fiscal general británicos emitieron una declaración conjunta. Wes Streeting, que intervino ante el tribunal en nombre del Reino Unido, lo calificó de «reivindicación de nuestro enfoque» y afirmó que el país «no tiene ninguna duda» sobre su soberanía. El presidente argentino, Javier Milei, replicó que las islas «son argentinas» (Sky News, vía Faytuks Network).</p>
+<p><strong>Por qué importa a Europa:</strong> un Estado europeo gana un pleito de Derecho internacional sobre una disputa de soberanía en el Atlántico Sur. Lo gana por la vía procesal, y el fondo del litigio sigue abierto: el tribunal se declaró incompetente y no se pronunció sobre él. La decisión también da visibilidad a un proyecto energético de mayoría israelí en aguas disputadas. Desde el Brexit, las Malvinas son un asunto británico, no de la UE.</p>
+<p><strong>Datos clave:</strong></p>
+<ul>
+<li>Votación 18–3; medidas provisionales denegadas; sin competencia <em>prima facie</em> (resolución del ITLOS, 28 de noviembre de 2026).</li>
+<li>Sea Lion: Navitas 65 %, Rockhopper 35 %; compromisos británicos: sin perforación antes del 21 de marzo de 2027 ni extracción antes de marzo de 2028.</li>
+</ul>
+<p><strong>Qué vigilar:</strong> si Argentina lleva el fondo del asunto ante el ITLOS, la CIJ o el Comité de Descolonización de la ONU; las decisiones de inversión de Navitas y Rockhopper.</p>
+<p><strong>Fuentes:</strong> resolución del ITLOS, caso n.º 37 <a href="https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf">https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf</a>; GOV.UK <a href="https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general">https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general</a>; Noticias ONU <a href="https://news.un.org/en/story/2026/11/1168895">https://news.un.org/en/story/2026/11/1168895</a>; AP <a href="https://apnews.com/article/britain-argentina-falklands-drilling-oil-0ebac77a05fb8933c371b7c898e80155">https://apnews.com/article/britain-argentina-falklands-drilling-oil-0ebac77a05fb8933c371b7c898e80155</a>; FCDO <a href="https://x.com/i/status/2126656778519626036">https://x.com/i/status/2126656778519626036</a>; Streeting <a href="https://x.com/i/status/2126660466957054083">https://x.com/i/status/2126660466957054083</a>; Euronews <a href="https://x.com/i/status/2126693977466548656">https://x.com/i/status/2126693977466548656</a>; Haaretz <a href="https://x.com/i/status/2126688856263004430">https://x.com/i/status/2126688856263004430</a>.</p>
+<h2 id="s3">Erdoğan recibe en Estambul al presidente griego Tasoulas: «ninguna vacilación en hacer del Egeo un mar de paz»</h2>
+<p>El presidente turco, Recep Tayyip Erdoğan, recibió el sábado con honores oficiales al presidente griego, Konstantinos Tasoulas, en la oficina presidencial de Dolmabahçe, en Estambul. Según la prensa griega, es la primera reunión bilateral oficial entre los jefes de Estado de ambos países en suelo turco desde 1974 (Proto Thema, vía Clash Report). De acuerdo con la nota de la Dirección de Comunicaciones turca, Erdoğan dijo que las relaciones tienen «un serio potencial en todos los ámbitos». Pidió abordar la cuestión de las minorías, «nuestro patrimonio común», desde un enfoque humanitario y que Grecia corresponda al enfoque positivo de Turquía. Añadió que Turquía no tiene «ninguna vacilación en hacer del Egeo un mar de paz» y que el Egeo y el Mediterráneo oriental deben ser «una cuenca de estabilidad y prosperidad». Tasoulas está en Estambul hasta el 30 de noviembre, invitado por el patriarca ecuménico Bartolomé. Atenas presenta el viaje como una peregrinación; según Kathimerini, fue Erdoğan quien propuso el encuentro.</p>
+<p><strong>Por qué importa a Europa:</strong> la distensión greco-turca es condición previa para cualquier papel europeo serio en el Mediterráneo oriental y para la participación de Turquía en instrumentos de defensa de la UE como SAFE, donde cuenta el consentimiento griego y chipriota. El presidente griego tiene un papel sobre todo ceremonial: la política hacia Turquía la marca el Gobierno de Mitsotakis. El encuentro llega días después de que se reanudaran los trabajos del cable eléctrico Grecia–Chipre (Great Sea Interconnector), según Kathimerini.</p>
+<p><strong>Fuentes:</strong> Presidencia turca <a href="https://x.com/i/status/2126692782777520449">https://x.com/i/status/2126692782777520449</a>; Anadolu (agencia estatal turca) <a href="https://x.com/i/status/2126698996559175855">https://x.com/i/status/2126698996559175855</a>, <a href="https://x.com/i/status/2126697807306244147">https://x.com/i/status/2126697807306244147</a>; Clash Report <a href="https://clashreport.com/world/articles/erdogan-hosts-tasoulas-istanbul-talks-p293re7kgim">https://clashreport.com/world/articles/erdogan-hosts-tasoulas-istanbul-talks-p293re7kgim</a>.</p>
+<h2 id="s4">Actualización: Israel — Netanyahu ofrece a Eisenkot el primer turno como primer ministro; detenciones por ataques de colonos; segunda batería THAAD en Afula</h2>
+<p>El primer ministro en funciones, Benjamín Netanyahu, se declaró dispuesto a que el líder de Yashar, Gadi Eisenkot, sea primero jefe de Gobierno en una rotación dentro de un Ejecutivo de unidad, con él como primer ministro alterno. Así renuncia a la exigencia del Likud de encabezar el Gobierno. Yair Lapid lo rechazó como «un engaño transparente», mientras Naftali Bennett lo acogió con cautela («respetarle, pero sospechar de él») (Times of Israel). En Cisjordania, la policía detuvo a nueve sospechosos por el ataque de colonos contra trabajadores eléctricos árabes israelíes y palestinos cerca de Al Mughayyir. Otros tres israelíes, dos de ellos soldados fuera de servicio, fueron detenidos por entrar en una aldea palestina y abrir fuego, con un herido. Un ataque israelí en Gaza mató a dos sanitarios de Médicos Sin Fronteras (France 24). Los tecnócratas palestinos firmaron un acuerdo para que Japón ayude a la recuperación de Gaza (sin cifra). Imágenes de satélite muestran una segunda batería THAAD estadounidense cerca de Afula, junto a Arrow, Honda de David y Cúpula de Hierro (Clash Report).</p>
+<p><strong>Por qué importa a Europa:</strong> un Gobierno de unidad cambiaría el interlocutor israelí antes de cualquier acuerdo de reconstrucción de Gaza en el que se espera que Europa pague. Japón ya firma directamente. El nuevo despliegue de THAAD recuerda quién aporta la defensa antimisiles de capa alta de Israel.</p>
+<p><strong>Fuentes:</strong> Anadolu <a href="https://x.com/i/status/2126715924501725626">https://x.com/i/status/2126715924501725626</a>; Times of Israel <a href="https://x.com/i/status/2126726289923232126">https://x.com/i/status/2126726289923232126</a>, <a href="https://x.com/i/status/2126737846530629747">https://x.com/i/status/2126737846530629747</a>, <a href="https://x.com/i/status/2126720122563825808">https://x.com/i/status/2126720122563825808</a>, <a href="https://x.com/i/status/2126728777484878112">https://x.com/i/status/2126728777484878112</a>, <a href="https://x.com/i/status/2126700554059727049">https://x.com/i/status/2126700554059727049</a>; IDF <a href="https://x.com/i/status/2126653701766918349">https://x.com/i/status/2126653701766918349</a>; France 24 <a href="https://x.com/i/status/2126671480700141656">https://x.com/i/status/2126671480700141656</a>; Clash Report <a href="https://clashreport.com/defense/articles/israel-second-thaad-battery-afula-q1saiwojj1e/">https://clashreport.com/defense/articles/israel-second-thaad-battery-afula-q1saiwojj1e/</a>.</p>
+<h2 id="s5">Europa por dentro: España vota el domingo, protestas violentas en Albania y Crosetto sobre la «guerra híbrida»</h2>
+<p>España celebra elecciones generales el domingo 29 de noviembre. Según el Gobierno, podrán votar 38.616.949 ciudadanos en 22.493 locales, de 9:00 a 20:00 (La Moncloa). Reuters destaca que una travesía mortal hacia Canarias (al menos 14 muertos en una embarcación con unas 100 personas) ensombrece la cita. En Tirana, manifestantes que exigen la dimisión del primer ministro Edi Rama se enfrentaron a la policía (Bloomberg, Euronews). S&amp;P mantuvo la calificación de Francia en A+, pero rebajó la perspectiva a negativa; el ministro de Economía lo vio como «una señal muy clara de que necesitamos un presupuesto». El ministro de Defensa italiano, Guido Crosetto, afirmó: «Ya estamos implicados en una guerra, la híbrida, que se manifiesta a diario con ciberataques y que alcanza también la dimensión cognitiva, golpeando sobre todo a nuestros jóvenes». El Departamento de Trabajo y Pensiones británico sufrió un ciberataque (Reuters). Un informe del IISS cifra en un 16 % el aumento de los sabotajes rusos en Europa hasta septiembre de 2026 (vía Clash Report).</p>
+<p><strong>Por qué importa a Europa:</strong> la cuarta economía de la eurozona elige Gobierno en plena discusión sobre el dinero para la defensa y la financiación de Ucrania. Albania, país candidato, vive una etapa de inestabilidad. Los ataques híbridos aumentan. Es el telón de fondo interno del debate sobre la integración.</p>
+<p><strong>Fuentes:</strong> La Moncloa <a href="https://x.com/i/status/2126688009924010321">https://x.com/i/status/2126688009924010321</a>; Reuters <a href="https://x.com/i/status/2126701398322774175">https://x.com/i/status/2126701398322774175</a>; Bloomberg <a href="https://x.com/i/status/2126678778977857939">https://x.com/i/status/2126678778977857939</a>; Euronews <a href="https://x.com/i/status/2126676652595822608">https://x.com/i/status/2126676652595822608</a>; Ministerio de Defensa italiano <a href="https://x.com/i/status/2126692355289858476">https://x.com/i/status/2126692355289858476</a>; Reuters <a href="https://x.com/i/status/2126719057856430444">https://x.com/i/status/2126719057856430444</a>; Clash Report/IISS <a href="https://clashreport.com/world/articles/russian-sabotage-attacks-in-europe-rise-16-operatives-grow-more-skilled-wzxtct67xbb">https://clashreport.com/world/articles/russian-sabotage-attacks-in-europe-rise-16-operatives-grow-more-skilled-wzxtct67xbb</a>.</p>
+<h2 id="s6">Asia-Pacífico: elecciones locales y voto nuclear en Taiwán, bombardeos en Myanmar y un astronauta paquistaní en la estación china</h2>
+<p>En las elecciones locales de Taiwán, el opositor KMT conservó Taipéi y Nuevo Taipéi, pero perdió Taichung (SCMP, propiedad del grupo chino Alibaba). Los votantes respaldaron además en referéndum el fin del estatus «libre de nucleares», lo que apoya el regreso de la energía atómica para el centro mundial de los chips (Bloomberg). Bombardeos del ejército de Myanmar habrían matado a 20 personas en una boda (testigos, SCMP) y al menos a 30 en una escuela (oposición, Reuters). Tailandia prohibirá desde el lunes exportar productos químicos usados en la minería de tierras raras de Myanmar (Reuters). Pakistán celebró a su primer astronauta, el comandante Muhammad Zeeshan Ali, a bordo de la estación china Tiangong, en el 75.º aniversario de relaciones con China: una amistad «más alta que el Himalaya… que hoy ha llegado más allá del cielo».</p>
+<p><strong>Por qué importa a Europa:</strong> el voto nuclear taiwanés afecta a la seguridad energética de los chips de los que depende Europa. La medida tailandesa toca la cadena de las tierras raras que domina China. La diplomacia espacial tripulada de Pekín con Pakistán contrasta con una Europa sin capacidad propia de vuelo tripulado.</p>
+<p><strong>Fuentes:</strong> SCMP <a href="https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise">https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise</a>; Bloomberg <a href="https://x.com/i/status/2126683811521986603">https://x.com/i/status/2126683811521986603</a>; SCMP <a href="https://x.com/i/status/2126699516858445977">https://x.com/i/status/2126699516858445977</a>; Reuters <a href="https://x.com/i/status/2126725339330081184">https://x.com/i/status/2126725339330081184</a>, <a href="https://x.com/i/status/2126727860463272136">https://x.com/i/status/2126727860463272136</a>; Gobierno de Pakistán <a href="https://x.com/i/status/2126648489836724735">https://x.com/i/status/2126648489836724735</a>; <a href="https://x.com/i/status/2126729998874857946">https://x.com/i/status/2126729998874857946</a>.</p>
+    </article>
+    <footer class="doc-footer">
+<p>Resumen diario de CEAFE — Actualidad. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>

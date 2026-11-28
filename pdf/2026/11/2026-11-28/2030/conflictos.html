@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CONFLICTS — Saturday, 28 November 2026 · 20:30 — CEAFE</title>
+  <style>
+/* CEAFE daily list brief — article look
+   Silver #999999 sampled from the CEAFE wordmark lettering.
+   Site fonts: Montserrat, Source Sans Pro (and Source Serif Pro for body). */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("file:///usr/share/fonts/truetype/sand-box/google/Montserrat/Montserrat-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Sans Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Sans%20Pro/SourceSansPro-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-It.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Source Serif Pro";
+  src: url("file:///usr/share/fonts/truetype/sand-box/custom/Source%20Serif%20Pro/SourceSerifPro-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --silver: #999999;
+  --ink: #1c1c1c;
+  --muted: #5a5a5a;
+  --rule: #d0d0d0;
+  --eu-blue: #003399;
+  --paper: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: "Source Serif Pro", "Source Serif 4", Georgia, serif;
+  font-size: 11pt;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 210mm;
+  margin: 0 auto;
+  padding: 0 18mm 16mm;
+}
+
+/* ----- Masthead ----- */
+.masthead {
+  text-align: center;
+  padding: 8mm 0 6mm;
+}
+
+.masthead .logo {
+  display: block;
+  margin: 0 auto 7mm;
+  width: 168mm;
+  max-width: 100%;
+  height: auto;
+}
+
+.list-title {
+  margin: 0;
+  padding: 0 4mm;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 700;
+  font-size: 16.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--silver);
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.list-title.long {
+  font-size: 12.5pt;
+  letter-spacing: 0.10em;
+  line-height: 1.35;
+}
+
+.list-date {
+  margin: 3mm 0 0;
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 400;
+  font-size: 10pt;
+  letter-spacing: 0.08em;
+  color: var(--silver);
+  text-transform: none;
+  text-align: center;
+}
+
+.masthead-rule {
+  border: 0;
+  border-top: 0.6pt solid var(--silver);
+  width: 42mm;
+  margin: 5.5mm auto 0;
+  opacity: 0.85;
+}
+
+/* ----- Article body ----- */
+article {
+  margin-top: 7mm;
+}
+
+article > h2:first-child {
+  margin-top: 0;
+}
+
+h2 {
+  font-family: "Montserrat", "Source Sans Pro", sans-serif;
+  font-weight: 650;
+  font-size: 13pt;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  color: #222;
+  margin: 7.5mm 0 3mm;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h3 {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 11pt;
+  color: #333;
+  margin: 5mm 0 2mm;
+  page-break-after: avoid;
+}
+
+p {
+  margin: 0 0 2.6mm;
+  orphans: 3;
+  widows: 3;
+  hyphens: auto;
+  text-align: justify;
+  text-justify: inter-word;
+}
+
+.masthead p {
+  text-align: center;
+}
+
+a {
+  color: var(--eu-blue);
+  text-decoration: underline;
+  text-underline-offset: 1.5px;
+  text-decoration-thickness: 0.6px;
+  word-break: break-word;
+}
+
+strong, b {
+  font-weight: 600;
+}
+
+/* Section labels like **Why it matters for Europe:** */
+p > strong:first-child,
+li > strong:first-child {
+  font-family: "Source Sans Pro", "Montserrat", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+ul, ol {
+  margin: 0 0 3.2mm;
+  padding-left: 5.5mm;
+}
+
+li {
+  margin: 0 0 1.4mm;
+  padding-left: 1mm;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+li:last-child { margin-bottom: 0; }
+
+hr {
+  border: 0;
+  border-top: 0.4pt solid var(--rule);
+  margin: 6mm auto;
+  width: 100%;
+}
+
+blockquote {
+  margin: 3mm 0 3mm 4mm;
+  padding: 0 0 0 3.5mm;
+  border-left: 1.6pt solid var(--silver);
+  color: #333;
+}
+
+/* Images / figures */
+figure.brief-figure {
+  margin: 4mm auto 5mm;
+  padding: 0;
+  max-width: 100%;
+  text-align: center;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+figure.brief-figure img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  max-height: 95mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8.5pt;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 1.8mm;
+  text-align-last: center;
+}
+
+.image-note {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: var(--muted);
+  text-align: left;
+}
+
+/* Footer */
+.doc-footer {
+  margin-top: 10mm;
+  padding-top: 3.5mm;
+  border-top: 0.4pt solid var(--rule);
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 8pt;
+  line-height: 1.45;
+  color: #888;
+}
+
+.doc-footer p { margin: 0 0 1.5mm; text-align: left; }
+.doc-footer p:last-child { margin-bottom: 0; }
+.doc-footer a { color: #666; }
+
+/* Print / PDF */
+@page {
+  size: A4;
+  margin: 12mm 14mm 14mm 14mm;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .page { max-width: none; padding: 0; }
+  a { text-decoration: underline; }
+  .masthead { padding-top: 1mm; }
+}
+
+@media screen {
+  body { background: #ececec; }
+  .page {
+    background: #fff;
+    margin: 12px auto 32px;
+    padding: 12mm 18mm 16mm;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.08);
+    min-height: 297mm;
+  }
+}
+
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <img class="logo" src="../../assets/cabecera_2.png" alt="CEAFE — Centro de Estudios y Análisis sobre el Futuro de Europa" />
+      <h1 class="list-title">CONFLICTS</h1>
+      <p class="list-date">Saturday, 28 November 2026 · 20:30</p>
+      <hr class="masthead-rule" />
+    </header>
+    <article>
+<ul>
+<li><strong>Section:</strong> Conflicts / Conflictos</li>
+<li><strong>Window covered:</strong> from about 13:00 to about 19:05 on Saturday 28 November, Europe/Madrid: everything new since the 14:30 edition.</li>
+<li><strong>Compiled from:</strong> the CEAFE section briefs, the posts of @F_CEAFE (none new in the window) and the CEAFE X archive.</li>
+</ul>
+<h2 id="s1">Update: Saudi Arabia–Yemen war widens — five Houthi missiles intercepted, civil-defence alerts and European-built jets in the strikes</h2>
+<p>The Saudi-led coalition said it intercepted and destroyed five Houthi missiles fired towards Saudi Arabia since dawn on Saturday, including a ballistic missile aimed at Al-Shuqaiq. Saudi Civil Defense issued eight emergency alerts nationwide, mostly for Jazan (Anadolu, Turkish state agency). Houthi military spokesman Yahya Saree said his forces shot down a US-made ScanEagle reconnaissance drone off Jazan, &ldquo;the eighth of this type&rdquo; since the escalation began. He also said Saudi aviation had carried out 86 air and missile strikes in 24 hours on Sanaa, Taiz, Lahj, Saada, Hajjah and al-Bayda, using F-15 and Typhoon jets from Khamis Mushait and Taif. These are Houthi claims, not independently verified. Off Yemen, UKMTO said armed men seized a cargo ship 64 nautical miles south-west of Balhaf and then left it; the crew was safe. Iran&rsquo;s army said it shot down an &ldquo;enemy reconnaissance drone&rdquo; over the Strait of Hormuz (IRNA/IRIB, Iranian state media), as the rial fell to a record near 3 million to the dollar (Reuters).</p>
+<p><strong>Why it matters for Europe:</strong> the Gulf war now directly involves European-made combat aircraft (Eurofighter Typhoon, built by a UK–German–Italian–Spanish consortium) and puts European shipping lanes at risk. That raises the stakes of European export decisions, and of Europe&rsquo;s absence from the diplomacy, at the same time.</p>
+<p><strong>Key facts:</strong></p>
+<ul>
+<li>5 missiles intercepted since dawn (coalition); 8 civil-defence alerts (Saudi Civil Defense, via Anadolu).</li>
+<li>Houthi claims: 8th ScanEagle downed; 86 Saudi strikes in 24 h with F-15 and Typhoon.</li>
+<li>Earlier (14:30 edition): Houthi cruise missile at Riyadh, intercepted <a href="https://x.com/i/status/2126523001458078176">https://x.com/i/status/2126523001458078176</a>.</li>
+</ul>
+<p><strong>Sources:</strong> Anadolu <a href="https://x.com/i/status/2126731805663637696">https://x.com/i/status/2126731805663637696</a> (https://v.aa.com.tr/4141588), <a href="https://x.com/i/status/2126689849751011457">https://x.com/i/status/2126689849751011457</a>, <a href="https://x.com/i/status/2126681904476729725">https://x.com/i/status/2126681904476729725</a>; Yahya Saree (Houthi spokesman) <a href="https://x.com/i/status/2126715918151815346">https://x.com/i/status/2126715918151815346</a>, <a href="https://x.com/i/status/2126725752695705815">https://x.com/i/status/2126725752695705815</a>; ship release (UKMTO via Anadolu) <a href="https://x.com/i/status/2126705585835905123">https://x.com/i/status/2126705585835905123</a>; IRNA (Iranian state media) <a href="https://x.com/i/status/2126709545963528612">https://x.com/i/status/2126709545963528612</a>; Reuters on the rial <a href="https://x.com/i/status/2126735422638162418">https://x.com/i/status/2126735422638162418</a>. Images: AA photo of coalition interception statement; IRNA image of the air-defence announcement <a href="https://pbs.twimg.com/media/HYOXDbkWIAAdTQL.jpg">https://pbs.twimg.com/media/HYOXDbkWIAAdTQL.jpg</a>.</p>
+<p><strong>Also reported since the afternoon:</strong></p>
+<ul>
+<li><strong>Claims:</strong> the Houthis say they shot down a Saudi ScanEagle off Jizan, the eighth of this type since the escalation began (statement via @MenchOsint <a href="https://x.com/i/status/2126717763230236733">https://x.com/i/status/2126717763230236733</a>); Houthi military media published footage of fighting at Al-Madaribah and Ras Al-Arah on the southern coast (https://x.com/i/status/2126670041005404661) and of strikes on vehicles of the Presidential Leadership Council forces in Lahej (https://x.com/i/status/2126684476990222379).</li>
+<li><strong>Gulf of Aden:</strong> UKMTO received a report that a vessel 64 nm south-west of Balhaf, Yemen, was boarded by unauthorised individuals who temporarily took control (@sentdefender <a href="https://x.com/i/status/2126691949079908452">https://x.com/i/status/2126691949079908452</a>); they later left the ship, the crew is unharmed and the voyage continues (UKMTO via @FaytuksNetwork <a href="https://x.com/i/status/2126727442521821491">https://x.com/i/status/2126727442521821491</a>).</li>
+<li><strong>Saudi Arabia:</strong> Saudi civil defence issued a danger alert for Jizan (Al Jazeera <a href="https://x.com/i/status/2126680374201712827">https://x.com/i/status/2126680374201712827</a>); possible impact in Al Shuqaiq (Jizan) after the coalition said it intercepted a ballistic missile (@MenchOsint <a href="https://x.com/i/status/2126682682104967394">https://x.com/i/status/2126682682104967394</a>); renewed airspace disruption over Riyadh at 15:45 without a public alert (https://x.com/i/status/2126696468920594469). The Houthis say they shot down a Saudi ScanEagle drone off Jizan (image: <a href="https://pbs.twimg.com/media/HYOeh30XAAEHeQ0.jpg">https://pbs.twimg.com/media/HYOeh30XAAEHeQ0.jpg</a>).</li>
+</ul>
+<h2 id="s2">Update: Iran blockade war — Tehran says Hormuz stays closed</h2>
+<ul>
+<li><strong>Facts:</strong> Iran&rsquo;s army chief, Maj. Gen. Amir Hatami, says the Strait of Hormuz will remain closed until Iran&rsquo;s conditions are met (Tasnim via Al Jazeera <a href="https://x.com/i/status/2126730688531660916">https://x.com/i/status/2126730688531660916</a>). Deputy commander Nozar Nemati says the “enemy” lacks the capability and will for a ground war (Al Jazeera <a href="https://x.com/i/status/2126712155550478622">https://x.com/i/status/2126712155550478622</a>). The rial fell to nearly 3 million to the dollar under sanctions and the blockade (Reuters <a href="https://x.com/i/status/2126735422638162418">https://x.com/i/status/2126735422638162418</a>).</li>
+<li><strong>Europe:</strong> Al Jazeera names the two Italians killed in Thursday&rsquo;s drone strike on a military site in Kuwait as Antonio Saccoccio, 65, and Emanuele Lo Russo, 36; experts warn it could worsen Tehran–EU ties (https://x.com/i/status/2126678828651340116). A Norwegian budget airline has folded under fuel costs driven by the Hormuz crisis (Al Jazeera <a href="https://x.com/i/status/2126673704168137013">https://x.com/i/status/2126673704168137013</a>; airline not named in the post).</li>
+<li><strong>Iraq:</strong> a high-level Iraqi security delegation is in Tehran on smuggling and border control (https://x.com/i/status/2126667053079650456), and Baghdad is fortifying the Hawizeh Marshes border (https://x.com/i/status/2126693879537643543); Trump backed PM Ali al-Zaidi&rsquo;s campaign against oil smuggling as Baghdad confronts Kataib Hezbollah (Al Jazeera <a href="https://x.com/i/status/2126647951753900319">https://x.com/i/status/2126647951753900319</a>).</li>
+<li><strong>Why it matters:</strong> energy prices and European lives are directly exposed; a prolonged closure hits Europe harder than the US.</li>
+</ul>
+<p><strong>What to watch:</strong> whether Tehran attaches concrete conditions to reopening Hormuz, further tanker incidents near Khasab, and EU–Iran relations after the deaths of two Italians in Kuwait.</p>
+<h2 id="s3">Ukraine war: EU money, a €450m Saab radar order and the Libya fallout</h2>
+<ul>
+<li><strong>EU:</strong> in a speech relayed by @ClashReport (original not checked), Commission President von der Leyen said Ukraine faces a €70 billion financing gap, presented the “Instrument for Coordinated Support for Ukraine” with €45 billion, said Ukraine will only repay once Russia pays for war damage, put EU support since the start of the Ukraine war above €235 billion, said Russia lost more territory than it gained in September and October, and announced a ban on Russian teams competing under the Russian flag in the EU (https://x.com/i/status/2126732633786744978, <a href="https://x.com/i/status/2126733011127537982">https://x.com/i/status/2126733011127537982</a>, <a href="https://x.com/i/status/2126732601423777891">https://x.com/i/status/2126732601423777891</a>, <a href="https://x.com/i/status/2126731805298483424">https://x.com/i/status/2126731805298483424</a>, <a href="https://x.com/i/status/2126733864848740811">https://x.com/i/status/2126733864848740811</a>).</li>
+<li><strong>Industry:</strong> Saab won a €450 million ($492 million) order from Ukraine for Giraffe 1X mobile air-surveillance radars, deliveries from 2027 (Reuters <a href="https://x.com/i/status/2126731631104815592">https://x.com/i/status/2126731631104815592</a>; @FaytuksNetwork <a href="https://x.com/i/status/2126726209224765477">https://x.com/i/status/2126726209224765477</a>).</li>
+<li><strong>Libya (Update):</strong> Zelensky acknowledged the naval operation against Russian vessels in Libya was not coordinated beforehand with European allies (@FaytuksNetwork <a href="https://x.com/i/status/2126726450426376271">https://x.com/i/status/2126726450426376271</a>); eastern Libya&rsquo;s government seeks compensation from Ukraine for the Benghazi strike (@ClashReport <a href="https://x.com/i/status/2126713538110492739">https://x.com/i/status/2126713538110492739</a>).</li>
+<li><strong>Front:</strong> geolocated footage shows continued Ukrainian presence in south-east Kostiantynivka and positions south-east of Dobropillia (@RALee85 <a href="https://x.com/i/status/2126717186802913616">https://x.com/i/status/2126717186802913616</a>, <a href="https://x.com/i/status/2126716737861439772">https://x.com/i/status/2126716737861439772</a>).</li>
+</ul>
+<p><strong>What to watch:</strong> the legal design and member-state backing of the new €45 billion Ukraine instrument; Italian and Libyan follow-up to the Benghazi strike.</p>
+<h2 id="s4">European defence and hybrid threats</h2>
+<ul>
+<li>Bloomberg reports the EU is preparing tens of billions of euros in loans and grants to replace US war-fighting capabilities, with integrated air and missile defence and ISR as priorities (via @ClashReport <a href="https://x.com/i/status/2126698881945850107">https://x.com/i/status/2126698881945850107</a>) — in line with CEAFE&rsquo;s view that only joint European effort can close these gaps.</li>
+<li>OCCAR completed the VBAE pre-design phase for France and Belgium, awarded to KNDS France and Arquus (@defpostmedia <a href="https://x.com/i/status/2126656542309073079">https://x.com/i/status/2126656542309073079</a>).</li>
+<li>IISS: recorded Russian-linked sabotage in Europe rose 16% in the 12 months to September 2026 (https://x.com/i/status/2126697641828376677). RAND published a deterrence framework against attacks on undersea infrastructure (https://x.com/i/status/2126731851465163034).</li>
+</ul>
+<p><strong>Why it matters for Europe:</strong> replacing US enablers (air and missile defence, ISR) with European capability is the core test of strategic autonomy.</p>
+<p><strong>What to watch:</strong> the size and financing model of the EU package when it is formally presented.</p>
+    </article>
+    <footer class="doc-footer">
+<p>CEAFE daily briefing — Conflicts. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
+    </footer>
+  </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+</body>
+</html>
