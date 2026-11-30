@@ -10,7 +10,7 @@ The EU’s 27 trade ministers, meeting in Brussels under the Irish Presidency, h
 
 On the Section 301 tariffs, Šefčovič said: “We strongly reject the premise that Europe is a source of overcapacity. To the contrary, we are among the economies most exposed to it,” while adding that efforts to stabilise EU–US trade relations are “bearing fruit” (Euronews; Newsquawk; Bloomberg Government). Euronews reports that the new US duties of 15% on top of most-favoured-nation rates raise questions about the Turnberry agreement (July 2025), which caps US tariffs on most EU goods at 15%. The US mission to the EU also told Euronews that Washington opposes the EU-wide digital levy proposed by European Council President António Costa in the budget talks. The ministers also discussed the EU’s forthcoming trade diversification instrument and EU–CPTPP ties (Irish Presidency).
 
-*CEAFE: These contrasts explain why CEAFE insists that Europeans organise ourselves as a single actor, not as twenty-seven markets.*
+*These contrasts explain why CEAFE insists that Europeans organise ourselves as a single actor, not as twenty-seven markets.*
 
 **Why it matters for Europe:** this is the clearest official EU statement so far against the extraterritorial reach of US export controls. The MATCH Act would make European export policy towards China a condition for access to US equipment, so a Dutch national decision would in practice be set in Washington. ASML is one of the few points where Europe has leverage; losing control over it would cost European autonomy and a bargaining chip. At the same time Brussels is again absorbing new tariffs while saying relations are “bearing fruit”. A firm, joint EU line, using the instruments it says remain available, is the only position with weight: no member state alone, not even the Netherlands, can resist this pressure.
 
@@ -113,7 +113,7 @@ Cheniere took a final investment decision (FID) on Phase 1 of the Sabine Pass (L
 
 At her last hearing before the European Parliament’s ECON committee, ECB President Christine Lagarde said euro-area headline inflation rose to 4.0% in October (3.8% in September), driven by energy inflation of 21.0%, while core inflation edged up to 2.6% and wages show no material response so far. After hikes in June and September and a hold in October, “a measured approach to policy decisions remains appropriate”; new projections come on 17 December (ECB). On industrial policy she warned that “twenty-seven separate national policies risk fragmenting the single market” and that “Europe needs to truly act as Europe” (ECB). Destatis’ flash estimate puts German inflation at 2.6% in November (October 2.8%), HICP 2.7%, core 2.2%, energy +9.6% year on year, helped by a fuel tax cut until end-December (Destatis; Reuters via StreetInsider).
 
-**Why it matters for Europe:** the energy shock from the Gulf war keeps European inflation about twice the target and pushes rates up while US gas is far cheaper; this is a competitiveness gap for European industry. Lagarde’s line on industrial policy matches the CEAFE view: only at EU scale can Europe compete.
+**Why it matters for Europe:** the energy shock from the Gulf war keeps European inflation about twice the target and pushes rates up while US gas is far cheaper; this is a competitiveness gap for European industry. Lagarde’s line on industrial policy matches CEAFE: only at EU scale can Europe compete.
 
 **Key facts**
 - Euro area Q3 GDP +0.4% q/q; unemployment 6.5% in September (ECB).
