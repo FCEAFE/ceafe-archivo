@@ -22,7 +22,7 @@ The Wall Street Journal, citando a funcionarios occidentales, informa de que esp
 
 Rubio: «Nada de lo que cualquier país esté haciendo ahora por Irán va a cambiar su capacidad de combatir ni la dinámica del conflicto». Añadió que Trump «no ve necesaria una acción militar ahora mismo» porque «la campaña económica está teniendo un impacto devastador en Irán».
 
-**Por qué importa para Europa:** según el propio WSJ, el alcance cubriría «toda Europa». Europa quedaría al alcance de un programa sobre el que no tiene nada que decir, mientras los términos de la guerra se fijan en Washington y Teherán.
+**Por qué importa para Europa:** según el propio WSJ, el alcance cubriría «toda Europa». Es una guerra en la que los europeos no tenemos influencia, mientras sus términos se fijan en Washington y Teherán.
 
 **Qué vigilar:** un desmentido o una confirmación oficial rusa (Exteriores, Roscosmos).
 

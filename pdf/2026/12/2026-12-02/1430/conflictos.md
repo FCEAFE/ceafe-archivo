@@ -22,7 +22,7 @@ The Wall Street Journal, citing Western officials, reports that specialists from
 
 Rubio: "There is nothing any country is doing for Iran right now that's gonna change their ability to fight or the dynamics of the conflict". He added that Trump "sees no need for military action right now" because "the economic campaign is having a devastating impact on Iran".
 
-**Why it matters for Europe:** by the WSJ's own account, the range would cover "all of Europe". Europe would sit inside the reach of a programme it has no say over, while the terms of the war are set in Washington and Tehran.
+**Why it matters for Europe:** by the WSJ's own account, the range would cover "all of Europe". It is a war in which Europeans have no influence, while its terms are set in Washington and Tehran.
 
 **What to watch:** an official Russian denial or confirmation (MFA, Roscosmos).
 

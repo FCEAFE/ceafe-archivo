@@ -10,7 +10,7 @@ TotalEnergies said on 2 December that it had signed an agreement with the insolv
 
 Enerparc filed for insolvency at the Hamburg court in early September after failing to finance solar-plus-storage projects, pv magazine reports. The administrator ran an international process with more than ten binding offers. About 600 jobs are at stake; how many are kept will be negotiated with the works council.
 
-Here a European group, not a US fund, picked up a strategic energy asset in distress, so the plants, the pipeline and the trading know-how stay in European hands. Contrast this with recent cases in the tracker, such as Accenture–IAV and Tesla–EMAG. Sales out of insolvency are exactly when an EU fund for strategic companies would matter: CEAFE advocates an EU fund that takes stakes in such companies when they run into financial difficulty, so they stay under the European flag.
+Here a European group, not a US fund, picked up a strategic energy asset in distress, so the plants, the pipeline and the trading know-how stay in European hands. Contrast this with recent cases in the tracker, such as Accenture–IAV and Tesla–EMAG. CEAFE considers it positive, because the company stays European.
 
 **Why it matters for Europe:** Germany’s solar build-out relies on developers that borrowed before securing buyers for their power, and falling auction prices are now pushing them under (Handelsblatt). Who buys these portfolios decides who controls a growing share of Europe’s generation and grid-balancing capacity.
 

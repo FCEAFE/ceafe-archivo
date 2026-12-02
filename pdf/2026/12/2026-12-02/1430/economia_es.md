@@ -10,7 +10,7 @@ TotalEnergies anunció el 2 de diciembre que ha firmado con el administrador con
 
 Según pv magazine, Enerparc solicitó el concurso ante el juzgado de Hamburgo a principios de septiembre, tras no lograr financiación para proyectos solares con almacenamiento. El administrador abrió un proceso internacional que recibió más de diez ofertas vinculantes. Hay unos 600 empleos en juego; cuántos se conservan se negociará con el comité de empresa.
 
-En este caso ha sido un grupo europeo, y no un fondo estadounidense, quien se ha quedado con un activo energético estratégico en apuros, de modo que las plantas, la cartera de proyectos y el conocimiento comercial siguen en manos europeas. Es lo contrario de casos recientes del registro, como Accenture–IAV o Tesla–EMAG. Las ventas en concurso son justo el momento en que haría falta un fondo europeo: CEAFE defiende un fondo de la UE que entre en el capital de estas empresas cuando atraviesen dificultades, para que sigan bajo pabellón europeo.
+En este caso ha sido un grupo europeo, y no un fondo estadounidense, quien se ha quedado con un activo energético estratégico en apuros, de modo que las plantas, la cartera de proyectos y el conocimiento comercial siguen en manos europeas. Es lo contrario de casos recientes del registro, como Accenture–IAV o Tesla–EMAG. CEAFE lo considera positivo, porque la empresa sigue siendo europea.
 
 **Por qué importa para Europa:** la expansión solar alemana depende de promotores que se endeudaron antes de asegurar compradores para su electricidad, y la caída de precios en las subastas los está hundiendo (Handelsblatt). Quien compre estas carteras controlará una parte creciente de la generación y de la capacidad de equilibrio de la red en Europa.
 
