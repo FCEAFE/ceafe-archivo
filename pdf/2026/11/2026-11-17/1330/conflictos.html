@@ -332,12 +332,14 @@ figcaption {
 }
 
 
-@page {
-  /* Extra bottom margin so body text clears the stamped steel bar (~21 mm from the edge). */
-  margin: 12mm 14mm 24mm 14mm;
-}
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
 @media print {
   .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
 }
 .steel-footer {
   position: fixed;
@@ -385,6 +387,7 @@ figcaption {
     bottom: auto;
     margin: 12mm auto 4mm;
   }
+  .steel-footer-spacer { display: none; }
 }
 
   </style>
@@ -398,17 +401,16 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> Conflicts / Conflictos</li>
-<li><strong>Window covered:</strong> new items since the 07:30 edition, about 05:45 to 11:55 on 17 November 2026, Europe/Madrid.</li>
-<li><strong>Compiled from:</strong> posts already collected by the CEAFE monitoring bots this morning, the shared logs and @F_CEAFE posts (the Conflicts section&rsquo;s written brief was not ready for this edition).</li>
-</ul>
+<!-- ceafe-meta
+section: Conflicts / Conflictos
+window covered: new items since the 07:30 edition, about 05:45 to 11:55 on 17 November 2026, Europe/Madrid.
+compiled from: posts already collected by the CEAFE monitoring bots this morning, the shared logs and @F_CEAFE posts (the Conflicts section's written brief was not ready for this edition).
+-->
 <h2 id="s1">Update: Zelensky hails an &ldquo;unprecedented operation&rdquo; against the Crimean Bridge; OSINT mappers say the Sea of Azov is cut off</h2>
 <p><strong>President Zelensky thanked Ukraine&rsquo;s Security Service (SBU), the Defence Forces and Ukraine&rsquo;s weapons manufacturers on 17 November for &ldquo;an unprecedented operation in response to&rdquo; Russian strikes on Ukraine&rsquo;s infrastructure, a reference to the overnight attack on the Crimean (Kerch) Bridge covered in the 07:30 edition.</strong></p>
 <p>The OSINT account AMK Mapping wrote that, besides destroying the roadway section and stopping vehicle traffic, debris from the collapsed span has blocked ships from passing through the channel below, &ldquo;effectively cutting off the Sea of Azov&rdquo; and its ports. CEAFE has not been able to verify that claim independently. Russia struck Kyiv&rsquo;s North and South bridges late on Monday, as reported in the 07:30 edition.</p>
-<p><strong>Why it matters for Europe.</strong> If confirmed, the closure of the Kerch Strait would hit Russia&rsquo;s logistics to Crimea and the Azov ports, while peace talks continue and Moscow has still not accepted the European negotiating team.</p>
-<p><strong>What to watch.</strong> Official Russian statements or satellite imagery on the state of the channel, and any Russian retaliation against Ukrainian infrastructure.</p>
-<p><strong>Sources</strong></p>
+<p>If confirmed, the closure of the Kerch Strait would hit Russia&rsquo;s logistics to Crimea and the Azov ports, while peace talks continue and Moscow has still not accepted the European negotiating team.</p>
+<p>Official Russian statements or satellite imagery on the state of the channel, and any Russian retaliation against Ukrainian infrastructure.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122623023488393517">Volodymyr Zelensky on X</a></li>
 <li><a href="https://x.com/i/status/2122577821516399058">AMK Mapping on X</a></li>
@@ -418,9 +420,8 @@ figcaption {
 <h2 id="s2">Update: Iran&rsquo;s IRGC claims a drone strike on a US radar in Bahrain, as Qatar says mediation continues</h2>
 <p><strong>Iran&rsquo;s Revolutionary Guard (IRGC) said it carried out a drone attack on the morning of 17 November against a US radar system at Isa Air Base in Bahrain, Al Jazeera reported, and Reuters reported that Iran had attacked a US military radar in Bahrain with drones.</strong></p>
 <p>Qatar&rsquo;s foreign ministry spokesman Majed al-Ansari said mediation to end what Al Jazeera calls the &ldquo;US-Israel war on Iran&rdquo; is still under way, and that a meeting with Iranian officials would take place within hours. The 07:30 edition covered the tanker attacks in Hormuz and the arrival of a third US carrier.</p>
-<p><strong>Why it matters for Europe.</strong> A strike on a US installation in a Gulf state widens the war&rsquo;s geography to the bases that also protect European shipping and energy supplies. Europe is a bystander in the mediation, which runs through Qatar.</p>
-<p><strong>What to watch.</strong> Any US response, damage reports from Bahrain and the outcome of the Qatari meeting with Iranian officials.</p>
-<p><strong>Sources</strong></p>
+<p>A strike on a US installation in a Gulf state widens the war&rsquo;s geography to the bases that also protect European shipping and energy supplies. Europe is a bystander in the mediation, which runs through Qatar.</p>
+<p>Any US response, damage reports from Bahrain and the outcome of the Qatari meeting with Iranian officials.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122592885505994840">Al Jazeera English on X (IRGC claim)</a></li>
 <li><a href="https://x.com/i/status/2122638438096638262">Reuters on X</a></li>
@@ -431,9 +432,8 @@ figcaption {
 <h2 id="s3">Regulators from 38 countries warn of a growing risk of a nuclear accident in Ukraine this winter</h2>
 <p><strong>Nuclear safety regulators representing 38 countries said on 17 November that the risk of a nuclear accident in Ukraine is increasing this winter, and urged Russia to stop its attacks on the country&rsquo;s power infrastructure, Reuters reported.</strong></p>
 <p>Nuclear plants depend on stable grid power for cooling and safety systems, which is why regulators link the risk to strikes on the power network.</p>
-<p><strong>Why it matters for Europe.</strong> A nuclear accident in Ukraine would directly affect EU territory. It is a reminder that Ukraine&rsquo;s security is European security.</p>
-<p><strong>What to watch.</strong> Statements by the IAEA and any new strikes on Ukraine&rsquo;s substations and power plants.</p>
-<p><strong>Sources</strong></p>
+<p>A nuclear accident in Ukraine would directly affect EU territory. It is a reminder that Ukraine&rsquo;s security is European security.</p>
+<p>Statements by the IAEA and any new strikes on Ukraine&rsquo;s substations and power plants.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122635859958632823">Reuters on X</a></li>
 <li><a href="https://reut.rs/3UZkLBy">Reuters: risk of nuclear accident in Ukraine increasing</a></li>
@@ -442,9 +442,8 @@ figcaption {
 <h2 id="s4">Komyshuvakha: search ends with 72 dead, one of the deadliest strikes of the war</h2>
 <p><strong>Ukraine&rsquo;s Foreign Ministry said on 17 November that search and rescue operations in Komyshuvakha, in the Zaporizhzhia region, are complete.</strong></p>
 <p>It said the Russian strike on the settlement on 2 November was one of the deadliest attacks of the full-scale war, killing 72 people, among them rescuers, police officers and school and administrative staff.</p>
-<p><strong>Why it matters for Europe.</strong> The toll comes as Europeans try to secure a role in the peace talks; any settlement will have to address accountability for strikes on civilians.</p>
-<p><strong>What to watch.</strong> International reactions and any investigation by the International Criminal Court or the UN.</p>
-<p><strong>Sources</strong></p>
+<p>The toll comes as Europeans try to secure a role in the peace talks; any settlement will have to address accountability for strikes on civilians.</p>
+<p>International reactions and any investigation by the International Criminal Court or the UN.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122632559376908719">Ukraine&rsquo;s Foreign Ministry on X</a></li>
 </ul>
@@ -458,6 +457,6 @@ figcaption {
 <p>CEAFE daily briefing — Conflicts. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
-<div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

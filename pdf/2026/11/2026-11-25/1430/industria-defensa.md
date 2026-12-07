@@ -1,30 +1,26 @@
 # Defence Industry — 25 November 2026, 14:30 edition
 
-- **Section:** Defence Industry / Industria de Defensa
-- **Window covered:** Wednesday 25 November from about 07:00 to about 13:30 Europe/Madrid: everything new since the 08:30 edition.
-- **Compiled from:** the CEAFE Defence Industry section brief, the posts of @F_CEAFE and the CEAFE X archive.
-
 ## Indra's Forward2030: Spain's defence champion aims to more than double in size by 2030
 
 At its investor day on 25 November, Indra Group presented its Forward2030 strategic plan (Indra press release). Targets: revenue above €12bn in 2030 (more than double the 2025 close), EBIT above €1.5bn with a margin over 12.5%, cash generation over €3.1bn in 2026–2030, and an ambition of €20bn revenue in 2035 with 50% earned abroad. Indra will put €1bn of its own money into R&D and €240m into reskilling. The group is reorganised around three axes, Defence and Space, Intelligent Technology and Critical Infrastructure, with IndraMind (sovereign AI, command and control and integration; portfolio of €400m) as the transversal layer. Its order book is over €22bn. Bloomberg reports that Indra raised its guidance as new chairman Ángel Simón presented the strategy.
 
-**Context:** Antecedentes: @F_CEAFE has followed Indra's role in European programmes: in July 2024 it reposted Lockheed Martin's SPY-7 radar manufacturing orders to Indra for Spain's F-110 frigates (a US radar at the heart of a Spanish ship); in February 2026 OCCAR signed the co-funding contract for the Indra-led REACT II electronic-attack programme ([X, Feb. 2026](https://x.com/i/status/2020096115614335173)); and on 9 November 2026 it reposted reports that Spain is negotiating with Germany to produce the future fighter, with Airbus and Indra taking on the project ([X, Nov. 2026](https://x.com/i/status/2119759031082315902)).
+@F_CEAFE has followed Indra's role in European programmes: in July 2024 it reposted Lockheed Martin's SPY-7 radar manufacturing orders to Indra for Spain's F-110 frigates (a US radar at the heart of a Spanish ship); in February 2026 OCCAR signed the co-funding contract for the Indra-led REACT II electronic-attack programme ([X, Feb. 2026](https://x.com/i/status/2020096115614335173)); and on 9 November 2026 it reposted reports that Spain is negotiating with Germany to produce the future fighter, with Airbus and Indra taking on the project ([X, Nov. 2026](https://x.com/i/status/2119759031082315902)).
 
 The contrast in scale makes clear that national strategies, however ambitious, are not enough against competitors of a different order of magnitude.
 
-**Why it matters for Europe:** a Spanish group setting out to become a "product company" in defence and space adds European scale. Even at €12bn, Indra would stay far below the large US primes; European growth plans only close that gap if they are joined to common programmes (FCAS, ESSOR, EDF) rather than run as national champions.
+A Spanish group setting out to become a "product company" in defence and space adds European scale. Even at €12bn, Indra would stay far below the large US primes; European growth plans only close that gap if they are joined to common programmes (FCAS, ESSOR, EDF) rather than run as national champions.
 
-Sources: [Indra Group](https://www.indragroup.com/es/noticias/indra-group-da-un-salto-al-futuro-y-doblara-su-tamano-como-lider-global-en-tecnologia-dual-para-sectores-criticos-conectando-sus-capacidades-y-potenciandolas-con-indramind); [Bloomberg post](https://x.com/business/status/2125487178926997732); [@IndraCompany](https://x.com/IndraCompany/status/2125552743159095401).
+[Indra Group](https://www.indragroup.com/es/noticias/indra-group-da-un-salto-al-futuro-y-doblara-su-tamano-como-lider-global-en-tecnologia-dual-para-sectores-criticos-conectando-sus-capacidades-y-potenciandolas-con-indramind); [Bloomberg post](https://x.com/business/status/2125487178926997732); [@IndraCompany](https://x.com/IndraCompany/status/2125552743159095401).
 
 ## Belgium opens Europe's largest satellite factory, which will build IRIS² satellites
 
 King Philippe inaugurated on 24 November Aerospacelab's "megafactory" in Charleroi, presented as the EU's largest satellite factory, with an annual capacity of about 500 satellites (Euronews/AFP). It is to produce satellites for the EU's IRIS² secure-connectivity constellation, the European answer to Starlink, with IRIS² production to start by the end of 2028. CEO Benoit Deper said the company grew from a "tiny startup" in 2018 to a player in Europe's "space sovereignty".
 
-**Context:** Antecedentes: @F_CEAFE has followed IRIS² since November 2022, when it argued that the EU should build R&D facilities so that new technologies are developed and mastered in Europe, "as with Galileo & Iris2" ([X, Nov. 2022](https://x.com/i/status/1594387040610623490)). In December 2024 ESA agreed to support the constellation's development; on 31 August 2026 SES awarded OHB a contract worth almost €1bn for 18 MEO satellite platforms ([X, Aug. 2026](https://x.com/i/status/2094485921127170265)); and on 1 November 2026 Canada's MDA Space secured a €64m IRIS² antenna agreement.
+@F_CEAFE has followed IRIS² since November 2022, when it argued that the EU should build R&D facilities so that new technologies are developed and mastered in Europe, "as with Galileo & Iris2" ([X, Nov. 2022](https://x.com/i/status/1594387040610623490)). In December 2024 ESA agreed to support the constellation's development; on 31 August 2026 SES awarded OHB a contract worth almost €1bn for 18 MEO satellite platforms ([X, Aug. 2026](https://x.com/i/status/2094485921127170265)); and on 1 November 2026 Canada's MDA Space secured a €64m IRIS² antenna agreement.
 
-**Why it matters for Europe:** mass satellite production in a former industrial city is the kind of intra-European capacity that reduces dependence on SpaceX/Starlink; it only pays off if IRIS² keeps its funding (see item 3).
+Mass satellite production in a former industrial city is the kind of intra-European capacity that reduces dependence on SpaceX/Starlink; it only pays off if IRIS² keeps its funding (see item 3).
 
-Sources: [Euronews](https://l.euronews.com/eLw0) (via [@euronews](https://x.com/euronews/status/2125526486501228975)).
+[Euronews](https://l.euronews.com/eLw0) (via [@euronews](https://x.com/euronews/status/2125526486501228975)).
 
 ## Update: Kubilius warns a 30% cut to defence and space in the next EU budget would endanger IRIS² and EU defence projects
 
@@ -32,25 +28,25 @@ EU Defence and Space Commissioner Andrius Kubilius wrote on X that "drastic cuts
 
 Europe has resources; what it lacks, time and again, is the scale that only joint action can provide.
 
-**Why it matters for Europe:** no member state can fund IRIS² or an air shield alone; cutting the common budget pushes capitals back to national, often US, off-the-shelf purchases.
+No member state can fund IRIS² or an air shield alone; cutting the common budget pushes capitals back to national, often US, off-the-shelf purchases.
 
-Sources: [@KubiliusA 1/2](https://x.com/KubiliusA/status/2125565352578859346), [2/2](https://x.com/KubiliusA/status/2125565356127268997).
+[@KubiliusA 1/2](https://x.com/KubiliusA/status/2125565352578859346), [2/2](https://x.com/KubiliusA/status/2125565356127268997).
 
 ## Germany's 2027 budget lifts defence spending to €139.4bn
 
 Germany plans total defence spending of €139.4bn in 2027, up €31.2bn from €108.2bn in 2026: €109.7bn in the regular budget plus €29.6bn from the Bundeswehr special fund set up in 2022 (Anadolu, citing the budget approved by the Bundestag budget committee, to be voted this week). Procurement is planned to exceed €60bn. Development aid falls to €9.58bn from €10.05bn and UN contributions are cut.
 
-**Why it matters for Europe:** the biggest European procurement budget will shape the market; whether those €60bn+ go to European suppliers or to US systems (F-35, P-8, Arrow, Patriot) decides how much European industry gains.
+The biggest European procurement budget will shape the market; whether those €60bn+ go to European suppliers or to US systems (F-35, P-8, Arrow, Patriot) decides how much European industry gains.
 
-Sources: [Anadolu](https://v.aa.com.tr/4137005).
+[Anadolu](https://v.aa.com.tr/4137005).
 
 ## Czech engine maker PBS Aerospace aims to double its US production capacity
 
 Defense News reports that Czech jet engine producer PBS Aerospace aims to at least double its manufacturing capacity in the United States, to grow as a supplier of small turbojets for US drones and missiles. Defense News also reports that Italian officials say Italy reached defence and domestic-security spending equal to 2.8% of GDP in 2026, a figure not visible in the defence budget itself. (Index summaries only; full articles not fetched.)
 
-**Why it matters for Europe:** a European engine maker expanding in the US serves US programmes under US rules; Europe's own drone and missile programmes need the same small-engine capacity at home.
+A European engine maker expanding in the US serves US programmes under US rules; Europe's own drone and missile programmes need the same small-engine capacity at home.
 
-Sources: [Defense News Europe](https://www.defensenews.com/global/europe/).
+[Defense News Europe](https://www.defensenews.com/global/europe/).
 
 ## Space: Bulgaria's EnduroSat books two New Glenn launches; White House seeks $2bn more for Artemis
 
@@ -63,7 +59,7 @@ Sources: [Defense News Europe](https://www.defensenews.com/global/europe/).
 
 These figures show how the size of European states leaves them unable to compete alone against much larger global powers.
 
-Sources: [SpaceNews EnduroSat](https://spacenews.com/satellite-maker-endurosat-books-two-dedicated-new-glenn-launches/); [SpaceNews Artemis](https://spacenews.com/white-house-seeks-an-additional-2-billion-for-artemis-in-2027/); [SpaceNews data centres](https://spacenews.com/european-companies-seek-supporting-roles-on-orbital-data-center-projects/); [@esa](https://x.com/esa/status/2125545327159869615).
+[SpaceNews EnduroSat](https://spacenews.com/satellite-maker-endurosat-books-two-dedicated-new-glenn-launches/); [SpaceNews Artemis](https://spacenews.com/white-house-seeks-an-additional-2-billion-for-artemis-in-2027/); [SpaceNews data centres](https://spacenews.com/european-companies-seek-supporting-roles-on-orbital-data-center-projects/); [@esa](https://x.com/esa/status/2125545327159869615).
 
 ## European round-up
 
@@ -79,4 +75,4 @@ Sources: [SpaceNews EnduroSat](https://spacenews.com/satellite-maker-endurosat-b
 - **Africa:** Reuters on insurgents in Mali, Burkina Faso and Niger using cheap commercial drones against government forces ([Reuters](https://reut.rs/4ARFZjW)).
 - **Israel:** Elbit promotes its space cameras for intelligence satellites ([@ElbitSystemsLtd](https://x.com/ElbitSystemsLtd/status/2125481601282736444)).
 
-**Arms sales / M&A:** no new M&A involving European defence or space firms and no new arms-sales notifications found in this window; FMS/DCS pages to be checked at 20:30.
+No new M&A involving European defence or space firms and no new arms-sales notifications found in this window; FMS/DCS pages to be checked at 20:30.

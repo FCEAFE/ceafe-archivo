@@ -1,9 +1,5 @@
 # Conflicts — 28 November 2026, 14:30 edition
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** from about 18:55 on Friday 27 November to about 13:30 on Saturday 28 November, Europe/Madrid: everything new since the Friday 20:30 edition.
-- **Compiled from:** the CEAFE Conflicts section brief, the posts of @F_CEAFE and the CEAFE X archive.
-
 ## Update: US–Iran blockade: mines, a disputed strike and Trump's timing
 
 - **Facts:** CENTCOM says it disabled *Pacific Archer* with a precision strike on its stern on 26 Nov (@sentdefender https://x.com/i/status/2126514662971724034). The IRGC says two tankers hit mines near Khasab and in the eastern Strait (Al Jazeera https://x.com/i/status/2126442190276591784). Iran's Navy commander claims CENTCOM charges $2.5 million per ship escorted through the southern corridor, with no refund if the ship is hit (@MenchOsint https://x.com/i/status/2126420765377482900); this is an Iranian claim. The IMO Secretary-General, Arsenio Dominguez, told Al Jazeera the IMO has no information on any Iran–Oman agreement to regulate traffic in the Strait (https://x.com/i/status/2126567092963209320). Trump says victory over Iran will come “whenever I want it” but he is giving the regime “a chance to be smart” (@FaytuksNetwork https://x.com/i/status/2126378283633684836; primary video not checked).

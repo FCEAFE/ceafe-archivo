@@ -1,20 +1,14 @@
 # World — 17 November 2026
 
-- **Section:** World / Actualidad
-- **Window covered:** 16 November 2026 about 19:00 to 17 November about 06:00 Europe/Madrid (18:00–05:00 UTC): only items new since the 20:30 brief.
-- **Compiled from:** the CEAFE World section brief, the shared logs and @F_CEAFE posts.
-
 ## Update: Europe's full negotiating team joins the Ukraine talks for the first time, but Moscow has not accepted it
 
 **On the evening of 16 November, Ukrainian, US and European negotiators held a team-level call.**
 
 Volodymyr Zelensky said that "for the first time, Europe was represented in this discussion by the full group of those who will represent it in negotiations with the Russians": France, Germany, the United Kingdom, Italy and Poland, the European Commission, the European Council and a NATO representative. US envoys Steve Witkoff and Jared Kushner joined online. Zelensky called the discussion "difficult" and said the result was a meeting in Berlin within the Coalition of the Willing to agree "concrete joint steps"; Germany hosts that summit on Thursday 19 November, with more than 20 leaders expected (France 24, Kyiv Post). Kushner wrote that he and Witkoff had first spoken with Kremlin aide Yuri Ushakov and that the call with Europeans discussed "how to facilitate direct engagement between Europe and Russia, which has been largely absent over the past four years". According to Al Jazeera, Ushakov said Russia has not agreed to expand the talks beyond the Russian, Ukrainian and US delegations, and no date has been set for the next round. Hours later, Kyiv's mayor Vitali Klitschko reported Russian ballistic-missile hits on the North and South bridges over the Dnipro, with water and heating cuts, while Russian-installed authorities said Ukraine struck the Kerch Bridge for a second night.
 
-**Why it matters for Europe.** Europe has now fielded a team, but it is a team of five capitals plus the institutions rather than one voice. Italian senator Carlo Calenda, reposted by @F_CEAFE, called the choice not to mandate the European Council President to represent all of Europe "a resounding own goal", blaming "the political dwarfs who lead the European states". Russia can exploit a group format by refusing it outright, as Ushakov is doing, or by dealing with each capital separately. And on 19 November, while Europe meets in Berlin, Washington, Beijing and Moscow will meet in Shenzhen.
+Europe has now fielded a team, but it is a team of five capitals plus the institutions rather than one voice. Italian senator Carlo Calenda, reposted by @F_CEAFE, called the choice not to mandate the European Council President to represent all of Europe "a resounding own goal", blaming "the political dwarfs who lead the European states". Russia can exploit a group format by refusing it outright, as Ushakov is doing, or by dealing with each capital separately. And on 19 November, while Europe meets in Berlin, Washington, Beijing and Moscow will meet in Shenzhen.
 
-**What to watch.** Berlin Coalition of the Willing summit and the Witkoff/Kushner meeting on 19 Nov; whether the Kremlin accepts the European team; Commission financing proposal for Ukraine (expected Wednesday).
-
-**Sources**
+Berlin Coalition of the Willing summit and the Witkoff/Kushner meeting on 19 Nov; whether the Kremlin accepts the European team; Commission financing proposal for Ukraine (expected Wednesday).
 
 - [Zelensky](https://x.com/i/status/2122406253024682188)
 - [Kushner](https://x.com/i/status/2122397087115698445)
@@ -37,11 +31,9 @@ Volodymyr Zelensky said that "for the first time, Europe was represented in this
 
 Afterwards Babiš told reporters that the Czech Republic should buy more air-defence systems as soon as possible rather than wait until 2030, because a unified European air-defence solution will probably not be found (ČTK). The delegation met the makers of Israel's Arrow 3, and Babiš also mentioned Barak, which Slovakia has bought. Defence Minister Jaromír Zůna said Prague is ready to sign for more Spyder All-in-One systems around the turn of the year and then open a tender for protection against tactical ballistic missiles. Netanyahu said "Israeli air defense systems are already protecting Czech skies", that "Europe is not a spectator; Europe is a target", and praised Babiš: "There are weak leaders who turn their backs on Israel, and you stand tall" (Israeli PMO).
 
-**Why it matters for Europe.** This is a Member State deciding on its own, and in public, that Europe will not deliver, and buying from outside the Union. Every crown spent on Arrow 3, Barak or Spyder is industrial work, R&D and data control that leave Europe, and future upgrades depend on a non-European supplier. European alternatives exist (MBDA's SAMP/T NG and CAMM, Diehl's IRIS-T SLM, Kongsberg/Raytheon NASAMS). Babiš's reasoning, "Europe won't agree, so we buy abroad", also makes itself true: national purchases are exactly what stops a European solution from forming. The visit also shows Prague breaking with the line of the governments that Netanyahu calls "weak", on the same day Germany's foreign minister asked Israel to let more aid into Gaza before winter (Anadolu).
+This is a Member State deciding on its own, and in public, that Europe will not deliver, and buying from outside the Union. Every crown spent on Arrow 3, Barak or Spyder is industrial work, R&D and data control that leave Europe, and future upgrades depend on a non-European supplier. European alternatives exist (MBDA's SAMP/T NG and CAMM, Diehl's IRIS-T SLM, Kongsberg/Raytheon NASAMS). Babiš's reasoning, "Europe won't agree, so we buy abroad", also makes itself true: national purchases are exactly what stops a European solution from forming. The visit also shows Prague breaking with the line of the governments that Netanyahu calls "weak", on the same day Germany's foreign minister asked Israel to let more aid into Gaza before winter (Anadolu).
 
-**What to watch.** Czech army's choice of systems after the delegation returns; any European (EDA/ESSI) reaction; Babiš's meetings with Israel's coalition negotiators on 17 Nov.
-
-**Sources**
+Czech army's choice of systems after the delegation returns; any European (EDA/ESSI) reaction; Babiš's meetings with Israel's coalition negotiators on 17 Nov.
 
 - [Israeli PMO](https://x.com/i/status/2122410836203295031)
 - [Netanyahu](https://x.com/i/status/2122398654678085671)
@@ -58,11 +50,9 @@ Afterwards Babiš told reporters that the Czech Republic should buy more air-def
 
 It was their third meeting since Carney took office and their second in China this year. The two sides extended and expanded their preliminary trade arrangement: China gives tariff relief on about C$400m of Canadian exports (C$116m of frozen pork, C$285m of fish and seafood), and Canada extends by two years its remission of tariffs on some Chinese steel and aluminium, adding 32 more tariff items "for which Canadian supply is insufficient or unavailable" (Office of the Prime Minister of Canada). Ottawa says it has restored market access for more than 90% of the trade hit by tariff actions, nearly C$7.5bn of exports. Bloomberg and AP frame the meeting as Canada looking beyond the United States for trade. Beijing, for its part, said the first Xi–Trump–Putin summit on 19 November would be "conducive to global stability" and recalled that the three countries "fought side by side" in the Second World War. Kyodo read this as a veiled warning to Japan, whose government said it would "closely monitor" the three-way relations.
 
-**Why it matters for Europe.** Canada, a NATO member squeezed by US tariffs, is diversifying on its own terms. It cut its 100% EV tariff to 6.1% for a 49,000-vehicle quota in January and now trades steel remission for farm access. That is the kind of autonomous hedging CEAFE argues Europe should practise as a bloc rather than leaving each capital to deal alone. Meanwhile, the Washington Post reports that hours after the White House ordered Commerce to close the remote-access loophole for AI chips, Trump said he understood "both sides". US export-control pressure, which Europeans such as ASML apply in full, is bargained over in Washington's own talks with Beijing.
+Canada, a NATO member squeezed by US tariffs, is diversifying on its own terms. It cut its 100% EV tariff to 6.1% for a 49,000-vehicle quota in January and now trades steel remission for farm access. That is the kind of autonomous hedging CEAFE argues Europe should practise as a bloc rather than leaving each capital to deal alone. Meanwhile, the Washington Post reports that hours after the White House ordered Commerce to close the remote-access loophole for AI chips, Trump said he understood "both sides". US export-control pressure, which Europeans such as ASML apply in full, is bargained over in Washington's own talks with Beijing.
 
-**What to watch.** APEC CEO Summit (Putin speaks 18 Nov); Trump–Xi bilateral and the trilateral on 19 Nov; whether Japan's concerns are raised.
-
-**Sources**
+APEC CEO Summit (Putin speaks 18 Nov); Trump–Xi bilateral and the trilateral on 19 Nov; whether Japan's concerns are raised.
 
 - [PMO Canada](https://www.pm.gc.ca/en/news/news-releases/2026/11/17/prime-minister-carney-advances-canadas-strategic-partnership-china)
 - [CBC](https://www.cbc.ca/news/politics/canada-china-carney-xi-9.7424608)
@@ -83,11 +73,9 @@ It was their third meeting since Carney took office and their second in China th
 
 He called for reform of the Security Council and of the international financial institutions, an end to the "epic" suffering in Myanmar, and the release of Aung San Suu Kyi (UN News). It was his final ASEAN–UN summit before he leaves office at the end of the year. He named the "blockages in the Strait of Hormuz and the Red Sea" and the Black Sea situation as direct costs for the region. Malaysia's Anwar Ibrahim used the same summit to condemn forced displacement in the West Bank and call for full UN membership for Palestine (Anadolu). The 29th ASEAN Plus Three summit took place on 17 November. Donald Trump flies into Manila on 17 November for the first Quad leaders' meeting in two years before going on to China (Reuters), and Russia's Sergei Lavrov has arrived for the 21st East Asia Summit (Russian MFA, TASS).
 
-**Why it matters for Europe.** Asia's diplomatic week is running through formats where the EU has no seat (EAS, Quad, APEC trilateral), while Guterres's call for representation of "rising powers" implicitly questions the weight of the two European permanent members. Europe's influence in this region depends on acting as one trading and regulatory power.
+Asia's diplomatic week is running through formats where the EU has no seat (EAS, Quad, APEC trilateral), while Guterres's call for representation of "rising powers" implicitly questions the weight of the two European permanent members. Europe's influence in this region depends on acting as one trading and regulatory power.
 
-**What to watch.** Quad leaders' statement (watch for language on China, critical minerals and Pax Silica); EAS chair's statement.
-
-**Sources**
+Quad leaders' statement (watch for language on China, critical minerals and Pax Silica); EAS chair's statement.
 
 - [UN News](https://news.un.org/en/story/2026/11/1168809)
 - [UN News](https://x.com/i/status/2122473036645576804)
@@ -106,11 +94,9 @@ He called for reform of the Security Council and of the international financial 
 
 He said "Europe has missiles capable of carrying out effective strikes" and that talks with Germany, France, the UK and Italy are under way on "greater supplies of comparable weapons", and on destroying Russia's ballistic launchers. The same evening Vladimir Putin received Jo Yong-won, a secretary of the Workers' Party of Korea Central Committee, and told him that the participation of North Korean units "in the liberation of the Kursk Region has opened a new chapter in Russia–DPRK brotherhood in arms" (Russian MFA, Kremlin; official Russian sources).
 
-**Why it matters for Europe.** Kyiv is asking European capitals, not Washington, for long-range strike weapons. That is a test of whether Europe's own missile industry (MBDA's Storm Shadow/SCALP, Taurus) can be mobilised at scale, and of whether Europeans decide together or one by one.
+Kyiv is asking European capitals, not Washington, for long-range strike weapons. That is a test of whether Europe's own missile industry (MBDA's Storm Shadow/SCALP, Taurus) can be mobilised at scale, and of whether Europeans decide together or one by one.
 
-**What to watch.** Any European decision in Berlin on 19 Nov; Pyongyang's reaction to Trump's offer to meet Kim.
-
-**Sources**
+Any European decision in Berlin on 19 Nov; Pyongyang's reaction to Trump's offer to meet Kim.
 
 - [Zelensky); (Russian MFA (1)](https://x.com/i/status/2122395486216740928)
 - [Zelensky); (Russian MFA (2)](https://x.com/i/status/2122427826980941843)
@@ -125,11 +111,9 @@ He said "Europe has missiles capable of carrying out effective strikes" and that
 
 The hard Brexit we were given is not good enough for Britain." He said Friday's UK–EU summit in Brussels would mean "presenting legislation to Parliament next week", with nothing that crosses Labour's red lines before a general election. After the summit, he said, London will "initiate a discussion with our EU partners about options for our long-term relationship", to be presented to the next Parliament (GOV.UK transcript). In the same speech he pledged to "maintain our unique bond with the United States as our largest single trading partner and our key ally in defence", and said Britain would support mediators seeking a deal that ends the Iran war and reopens Hormuz.
 
-**Why it matters for Europe.** A British government now says publicly that leaving the EU did not work. At the same time, the UK keeps its defence anchored on the US (Trident, F-35, Skynet dependencies). Any security pact with the EU should be judged on whether it strengthens European industry, not only on access.
+A British government now says publicly that leaving the EU did not work. At the same time, the UK keeps its defence anchored on the US (Trident, F-35, Skynet dependencies). Any security pact with the EU should be judged on whether it strengthens European industry, not only on access.
 
-**What to watch.** Text of the UK bill; Friday's summit conclusions, especially any defence/SAFE participation terms.
-
-**Sources**
+Text of the UK bill; Friday's summit conclusions, especially any defence/SAFE participation terms.
 
 - [GOV.UK](https://www.gov.uk/government/speeches/pm-speech-at-the-lord-mayors-banquet-16-november-2026)
 - [BBC](https://www.bbc.co.uk/news/articles/crp3e1n5kezpo)

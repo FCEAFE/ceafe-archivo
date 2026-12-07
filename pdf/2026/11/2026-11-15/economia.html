@@ -331,6 +331,65 @@ figcaption {
   }
 }
 
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
   </style>
 </head>
 <body>
@@ -342,17 +401,16 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> Economy / Economía</li>
-<li><strong>Window covered:</strong> 14 November 2026, 15:00 to 15 November 2026, 15:00 Europe/Madrid</li>
-<li><strong>Compiled from:</strong> the R&amp;D / Technology list brief, Horizon Europe items in the EU brief, and economic-security reporting in those files. No new ranking release was recorded in <code>shared/rankings.md</code> for this window. Energy attacks on Ukraine’s grid are covered in Conflicts, not repeated here.</li>
-</ul>
+<!-- ceafe-meta
+section: Economy / Economía
+window covered: 14 November 2026, 15:00 to 15 November 2026, 15:00 Europe/Madrid
+compiled from: the R&D / Technology list brief, Horizon Europe items in the EU brief, and economic-security reporting in those files. No new ranking release was recorded in `shared/rankings.md` for this window. Energy attacks on Ukraine’s grid are covered in Conflicts, not repeated here.
+-->
 <h2 id="s1">Wingtech says it will appeal Dutch Enterprise Chamber orders in the Nexperia dispute</h2>
 <p>Wingtech Technology said in a filing to the Shanghai Stock Exchange on Sunday, 15 November 2026, that it will appeal an interim ruling of the Amsterdam Court of Appeal’s Enterprise Chamber (Ondernemingskamer) in the dispute over its chipmaking subsidiary Nexperia. The chamber, on 11 November, ordered additional immediate measures after concluding that actions by Wingtech and Nexperia China had undermined earlier rulings, according to Nexperia and contemporaneous reporting. The orders require Wingtech, founder Zhang Xuezheng, Nexperia China and others in Wingtech’s leadership to refrain from interfering with Nexperia’s normal business, respect the powers of independent court-appointed officials (including as they explore a possible long-term solution), permit market sounding with potential counterparties, withdraw specified claims filed in China, and not enforce certain measures of the Dongguan Intermediate People’s Court. Wingtech said the decision lacked a factual and legal basis, improperly interfered with ongoing Chinese proceedings, and amounted to a cross-border anti-suit injunction that deprived the controlling shareholder of its rights.</p>
 <p>The wider dispute began when the Dutch state took control of Nexperia in September 2025 over concerns about possible technology transfer to Wingtech; the government later stepped back from that intervention in November 2025, but litigation has continued in both the Netherlands and China. Periodic penalty payments attached to the new orders are high; the judgment caps the total at €300 million. One withdrawal order carries €5 million per day of non-compliance, up to €100 million. A The Hague preliminary-relief judgment of 2 November 2026 had already ordered Nexperia China not to rely on a Jiangsu anti-suit injunction inside the EU, on pain of €1 million per day up to €100 million. Earlier in the enquiry procedure, the Enterprise Chamber found “well-founded reasons to doubt” proper management, suspended Zhang as CEO and transferred voting control of Wingtech’s Nexperia shares to a Dutch court-appointed lawyer.</p>
-<p><strong>Why it matters for Europe.</strong> Nexperia is a major European source of essential semiconductor components for automotive and industrial customers. The case is a live test of Dutch and EU tools to ring-fence a sensitive chip asset from its Chinese parent, and of competing Chinese court orders. The outcome will bear on European supply-chain security, export-control policy and the credibility of economic-security interventions in the semiconductor sector.</p>
-<p><strong>What to watch.</strong> Whether Wingtech actually files the Dutch appeal and withdraws the specified Chinese claims; any enforcement of the €300 million penalty cap; and whether court-appointed officials proceed with a “long-term solution,” including a possible change of control.</p>
-<p><strong>Sources</strong></p>
+<p>Nexperia is a major European source of essential semiconductor components for automotive and industrial customers. The case is a live test of Dutch and EU tools to ring-fence a sensitive chip asset from its Chinese parent, and of competing Chinese court orders. The outcome will bear on European supply-chain security, export-control policy and the credibility of economic-security interventions in the semiconductor sector.</p>
+<p>Whether Wingtech actually files the Dutch appeal and withdraws the specified Chinese claims; any enforcement of the €300 million penalty cap; and whether court-appointed officials proceed with a “long-term solution,” including a possible change of control.</p>
 <ul>
 <li><a href="https://www.streetinsider.com/Reuters/Wingtech+says+it+will+appeal+Dutch+courts+order+in+Nexperia+dispute/27346281.html">Reuters dispatch via Street Insider, 15 November</a></li>
 <li><a href="https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:GHAMS:2026:3160">Dutch judgment ECLI:NL:GHAMS:2026:3160</a></li>
@@ -363,9 +421,8 @@ figcaption {
 <h2 id="s2">Australia signs a Horizon Europe association agreement; six new Regional Innovation Valleys launched</h2>
 <p>The European Commission posted on Sunday that Australian researchers can now “join and lead projects” in Horizon Europe. Official pages confirm that a treaty-level association agreement was signed in Brussels on 12 November 2026 by Commissioner for Startups, Research and Innovation Ekaterina Zaharieva and Australia’s Minister for Industry and Innovation and Minister for Science, Tim Ayres. EURAXESS, citing Commission material, says association covers Horizon Europe’s €52.4 billion Pillar II (health, climate, energy, digital technologies and related areas); Australian entities will be able to join and lead consortia and access funding on similar terms to EU counterparts. Transitional arrangements from January 2027 will let Australian entities apply to Pillar II calls; formal completion is expected by mid-2027 after parliamentary scrutiny in Australia. Australia becomes the 24th country associated with Horizon Europe; the Commission also said negotiations with India were concluded on 6 November. Australia’s Department of Industry, Science and Resources lists shared interests including clean energy, critical minerals, advanced manufacturing, digital technologies, health, space and supply-chain security.</p>
 <p>Separately, EISMEA reported that six new Regional Innovation Valleys projects were presented at a forum in Brussels on 12 November, forming a second wave under the 2025 Horizon Europe work programmes. They will receive nearly €43 million in Horizon Europe co-funding. The portfolio then totals 11 projects, about €190 million in total budget and a requested EU contribution of €95.2 million, with 182–183 partner participations across 18 member states and seven associated countries (26% of participations from widening countries). The six new projects are PIONEER and EQUIVALEMT (photonics and quantum), AGRITECHVALLEY (digital agriculture), MANUFACTURING RIV (circular and resilient manufacturing), VIVA (integrated ecosystems) and RIVAIRA (AI-driven regional acceleration). One hundred and forty-seven regions hold the RIV label. A “Selected Regional Innovation Valleys map” document is dated 11 November 2026; an updated interactive map is due in November.</p>
-<p><strong>Why it matters for Europe.</strong> Association of a major Indo-Pacific partner to Pillar II, and a second wave of inter-regional innovation valleys in quantum, AI, agri-tech and manufacturing, are tools of economic security and of reducing the EU’s innovation divide — still modest in euro terms beside the scale of US and Chinese industrial policy.</p>
-<p><strong>What to watch.</strong> Australian parliamentary treaty scrutiny and mid-2027 formal association; first 2027 Pillar II calls open to Australian coordinators; India association follow-through; kick-off of the six RIV projects and publication of the updated map.</p>
-<p><strong>Sources</strong></p>
+<p>Association of a major Indo-Pacific partner to Pillar II, and a second wave of inter-regional innovation valleys in quantum, AI, agri-tech and manufacturing, are tools of economic security and of reducing the EU’s innovation divide — still modest in euro terms beside the scale of US and Chinese industrial policy.</p>
+<p>Australian parliamentary treaty scrutiny and mid-2027 formal association; first 2027 Pillar II calls open to Australian coordinators; India association follow-through; kick-off of the six RIV projects and publication of the updated map.</p>
 <ul>
 <li><a href="https://euraxess.ec.europa.eu/worldwide/australia-nz/news/eu-and-australia-sign-horizon-europe-association-agreement">EURAXESS on the EU–Australia association agreement</a></li>
 <li><a href="https://www.industry.gov.au/news/australia-signs-horizon-europe-agreement">Australian Department of Industry, Science and Resources</a></li>
@@ -378,9 +435,8 @@ figcaption {
 <h2 id="s3">GitHub Octoverse 2026: AI agents start more than 40% of pull requests</h2>
 <p>GitHub used a short video on 14 November to recap its Octoverse 2026 report (published 28 October, updated 6 November). The report finds that by September 2026 more than 40% of pull requests on GitHub started from an AI agent’s first draft, up from 17% in March — 110 million agent-started pull requests in September alone, about six times March’s volume. Agent-started pull requests changed multiple files 87% of the time (versus 79% without detected agent involvement) and, by September, 90% were merged within two weeks. Among repositories created in 2026, those with an agent configuration file logged eight times as many commits as those without. GitHub defines an “agent-started” pull request as one whose first draft came from a detectable coding agent and calls that figure a floor.</p>
 <p>Other headline numbers: 17.9 billion pushes and 34.3 billion commits in the year to 30 September 2026; more than 225 million developers, including 6.47 million in the United Kingdom, 6.30 million in Germany and 4.75 million in France. TypeScript remained the most-used language by contributors, ahead of Python and JavaScript. Fifty-five percent of monthly active Copilot users now use agentic features, up from 35% a year earlier.</p>
-<p><strong>Why it matters for Europe.</strong> A large and rapidly growing share of software — including, in principle, code in defence, public-sector and critical-infrastructure repositories — is now first drafted by AI agents, mostly via US-hosted tools and models. That raises software-supply-chain, assurance, liability and dependency issues for European industry and governments. The geography of GitHub’s developer base, with three large EU communities in the global top ten, makes the shift a European phenomenon, not only a Silicon Valley one.</p>
-<p><strong>What to watch.</strong> Any European Commission or ENISA guidance on AI-generated code in critical software; the share of agent-started pull requests in public defence- and government-related organisations; whether EU-hosted coding agents gain measurable share.</p>
-<p><strong>Sources</strong></p>
+<p>A large and rapidly growing share of software — including, in principle, code in defence, public-sector and critical-infrastructure repositories — is now first drafted by AI agents, mostly via US-hosted tools and models. That raises software-supply-chain, assurance, liability and dependency issues for European industry and governments. The geography of GitHub’s developer base, with three large EU communities in the global top ten, makes the shift a European phenomenon, not only a Silicon Valley one.</p>
+<p>Any European Commission or ENISA guidance on AI-generated code in critical software; the share of agent-started pull requests in public defence- and government-related organisations; whether EU-hosted coding agents gain measurable share.</p>
 <ul>
 <li><a href="https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/">GitHub Octoverse 2026 blog</a></li>
 <li><a href="https://octoverse.github.com/">Octoverse landing page</a></li>
@@ -389,9 +445,8 @@ figcaption {
 <hr>
 <h2 id="s4">AMD EPYC 9996 (256 Zen 6C cores) begins shipping, with independent Linux benchmarks</h2>
 <p>AMD promoted a Phoronix review as 6th-generation EPYC 9006 “Venice” processors move from a July announcement to Socket SP7 availability, with systems beginning to ship from OEM/ODM partners. The flagship EPYC 9996 has 256 Zen 6C cores and 512 threads per socket (512 cores / 1,024 threads in a dual-socket configuration), a 2.55 GHz base and up to 4.1 GHz boost, 1,024 MB of L3 cache, a 600 W default TDP, 96 lanes of PCIe 6.0 and 16 memory channels of DDR5-8000 or MRDIMM-12800. List price is given as $14,904 per 1,000 units. AMD claims up to 2.2× the HPC performance of Intel’s Xeon 6980P. Phoronix editor Michael Larabel, writing on 10 November after hands-on tests on Ubuntu 26.10, called the part a “grand slam” and began publishing a multi-page Linux benchmark suite. Follow-on sockets and SKUs are due in 2027 (SP8 in the first half; 9006X and 9006LP “Verano” in the second half).</p>
-<p><strong>Why it matters for Europe.</strong> Leading-edge CPU performance and memory bandwidth for HPC, AI training and defence-scale simulation remain concentrated in a small group of US firms. European institutional and industrial buyers will run this generation; the gap is relevant to EU efforts on sovereign HPC and chip design, and to the energy efficiency of large compute installations.</p>
-<p><strong>What to watch.</strong> Remaining independent benchmarks; SP8 and Verano dates in 2027; any European HPC centre procurement announcements on the 9006 line.</p>
-<p><strong>Sources</strong></p>
+<p>Leading-edge CPU performance and memory bandwidth for HPC, AI training and defence-scale simulation remain concentrated in a small group of US firms. European institutional and industrial buyers will run this generation; the gap is relevant to EU efforts on sovereign HPC and chip design, and to the energy efficiency of large compute installations.</p>
+<p>Remaining independent benchmarks; SP8 and Verano dates in 2027; any European HPC centre procurement announcements on the 9006 line.</p>
 <ul>
 <li><a href="https://x.com/i/status/2121699704782143669">@AMD, 14 November</a></li>
 <li><a href="https://www.phoronix.com/review/amd-epyc-9996">Phoronix review, Michael Larabel, 10 November 2026</a></li>
@@ -401,5 +456,6 @@ figcaption {
 <p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

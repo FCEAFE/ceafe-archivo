@@ -1,9 +1,5 @@
 # Actualidad — 17 de noviembre de 2026
 
-- **Section:** World / Actualidad
-- **Window covered:** novedades desde la edición de las 07:30, de 05:45 a 11:55 aproximadamente del 17 de noviembre de 2026, hora de Madrid.
-- **Compiled from:** el seguimiento de las listas Estados Def-AE / OOII y UE de la sección Actualidad de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE (el informe escrito de la sección no estaba listo para esta edición).
-
 ## Los ministros de Defensa de la UE aprueban la revisión de defensa de 2026: «cooperar antes», desde la planificación
 
 **Los ministros de Defensa de la UE se reunieron en Bruselas el 17 de noviembre en el Consejo de Asuntos Exteriores (Defensa) y en la Junta Directiva de la Agencia Europea de Defensa (AED).**
@@ -12,11 +8,9 @@ Según la AED, los ministros aprobaron la Revisión Anual Coordinada de Defensa 
 
 Si Europa quiere sentarse de igual a igual, tiene que sumar lo que hoy está fragmentado.
 
-**Por qué importa a Europa.** El diagnóstico de la CARD repite lo que CEAFE defiende desde hace tiempo: la planificación nacional fragmentada está en la raíz de las carencias de capacidades de Europa. Al mismo tiempo, la aportación alemana pasa por PURL, el mecanismo de la OTAN que paga armas de fabricación estadounidense para Ucrania, de modo que el dinero europeo sigue alimentando la base industrial de EE. UU. Un presupuesto de 78 millones de euros para la AED es minúsculo frente a los presupuestos nacionales de defensa.
+El diagnóstico de la CARD repite lo que CEAFE defiende desde hace tiempo: la planificación nacional fragmentada está en la raíz de las carencias de capacidades de Europa. Al mismo tiempo, la aportación alemana pasa por PURL, el mecanismo de la OTAN que paga armas de fabricación estadounidense para Ucrania, de modo que el dinero europeo sigue alimentando la base industrial de EE. UU. Un presupuesto de 78 millones de euros para la AED es minúsculo frente a los presupuestos nacionales de defensa.
 
-**Qué vigilar.** Si las ocho oportunidades de la CARD se convierten en programas conjuntos financiados, y qué parte de la ayuda europea a Ucrania sigue yendo a proveedores estadounidenses en lugar de europeos.
-
-**Fuentes**
+Si las ocho oportunidades de la CARD se convierten en programas conjuntos financiados, y qué parte de la ayuda europea a Ucrania sigue yendo a proveedores estadounidenses en lugar de europeos.
 
 - [AED en X](https://x.com/i/status/2122629800036868518)
 - [AED en X (seguridad del suministro, presupuesto 2027)](https://x.com/i/status/2122629803299819897)
@@ -34,11 +28,9 @@ Si Europa quiere sentarse de igual a igual, tiene que sumar lo que hoy está fra
 
 La ASEAN publicó una declaración de sus líderes sobre minerales críticos, que destaca la «importante dotación de minerales críticos» de la región y su papel creciente como productora, refinadora y consumidora de esos minerales. El ministro ruso de Exteriores, Serguéi Lavrov, también asistió a la Cumbre de Asia Oriental y dio después una rueda de prensa. El ministro japonés de Exteriores, Motegi, informó sobre la reunión «2+2» Japón-India y la reunión de líderes del Quad. La edición de las 07:30 recogió la cumbre ASEAN-ONU y la llegada de Trump.
 
-**Por qué importa a Europa.** Los minerales del Sudeste Asiático son una pieza clave de las coaliciones de minerales críticos lideradas por EE. UU., y el Quad es uno de los bloques que agrupan a aliados bajo el liderazgo de Washington. Europa no está en la mesa de Manila. Su propio acceso a esos minerales depende de acuerdos bilaterales, como el de Francia y Malasia, y no de una sola voz de la UE.
+Los minerales del Sudeste Asiático son una pieza clave de las coaliciones de minerales críticos lideradas por EE. UU., y el Quad es uno de los bloques que agrupan a aliados bajo el liderazgo de Washington. Europa no está en la mesa de Manila. Su propio acceso a esos minerales depende de acuerdos bilaterales, como el de Francia y Malasia, y no de una sola voz de la UE.
 
-**Qué vigilar.** El texto de la declaración de los líderes del Quad, y si la declaración de la ASEAN favorece a algún bloque o mantiene la región abierta a todos los socios.
-
-**Fuentes**
+El texto de la declaración de los líderes del Quad, y si la declaración de la ASEAN favorece a algún bloque o mantiene la región abierta a todos los socios.
 
 - [ASEAN sobre la Cumbre de Asia Oriental](https://x.com/i/status/2122629556003893646)
 - [Declaración de la ASEAN sobre minerales críticos](https://x.com/i/status/2122634690246930517)
@@ -53,11 +45,9 @@ La ASEAN publicó una declaración de sus líderes sobre minerales críticos, qu
 
 Según Bloomberg, la presidenta mexicana Claudia Sheinbaum también tendió la mano a Xi en una reunión en Shenzhen, para superar una disputa comercial reciente. Estas reuniones siguen a la de Carney y Xi, recogida en la edición de las 07:30: Canadá, México y Vietnam, muy ligados a la economía estadounidense, negocian cada uno sus propias condiciones con Pekín.
 
-**Por qué importa a Europa.** Mientras vecinos y socios de EE. UU. reequilibran sus relaciones con China, la UE está ausente de APEC y no tiene un canal comparable en esta cumbre. CEAFE defiende que los europeos cooperen con todos los actores globales en sus propios términos, y que lo hagan como bloque.
+Mientras vecinos y socios de EE. UU. reequilibran sus relaciones con China, la UE está ausente de APEC y no tiene un canal comparable en esta cumbre. CEAFE defiende que los europeos cooperen con todos los actores globales en sus propios términos, y que lo hagan como bloque.
 
-**Qué vigilar.** Anuncios arancelarios o de inversión tras la reunión Sheinbaum-Xi, y la reunión de líderes de APEC de esta semana.
-
-**Fuentes**
+Anuncios arancelarios o de inversión tras la reunión Sheinbaum-Xi, y la reunión de líderes de APEC de esta semana.
 
 - [Portal del Gobierno de Vietnam en X](https://x.com/i/status/2122611146217914616)
 - [Portal del Gobierno de Vietnam: cumbre To Lam-Xi](https://en.baochinhphu.vn/to-lam-holds-summit-meeting-with-xi-jinping-ahead-of-33rd-apec-economic-leaders-week-11126111714454026.htm)
@@ -72,11 +62,9 @@ Según Bloomberg, la presidenta mexicana Claudia Sheinbaum también tendió la m
 
 «No seremos espectadores de la destrucción de la solución de dos Estados», dice la publicación. Por otra parte, Al Jazeera informó de que colonos israelíes abrieron fuego en la aldea de al Duyuk, cerca de Jericó, y mataron a una mujer.
 
-**Por qué importa a Europa.** Londres actúa por su cuenta, fuera de la UE, mientras los Veintisiete siguen divididos sobre las medidas contra la expansión de los asentamientos. Cada capital europea que actúa sola pesa menos de lo que pesaría una posición común de la UE.
+Londres actúa por su cuenta, fuera de la UE, mientras los Veintisiete siguen divididos sobre las medidas contra la expansión de los asentamientos. Cada capital europea que actúa sola pesa menos de lo que pesaría una posición común de la UE.
 
-**Qué vigilar.** Los nombres de la lista británica, y si los Estados miembros de la UE siguen con medidas nacionales o comunitarias.
-
-**Fuentes**
+Los nombres de la lista británica, y si los Estados miembros de la UE siguen con medidas nacionales o comunitarias.
 
 - [Foreign Office en X (Ed Miliband)](https://x.com/i/status/2122640076467249554)
 - [Al Jazeera en X (al Duyuk)](https://x.com/i/status/2122542745948508263)

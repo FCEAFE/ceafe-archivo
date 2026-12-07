@@ -332,12 +332,14 @@ figcaption {
 }
 
 
-@page {
-  /* Extra bottom margin so body text clears the stamped steel bar (~21 mm from the edge). */
-  margin: 12mm 14mm 24mm 14mm;
-}
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
 @media print {
   .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
 }
 .steel-footer {
   position: fixed;
@@ -385,6 +387,7 @@ figcaption {
     bottom: auto;
     margin: 12mm auto 4mm;
   }
+  .steel-footer-spacer { display: none; }
 }
 
   </style>
@@ -398,17 +401,16 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> Conflicts / Conflictos</li>
-<li><strong>Window covered:</strong> novedades desde la edición de las 07:30, de 05:45 a 11:55 aproximadamente del 17 de noviembre de 2026, hora de Madrid.</li>
-<li><strong>Compiled from:</strong> publicaciones ya recogidas esta mañana por los bots de seguimiento de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE (el informe escrito de la sección Conflictos no estaba listo para esta edición).</li>
-</ul>
+<!-- ceafe-meta
+section: Conflicts / Conflictos
+window covered: novedades desde la edición de las 07:30, de 05:45 a 11:55 aproximadamente del 17 de noviembre de 2026, hora de Madrid.
+compiled from: publicaciones ya recogidas esta mañana por los bots de seguimiento de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE (el informe escrito de la sección Conflictos no estaba listo para esta edición).
+-->
 <h2 id="s1">Actualización: Zelenski celebra una «operación sin precedentes» contra el puente de Crimea; analistas OSINT dicen que el mar de Azov queda cortado</h2>
 <p><strong>El presidente Zelenski agradeció el 17 de noviembre al Servicio de Seguridad de Ucrania (SBU), a las Fuerzas de Defensa y a los fabricantes ucranianos de armas «una operación sin precedentes en respuesta a» los ataques rusos contra las infraestructuras de Ucrania, en referencia al ataque nocturno contra el puente de Crimea (Kerch) recogido en la edición de las 07:30.</strong></p>
 <p>La cuenta OSINT AMK Mapping escribió que, además de destruir el tramo de calzada e impedir el paso de vehículos, los restos del vano derrumbado bloquean el paso de barcos por el canal inferior, lo que «corta de hecho el mar de Azov» y sus puertos. CEAFE no ha podido verificar esa afirmación de forma independiente. Rusia atacó los puentes Norte y Sur de Kiev el lunes por la noche, como recogió la edición de las 07:30.</p>
-<p><strong>Por qué importa a Europa.</strong> Si se confirma, el cierre del estrecho de Kerch golpearía la logística rusa hacia Crimea y los puertos de Azov, mientras siguen las conversaciones de paz y Moscú aún no acepta al equipo negociador europeo.</p>
-<p><strong>Qué vigilar.</strong> Declaraciones oficiales rusas o imágenes por satélite sobre el estado del canal, y posibles represalias rusas contra infraestructuras ucranianas.</p>
-<p><strong>Fuentes</strong></p>
+<p>Si se confirma, el cierre del estrecho de Kerch golpearía la logística rusa hacia Crimea y los puertos de Azov, mientras siguen las conversaciones de paz y Moscú aún no acepta al equipo negociador europeo.</p>
+<p>Declaraciones oficiales rusas o imágenes por satélite sobre el estado del canal, y posibles represalias rusas contra infraestructuras ucranianas.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122623023488393517">Volodímir Zelenski en X</a></li>
 <li><a href="https://x.com/i/status/2122577821516399058">AMK Mapping en X</a></li>
@@ -418,9 +420,8 @@ figcaption {
 <h2 id="s2">Actualización: la Guardia Revolucionaria iraní reivindica un ataque con drones contra un radar de EE. UU. en Baréin, mientras Catar dice que la mediación continúa</h2>
 <p><strong>La Guardia Revolucionaria de Irán (CGRI) afirmó haber lanzado en la mañana del 17 de noviembre un ataque con drones contra un sistema de radar estadounidense en la base aérea de Isa, en Baréin, según Al Jazeera, y Reuters informó de que Irán atacó con drones un radar militar de EE. UU. en Baréin.</strong></p>
 <p>El portavoz del Ministerio de Exteriores de Catar, Majed al Ansari, dijo que la mediación para poner fin a lo que Al Jazeera llama la «guerra de EE. UU. e Israel contra Irán» sigue en marcha, y que en las próximas horas habrá una reunión con representantes iraníes. La edición de las 07:30 recogió los ataques a petroleros en Ormuz y la llegada de un tercer portaaviones estadounidense.</p>
-<p><strong>Por qué importa a Europa.</strong> Un ataque contra una instalación estadounidense en un Estado del Golfo extiende la guerra a las bases que también protegen el tráfico marítimo y el suministro energético europeos. Europa es espectadora de una mediación que pasa por Catar.</p>
-<p><strong>Qué vigilar.</strong> La respuesta de EE. UU., los informes de daños en Baréin y el resultado de la reunión catarí con representantes iraníes.</p>
-<p><strong>Fuentes</strong></p>
+<p>Un ataque contra una instalación estadounidense en un Estado del Golfo extiende la guerra a las bases que también protegen el tráfico marítimo y el suministro energético europeos. Europa es espectadora de una mediación que pasa por Catar.</p>
+<p>La respuesta de EE. UU., los informes de daños en Baréin y el resultado de la reunión catarí con representantes iraníes.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122592885505994840">Al Jazeera English en X (reivindicación del CGRI)</a></li>
 <li><a href="https://x.com/i/status/2122638438096638262">Reuters en X</a></li>
@@ -431,9 +432,8 @@ figcaption {
 <h2 id="s3">Reguladores de 38 países alertan de un riesgo creciente de accidente nuclear en Ucrania este invierno</h2>
 <p><strong>Los reguladores de seguridad nuclear de 38 países afirmaron el 17 de noviembre que el riesgo de un accidente nuclear en Ucrania aumenta este invierno, y pidieron a Rusia que deje de atacar las infraestructuras eléctricas del país, según Reuters.</strong></p>
 <p>Las centrales nucleares dependen de un suministro eléctrico estable para la refrigeración y los sistemas de seguridad, por eso los reguladores vinculan el riesgo a los ataques contra la red.</p>
-<p><strong>Por qué importa a Europa.</strong> Un accidente nuclear en Ucrania afectaría directamente al territorio de la UE. Es un recordatorio de que la seguridad de Ucrania es seguridad europea.</p>
-<p><strong>Qué vigilar.</strong> Las declaraciones del OIEA y nuevos ataques contra subestaciones y centrales de Ucrania.</p>
-<p><strong>Fuentes</strong></p>
+<p>Un accidente nuclear en Ucrania afectaría directamente al territorio de la UE. Es un recordatorio de que la seguridad de Ucrania es seguridad europea.</p>
+<p>Las declaraciones del OIEA y nuevos ataques contra subestaciones y centrales de Ucrania.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122635859958632823">Reuters en X</a></li>
 <li><a href="https://reut.rs/3UZkLBy">Reuters: aumenta el riesgo de accidente nuclear en Ucrania</a></li>
@@ -442,9 +442,8 @@ figcaption {
 <h2 id="s4">Komishuvaja: la búsqueda termina con 72 muertos, uno de los ataques más mortíferos de la guerra</h2>
 <p><strong>El Ministerio de Exteriores de Ucrania informó el 17 de noviembre de que han concluido las labores de búsqueda y rescate en Komishuvaja, en la región de Zaporiyia.</strong></p>
 <p>Según el ministerio, el ataque ruso contra la localidad del 2 de noviembre fue uno de los más mortíferos de la invasión a gran escala y mató a 72 personas, entre ellas rescatadores, policías y personal escolar y administrativo.</p>
-<p><strong>Por qué importa a Europa.</strong> El balance llega mientras los europeos intentan asegurarse un papel en las conversaciones de paz; cualquier acuerdo tendrá que abordar la rendición de cuentas por los ataques contra civiles.</p>
-<p><strong>Qué vigilar.</strong> Las reacciones internacionales y cualquier investigación de la Corte Penal Internacional o de la ONU.</p>
-<p><strong>Fuentes</strong></p>
+<p>El balance llega mientras los europeos intentan asegurarse un papel en las conversaciones de paz; cualquier acuerdo tendrá que abordar la rendición de cuentas por los ataques contra civiles.</p>
+<p>Las reacciones internacionales y cualquier investigación de la Corte Penal Internacional o de la ONU.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122632559376908719">Ministerio de Exteriores de Ucrania en X</a></li>
 </ul>
@@ -458,6 +457,6 @@ figcaption {
 <p>Resumen diario de CEAFE — Conflictos. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
-<div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

@@ -1,9 +1,5 @@
 # Conflicts — 16 November 2026
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** 16 November 2026, 05:37 to 12:00 Europe/Madrid (2026-11-16T04:37Z to 11:00Z), continuing from the 07:30 edition
-- **Compiled from:** the CEAFE Conflicts section brief, the shared logs and @F_CEAFE posts.
-
 > **EARLY WARNING**
 >
 > **Observed / officially reported**
@@ -28,11 +24,9 @@ Road traffic was restricted “until approximately midday” and an operational 
 
 The bridge strike came in a mass drone raid. Russia's Defence Ministry claimed 1,336 fixed-wing drones were intercepted overnight over 17 regions, Crimea and the Black and Azov seas, and 2,049 drones plus four “Flamingo” long-range cruise missiles in 24 hours. Moscow Mayor Sergei Sobyanin said about 600 drones flew toward the capital region between 17:00 on Sunday and 08:00 on Monday, 191 of them near Moscow. Regional officials reported injuries in Krasnodar (six people) and at an oil depot and gas station in Azov, Rostov (three). All of these are Russian official claims and were not independently verified. Peskov said air defence was working “very effectively” but that “no system can provide 100% protection in the face of such massive strikes”. He added that Moscow “will not give the Kiev regime a break to heal its wounds” and wants a lasting peace, not a short truce. Russian Ombudswoman Yana Lantratova said a prisoner exchange is being prepared (TASS).
 
-**Why it matters for Europe.** Ukraine's long-range drones, increasingly built at home and with European money, can now strike Russia's most symbolic logistics link while talks happen without Europe in the room. This is the kind of sovereign strike capability (see ELSA, topic 5) that Europe itself still lacks at scale.
+Ukraine's long-range drones, increasingly built at home and with European money, can now strike Russia's most symbolic logistics link while talks happen without Europe in the room. This is the kind of sovereign strike capability (see ELSA, topic 5) that Europe itself still lacks at scale.
 
-**What to watch.** The Russian Transport Ministry's damage report, the Ukrainian General Staff's claim, and Russia's retaliation pattern against Ukrainian energy and Black Sea ports.
-
-**Sources**
+The Russian Transport Ministry's damage report, the Ukrainian General Staff's claim, and Russia's retaliation pattern against Ukrainian energy and Black Sea ports.
 
 - [@France24_e (1)](https://www.france24.com/en/europe/20261116-live-600-ukrainian-drones-target-moscow-strike-crimea-bridge-halts-traffic;)
 - [@France24_e (2)](https://x.com/i/status/2122224191030374630)
@@ -55,11 +49,9 @@ Warning 207-26 says a tanker sailing outbound through the Strait of Hormuz was s
 
 On the diplomatic side, Foreign Minister Abbas Araghchi told the ECO foreign ministers in Islamabad that Iran's strikes are “directed exclusively at the targets and military bases of the aggressors” and not at neighbouring peoples or governments. He said ECO members welcomed Iran's “two-day proposal” to end the war (IRNA). Al Jazeera reported Tehran's claim that it has at least six months of essential food reserves despite the US “sea-and-land blockade”. Trump shared a message saying “May God protect our troops” as USS Theodore Roosevelt joined two other US carriers in the region (Al Jazeera). @F_CEAFE reposted an @HormuzLetter report that Mossad chief Roman Gofman briefed Netanyahu and the security cabinet on possible military action against Iran after meetings with CIA Director Ratcliffe and envoy Witkoff. The meetings were reported by the Times of Israel (via @FaytuksNetwork); the cabinet briefing is unconfirmed.
 
-**Why it matters for Europe.** A confirmed projectile strike on an outbound tanker undercuts the calm that oil markets had priced in (Brent around $95 in this morning's brief). European importers and shipowners carry the risk, while European navies have no say in the US-run escort and blockade.
+A confirmed projectile strike on an outbound tanker undercuts the calm that oil markets had priced in (Brent around $95 in this morning's brief). European importers and shipowners carry the risk, while European navies have no say in the US-run escort and blockade.
 
-**What to watch.** The vessel's identity and flag, CENTCOM comment on the drone claim, any Israeli cabinet decision, and the Shenzhen summit's Iran item on 19 November.
-
-**Sources**
+The vessel's identity and flag, CENTCOM comment on the drone claim, any Israeli cabinet decision, and the Shenzhen summit's Iran item on 19 November.
 
 - [ukmto.org](https://www.ukmto.org/-/media/ukmto/products/20261116-ukmto_warning_207-26.pdf)
 - [Reuters](https://www.arabnews.com/middle-east/british-authority-tanker-targeted-by-unknown-projectile-in-strait-of-hormuz-fire-erupts-3012196)
@@ -85,11 +77,9 @@ Reported terms include pledges not to provide territory, transit routes or indus
 
 Europe's answer is still plural. After the Dublin summit, leaders chose a seven-member team (France, Germany, the UK, Italy, Poland, the EU institutions and NATO) instead of a single envoy, leaving Kallas out (Euronews, Politico). Reuters also reports that the US and Russia will oppose talks on limiting autonomous weapons.
 
-**Why it matters for Europe.** Separate pacts are a textbook divide-and-rule offer. They work only if Europe stays a collection of states rather than a single security actor. A seven-member delegation is better than none, but it confirms the problem: no Member State, nor a small group of them, carries the weight of a united EU with a common defence.
+Separate pacts are a textbook divide-and-rule offer. They work only if Europe stays a collection of states rather than a single security actor. A seven-member delegation is better than none, but it confirms the problem: no Member State, nor a small group of them, carries the weight of a united EU with a common defence.
 
-**What to watch.** The Coalition of the Willing meeting in Berlin on 19 November (Zelenskyy's deadline on European representation), and whether any NATO capital engages with Drobinin's offer.
-
-**Sources**
+The Coalition of the Willing meeting in Berlin on 19 November (Zelenskyy's deadline on European representation), and whether any NATO capital engages with Drobinin's offer.
 
 - [@AJEnglish (1)](https://www.aljazeera.com/news/2026/11/16/nato-will-collapse-russia-stalls-ukraine-talks-seeks-to-divide-europe;)
 - [@AJEnglish (2)](https://x.com/i/status/2122280086191677640)
@@ -111,11 +101,9 @@ Europe's answer is still plural. After the Dublin summit, leaders chose a seven-
 
 Peskov said Estonia and other European countries are “baselessly accusing Russia of sabotage” and that Moscow “categorically” rejects this. He added that Estonia is building a “wall” with Russia, and “history shows that walls bring nothing good to their builders” (TASS, Russian state agency). TASS, citing Delfi, reports that PM Kristen Michal now wants the border closed indefinitely and says the border guard is ready for a possible “migration attack”. Breaking Defense also covered the attempted attack on Threod Systems. A European intelligence officer told journalist Holger Roonemaa that FSB officers are questioning travellers entering Russia from Europe about their knowledge of and contacts in military industries (via @RALee85). This is a single-source report.
 
-**Why it matters for Europe.** The attack was aimed at a drone maker that supplies Ukraine. Russia's flat denial and border threats make it a test of whether the EU treats sabotage on one member's defence industry as an attack on the common industrial base.
+The attack was aimed at a drone maker that supplies Ukraine. Russia's flat denial and border threats make it a test of whether the EU treats sabotage on one member's defence industry as an attack on the common industrial base.
 
-**What to watch.** The Estonian government's decision on the duration of the closure, and any Latvian or Finnish response.
-
-**Sources**
+The Estonian government's decision on the duration of the closure, and any Latvian or Finnish response.
 
 - [posts 98801, 98803; Russian state agenc](https://t.me/s/tassagency_en)
 - [breakingdefense.com](https://breakingdefense.com/2026/11/estonian-drone-company-targeted-in-sabotage-attempt-as-part-of-russias-hybrid-war-against-europe-prime-minister-michal/;)
@@ -130,11 +118,9 @@ Peskov said Estonia and other European countries are “baselessly accusing Russ
 
 A separate IISS Missile Dialogue Initiative paper (Matthew Bint) says the European Long-Range Strike Approach (ELSA) has moved from requirement planning to implementation, and that “timely delivery is now the challenge”. Sweden's navy chief told La Tribune he is “interested” in the MBDA MdCN naval cruise missile for the Naval Group FDI frigates that Sweden is considering. Spain's Indra unveiled its Prisma-S fully digital AESA naval radar at Euronaval 2026. By contrast, the UK will test the US YFQ-48A “Talon Blue” autonomous jet from a Queen Elizabeth-class carrier in 2027 (Navy Recognition), while Tekever's AR5 drone has completed trials aboard HMS Queen Elizabeth (Defence Post).
 
-**Why it matters for Europe.** Swedish interest in a French frigate armed with a French missile, Spanish radars and European long-range strike are the intra-European procurement that builds sovereign capability, jobs and R&D. ELSA's delivery problem and the UK's choice of a US drone for its carriers show how quickly that gap is filled from outside when Europe is slow.
+Swedish interest in a French frigate armed with a French missile, Spanish radars and European long-range strike are the intra-European procurement that builds sovereign capability, jobs and R&D. ELSA's delivery problem and the UK's choice of a US drone for its carriers show how quickly that gap is filled from outside when Europe is slow.
 
-**What to watch.** The Swedish frigate decision, and ELSA milestones at the EU and NATO defence ministers' meetings on 17–18 November.
-
-**Sources**
+The Swedish frigate decision, and ELSA milestones at the EU and NATO defence ministers' meetings on 17–18 November.
 
 - [@IISS_org, 155 mm](https://x.com/i/status/2122251333377876251)
 - [@IISS_org, ELSA (1)](https://go.iiss.org/47W9rcj;)
@@ -152,11 +138,9 @@ A separate IISS Missile Dialogue Initiative paper (Matthew Bint) says the Europe
 
 Pro-Houthi trackers report advances around Khor Omaira, Ras al-Ara and Al-Madaribah; this is unverified. Mohammed Al-Bukhaiti, a member of the Ansarullah political bureau, told Tasnim (Iranian state-affiliated) that “the objective of this military operation in Lahj Province is to ensure the security of Bab el-Mandeb” through a buffer zone, after what he called Saudi attempts to retake the strait. France 24 repeats that the Houthis are about 60 km from Aden.
 
-**Why it matters for Europe.** The Houthis now openly say the Lahj offensive is about holding the Bab al-Mandab chokepoint. That directly shapes Suez traffic to European ports and the environment for the EU's Aspides naval mission.
+The Houthis now openly say the Lahj offensive is about holding the Bab al-Mandab chokepoint. That directly shapes Suez traffic to European ports and the environment for the EU's Aspides naval mission.
 
-**What to watch.** Whether the front stops at the Lahj coastal districts or moves on Al-Anad and Aden, and the Saudi air response.
-
-**Sources**
+Whether the front stops at the Lahj coastal districts or moves on Al-Anad and Aden, and the Saudi air response.
 
 - [@Reuters, video](https://x.com/i/status/2122239498159346010)
 - [post 47356; tasnimnews.ir/3749904; Iranian state-affiliate](https://t.me/s/Tasnimnews_en)

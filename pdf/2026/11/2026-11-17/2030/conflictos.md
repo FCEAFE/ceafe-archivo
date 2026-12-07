@@ -1,9 +1,5 @@
 # Conflicts — 17 November 2026
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** new items since the 13:30 edition, up to about 18:55 on 17 November 2026, Europe/Madrid.
-- **Compiled from:** the CEAFE Conflicts section brief, the shared logs and @F_CEAFE posts.
-
 > **EARLY WARNING**
 >
 > **Observed / officially reported**
@@ -31,11 +27,9 @@
 
 The Kyiv Independent reports it was hit by a Ukrainian Flamingo cruise missile overnight on 17 November, the final part of what President Zelensky called a seven-phase operation over “several weeks” using Flamingo and Neptune missiles and Ukrainian long-range drones. OSINT mapping estimates the fallen roadway at about 270 m. Russia's Transport Ministry suspended road and rail traffic; by midday rail traffic had resumed on one track and a passenger-only ferry was running. Russia answered with a large overnight missile and drone attack: Russia's MoD claims it hit drone plants in Kyiv (Techno-Links, Ukrplastic), the Yuzhny and Severny road bridges in Kyiv and the Motor Sich and Ivchenko-Progress engine plants in Zaporizhzhia (Russian state source). OSINT accounts counted about 30 missiles and about 300 Geran-2 drones, many aimed at western Ukraine. Nuclear safety regulators from 38 countries warned the risk of a nuclear accident in Ukraine is rising this winter because of attacks on the power grid (Reuters).
 
-**Why it matters for Europe.** Ukraine destroyed Russia's most protected target with Ukrainian-made missiles, without needing anyone's permission to use them. ItaMilRadar notes the cut also blocks Russian naval movement between the Caspian and the Black Sea. Europe should keep funding Ukrainian production of such weapons.
+Ukraine destroyed Russia's most protected target with Ukrainian-made missiles, without needing anyone's permission to use them. ItaMilRadar notes the cut also blocks Russian naval movement between the Caspian and the Black Sea. Europe should keep funding Ukrainian production of such weapons.
 
-**What to watch.** Russian repair timeline for the road span; whether Kyiv's bridges reopen (partial traffic resumed on the Southern Bridge); 7:30 edition story linked: “Update: Kerch bridge hit again; Salavat petrochemical fire”.
-
-**Sources**
+Russian repair timeline for the road span; whether Kyiv's bridges reopen (partial traffic resumed on the Southern Bridge); 7:30 edition story linked: “Update: Kerch bridge hit again; Salavat petrochemical fire”.
 
 - [X post 2122636567361523896](https://x.com/i/status/2122636567361523896)
 - [Kyiv Independent](https://x.com/i/status/2122745069379657902)
@@ -56,11 +50,9 @@ The Kyiv Independent reports it was hit by a Ukrainian Flamingo cruise missile o
 
 The mission, called Volia, is led by a French general and deployed under the cover of the Gerfaut training mission in Poland; France Télévisions says several dozen soldiers are involved and that parliament has not been informed (Defense News, citing RFI). Le Monde was told by a source that small French contingents rotate in Ukraine for training and repairs. Russia's Foreign Ministry said it was aware of French troops in Ukraine and called it “direct participation” in the war (Euronews). The Russian Embassy in France said France had “de facto become embroiled” in the conflict and that foreign contingents would be “legitimate targets” (Russian MFA Telegram, state source). Separately, troops from an 11-nation force led by the UK and France tested drone defences in Poland to prepare to support Ukraine after a ceasefire (Reuters).
 
-**Why it matters for Europe.** The French mission shows how European weapons need European people on the ground to keep them working. It also tests whether Europe will stand together behind a member state threatened by Moscow. A European framework would make such missions less exposed than one country acting alone.
+The French mission shows how European weapons need European people on the ground to keep them working. It also tests whether Europe will stand together behind a member state threatened by Moscow. A European framework would make such missions less exposed than one country acting alone.
 
-**What to watch.** Paris's official response; French parliamentary questions; any Russian strike on sites linked to foreign personnel.
-
-**Sources**
+Paris's official response; French parliamentary questions; any Russian strike on sites linked to foreign personnel.
 
 - [defensenews.com](https://www.defensenews.com/global/europe/2026/11/17/french-troops-operating-in-non-combat-roles-in-ukraine-broadcaster-rfi-reports/)
 - [@FaytuksNetwork, Le Monde](https://x.com/i/status/2122728513283457254)
@@ -76,11 +68,9 @@ The mission, called Volia, is led by a French general and deployed under the cov
 
 A Gerbera-type drone was filmed over Chișinău. Earlier, Hungary suspended rail traffic with Ukraine for 17–18 November after a Russian drone struck near Mukachevo station, about 300 m from a train with a Hungarian crew. In the Black Sea, an OSINT tally counts six Russian attacks on ships in Romanian and Bulgarian waters since 13 November, as NATO ISR flights (a US P-8A and a French ALSR Vador out of Constanța) patrol the area.
 
-**Why it matters for Europe.** Russian drones are now hitting or crossing the borders of an EU candidate (Moldova) and touching EU members' transport (Hungary) and waters (Romania, Bulgaria). No single small state can defend its skies alone; a common European air-defence and drone-wall effort is the answer.
+Russian drones are now hitting or crossing the borders of an EU candidate (Moldova) and touching EU members' transport (Hungary) and waters (Romania, Bulgaria). No single small state can defend its skies alone; a common European air-defence and drone-wall effort is the answer.
 
-**What to watch.** Moldovan statement on the drones' origin and debris; Romanian and NATO response at sea.
-
-**Sources**
+Moldovan statement on the drones' origin and debris; Romanian and NATO response at sea.
 
 - [@InsiderGeo via @Schizointel](https://x.com/i/status/2122749900513485112)
 - [X post 2122725745713901766](https://x.com/i/status/2122725745713901766)
@@ -100,11 +90,9 @@ A Gerbera-type drone was filmed over Chișinău. Earlier, Hungary suspended rail
 
 Iran's Navy said a third tanker of the day hit a mine east of Hormuz; the IRGC Navy said a supertanker and an LPG carrier caught fire after hitting mines (IRNA). The IRGC says it shot down an 18th US MQ-1, and Iran's Army says it destroyed a US LUCAS drone (Iranian claims). The IRGC also warned Bahrain over “hostile actions”. In Washington, Trump said the US is looking into a reported Iranian “dirty bomb” threat against the capital (CBS via @FaytuksNetwork) and warned Iran would “pay a price”. Foreign Minister Araghchi called the chemical-weapon and “missile bases under dams” reports “RUBBISH”, and Speaker Ghalibaf called them war propaganda (IRNA). Czech Prime Minister Babiš said Europe must cooperate closely with Israel against Iran's missiles (Euronews).
 
-**Why it matters for Europe.** Every day of mine and drone attacks keeps energy prices and shipping insurance high for Europe, which has no naval force of its own able to secure Hormuz. Europe pays the costs of a US–Iran war it did not decide.
+Every day of mine and drone attacks keeps energy prices and shipping insurance high for Europe, which has no naval force of its own able to secure Hormuz. Europe pays the costs of a US–Iran war it did not decide.
 
-**What to watch.** CENTCOM confirmation of the Qeshm strikes; UKMTO notices on the new tanker hits. 07:30 story linked: “Update: Hormuz tanker attacks”.
-
-**Sources**
+CENTCOM confirmation of the Qeshm strikes; UKMTO notices on the new tanker hits. 07:30 story linked: “Update: Hormuz tanker attacks”.
 
 - [@FaytuksNetwork, Mehr; image: smoke over Qeshm](https://x.com/i/status/2122719037322866901)
 - [@FaytuksNetwork, Mehr; image: smoke over Qeshm (original)](https://pbs.twimg.com/media/HXVpkaVWIAAIklE.jpg)
@@ -127,11 +115,9 @@ Iran's Navy said a third tanker of the day hit a mine east of Hormuz; the IRGC N
 
 Saudi aircraft carried out four strikes on northern Sanaa (@ILRedAlert via @GeromanAT). Houthi military spokesman Yahya Saree claimed drone attacks on Pumping Stations No. 8 and No. 9 of Saudi Arabia's East-West pipeline west of Riyadh (via Tasnim, Iranian state agency); Saudi Arabia has not confirmed. Off Al Mukalla, UKMTO reported an attempted boarding of a cargo ship by an armed skiff, repelled by warning shots.
 
-**Why it matters for Europe.** A Houthi push on Aden and attacks on Saudi oil infrastructure threaten the Bab al-Mandab and Red Sea route to Suez, which is vital for European trade, while EU naval mission Aspides is small.
+A Houthi push on Aden and attacks on Saudi oil infrastructure threaten the Bab al-Mandab and Red Sea route to Suez, which is vital for European trade, while EU naval mission Aspides is small.
 
-**What to watch.** Front line north of Aden; Saudi Aramco statement on the pipeline.
-
-**Sources**
+Front line north of Aden; Saudi Aramco statement on the pipeline.
 
 - [France 24](https://x.com/i/status/2122631086211842508)
 - [@ILRedAlert via @GeromanAT](https://x.com/i/status/2122647657722073415)
@@ -146,11 +132,9 @@ Saudi aircraft carried out four strikes on northern Sanaa (@ILRedAlert via @Gero
 
 Kremlin spokesman Peskov said “everything is agreed” for a Putin–Trump–Xi meeting on the sidelines (TASS, Russian state agency); Trump, now in the Philippines, said he would also like a bilateral meeting with Putin (@MilitarySummary via @GeromanAT). Finnish President Alexander Stubb urged European leaders to talk to Putin directly, calling Europe's reliance on US-led talks “irresponsible” and warning of a Yalta-style division of Europe (Kyiv Independent, @ClashReport). Breaking Defense reports that Russia reportedly wants Finland to leave NATO as part of a Ukraine deal. Trump, speaking about the wars, said “25,000 lives a month are lost” (@ClashReport, @atrupar).
 
-**Why it matters for Europe.** A deal on Europe's security could be shaped by Washington, Moscow and Beijing with no European present. A demand that Finland leave NATO shows what is at stake. Only a united EU voice has the weight to be heard.
+A deal on Europe's security could be shaped by Washington, Moscow and Beijing with no European present. A demand that Finland leave NATO shows what is at stake. Only a united EU voice has the weight to be heard.
 
-**What to watch.** Outcome of the trilateral meeting; talks of 19 November. 07:30 story linked: “Update: Ukraine talks 19 Nov, Kallas rejected, E5+EU”.
-
-**Sources**
+Outcome of the trilateral meeting; talks of 19 November. 07:30 story linked: “Update: Ukraine talks 19 Nov, Kallas rejected, E5+EU”.
 
 - [posts 98950, 98955](https://t.me/s/tassagency_en)
 - [CGTN](https://x.com/i/status/2122749243014385756)

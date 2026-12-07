@@ -1,9 +1,5 @@
 # Conflictos — 17 de noviembre de 2026
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** novedades desde la edición de las 13:30, hasta las 18:55 aproximadamente del 17 de noviembre de 2026, hora de Madrid.
-- **Compiled from:** el informe diario de la sección Conflictos de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.
-
 > **ALERTA TEMPRANA**
 >
 > **Hechos observados / comunicados oficialmente**
@@ -31,11 +27,9 @@
 
 Según el Kyiv Independent, lo alcanzó un misil de crucero ucraniano Flamingo en la noche del 17 de noviembre, última parte de lo que el presidente Zelenski describió como una operación en siete fases durante «varias semanas» con misiles Flamingo y Neptune y drones ucranianos de largo alcance. Cartografía OSINT calcula unos 270 m de calzada caída. El Ministerio de Transporte ruso suspendió el tráfico por carretera y ferrocarril; a mediodía el tren volvía a circular por una sola vía y funcionaba un ferri solo para pasajeros. Rusia respondió con un gran ataque nocturno con misiles y drones: el Ministerio de Defensa ruso afirma haber alcanzado fábricas de drones en Kiev (Techno-Links, Ukrplastic), los puentes de carretera Yuzhni y Severni de Kiev y las fábricas de motores Motor Sich e Ivchenko-Progress en Zaporiyia (fuente estatal rusa). Cuentas OSINT contaron unos 30 misiles y unos 300 drones Geran-2, muchos contra el oeste de Ucrania. Los reguladores de seguridad nuclear de 38 países advirtieron de que el riesgo de accidente nuclear en Ucrania crece este invierno por los ataques a la red eléctrica (Reuters).
 
-**Por qué importa a Europa.** Ucrania ha destruido el objetivo más protegido de Rusia con misiles de fabricación propia, sin pedir permiso a nadie para usarlos. ItaMilRadar señala que el corte también bloquea el paso de buques rusos entre el Caspio y el mar Negro. Europa debe seguir financiando la producción ucraniana de estas armas.
+Ucrania ha destruido el objetivo más protegido de Rusia con misiles de fabricación propia, sin pedir permiso a nadie para usarlos. ItaMilRadar señala que el corte también bloquea el paso de buques rusos entre el Caspio y el mar Negro. Europa debe seguir financiando la producción ucraniana de estas armas.
 
-**Qué vigilar.** plazos rusos de reparación; reapertura de los puentes de Kiev (el Puente Sur ya tiene tráfico parcial). Enlace con la edición de las 07:30: «Actualización: nuevo ataque al puente de Kerch; incendio en la petroquímica de Salavat».
-
-**Fuentes**
+Plazos rusos de reparación; reapertura de los puentes de Kiev (el Puente Sur ya tiene tráfico parcial). Enlace con la edición de las 07:30: «Actualización: nuevo ataque al puente de Kerch; incendio en la petroquímica de Salavat».
 
 - [Kyiv Independent); (@FaytuksNetwork (1)](https://x.com/i/status/2122636567361523896)
 - [Kyiv Independent); (@FaytuksNetwork (2)](https://x.com/i/status/2122745069379657902)
@@ -56,11 +50,9 @@ Según el Kyiv Independent, lo alcanzó un misil de crucero ucraniano Flamingo e
 
 La misión, llamada Volia, la dirige un general francés y se despliega bajo la cobertura de la misión de formación Gerfaut en Polonia; France Télévisions habla de varias decenas de militares y de que no se ha informado al Parlamento (Defense News, citando a RFI). Una fuente confirmó a Le Monde que pequeños contingentes franceses rotan en Ucrania para formación y reparaciones. El Ministerio de Exteriores ruso dijo que conocía la presencia de tropas francesas y la calificó de «participación directa» en la guerra (Euronews). La Embajada rusa en Francia afirmó que Francia se ha «implicado de facto» en el conflicto y que los contingentes extranjeros serán «objetivos legítimos» (Telegram del Ministerio de Exteriores ruso, fuente estatal). Por otra parte, tropas de una fuerza de 11 países liderada por el Reino Unido y Francia probaron defensas antidrones en Polonia para preparar el apoyo a Ucrania tras un alto el fuego (Reuters).
 
-**Por qué importa a Europa.** La misión francesa muestra que las armas europeas necesitan personal europeo sobre el terreno para seguir funcionando. También pone a prueba si Europa respaldará unida a un Estado miembro amenazado por Moscú. Un marco europeo haría estas misiones menos vulnerables que la acción de un solo país.
+La misión francesa muestra que las armas europeas necesitan personal europeo sobre el terreno para seguir funcionando. También pone a prueba si Europa respaldará unida a un Estado miembro amenazado por Moscú. Un marco europeo haría estas misiones menos vulnerables que la acción de un solo país.
 
-**Qué vigilar.** respuesta oficial de París; preguntas parlamentarias en Francia; posibles ataques rusos contra lugares vinculados a personal extranjero.
-
-**Fuentes**
+Respuesta oficial de París; preguntas parlamentarias en Francia; posibles ataques rusos contra lugares vinculados a personal extranjero.
 
 - [defensenews.com](https://www.defensenews.com/global/europe/2026/11/17/french-troops-operating-in-non-combat-roles-in-ukraine-broadcaster-rfi-reports/)
 - [@FaytuksNetwork, Le Monde](https://x.com/i/status/2122728513283457254)
@@ -76,11 +68,9 @@ La misión, llamada Volia, la dirige un general francés y se despliega bajo la 
 
 Se grabó un dron de tipo Gerbera sobre Chisináu. Antes, Hungría suspendió el tráfico ferroviario con Ucrania para el 17 y 18 de noviembre tras el impacto de un dron ruso cerca de la estación de Mukácheve, a unos 300 m de un tren con tripulación húngara. En el mar Negro, un recuento OSINT suma seis ataques rusos contra buques en aguas rumanas y búlgaras desde el 13 de noviembre, mientras aviones de vigilancia aliados (un P-8A estadounidense y un ALSR Vador francés con base en Constanza) patrullan la zona.
 
-**Por qué importa a Europa.** Los drones rusos ya cruzan las fronteras de un país candidato a la UE (Moldavia) y afectan al transporte (Hungría) y a las aguas (Rumanía, Bulgaria) de Estados miembros. Ningún Estado pequeño puede defender solo su cielo; la respuesta es un esfuerzo europeo común de defensa aérea y muro antidrones.
+Los drones rusos ya cruzan las fronteras de un país candidato a la UE (Moldavia) y afectan al transporte (Hungría) y a las aguas (Rumanía, Bulgaria) de Estados miembros. Ningún Estado pequeño puede defender solo su cielo; la respuesta es un esfuerzo europeo común de defensa aérea y muro antidrones.
 
-**Qué vigilar.** declaración moldava sobre el origen de los drones y los restos; respuesta rumana y de la OTAN en el mar.
-
-**Fuentes**
+Declaración moldava sobre el origen de los drones y los restos; respuesta rumana y de la OTAN en el mar.
 
 - [@InsiderGeo vía @Schizointel); y (@FaytuksNetwork); (@InsiderGeo (1)](https://x.com/i/status/2122749900513485112)
 - [@InsiderGeo vía @Schizointel); y (@FaytuksNetwork); (@InsiderGeo (2)](https://x.com/i/status/2122725745713901766)
@@ -100,11 +90,9 @@ Se grabó un dron de tipo Gerbera sobre Chisináu. Antes, Hungría suspendió el
 
 La Armada iraní dijo que un tercer petrolero en el día chocó con una mina al este de Ormuz; la Armada de la Guardia Revolucionaria afirmó que un superpetrolero y un gasero de GLP se incendiaron tras chocar con minas (IRNA). La Guardia Revolucionaria dice haber derribado un 18.º MQ-1 estadounidense, y el Ejército iraní, un dron LUCAS (afirmaciones iraníes). La Guardia Revolucionaria también advirtió a Baréin por sus «acciones hostiles». En Washington, Trump dijo que EE. UU. investiga una supuesta amenaza iraní de «bomba sucia» contra la capital (CBS vía @FaytuksNetwork) y avisó de que Irán «pagaría un precio». El ministro de Exteriores Araghchi calificó de «BASURA» las informaciones sobre armas químicas y «bases de misiles bajo presas», y el presidente del Parlamento, Ghalibaf, las llamó propaganda de guerra (IRNA). El primer ministro checo Babiš dijo que Europa debe cooperar estrechamente con Israel frente a los misiles de Irán (Euronews).
 
-**Por qué importa a Europa.** Cada día de ataques con minas y drones mantiene altos los precios de la energía y los seguros marítimos para Europa, que no tiene una fuerza naval propia capaz de asegurar Ormuz. Europa paga los costes de una guerra entre EE. UU. e Irán que no ha decidido.
+Cada día de ataques con minas y drones mantiene altos los precios de la energía y los seguros marítimos para Europa, que no tiene una fuerza naval propia capaz de asegurar Ormuz. Europa paga los costes de una guerra entre EE. UU. e Irán que no ha decidido.
 
-**Qué vigilar.** confirmación del CENTCOM de los ataques en Qeshm; avisos de UKMTO sobre los nuevos petroleros. Enlace con las 07:30: «Actualización: ataques a petroleros en Ormuz».
-
-**Fuentes**
+Confirmación del CENTCOM de los ataques en Qeshm; avisos de UKMTO sobre los nuevos petroleros. Enlace con las 07:30: «Actualización: ataques a petroleros en Ormuz».
 
 - [@FaytuksNetwork, Mehr; imagen: humo sobre Qeshm](https://x.com/i/status/2122719037322866901)
 - [@FaytuksNetwork, Mehr; imagen: humo sobre Qeshm (original)](https://pbs.twimg.com/media/HXVpkaVWIAAIklE.jpg)
@@ -127,11 +115,9 @@ La Armada iraní dijo que un tercer petrolero en el día chocó con una mina al 
 
 La aviación saudí lanzó cuatro ataques contra el norte de Saná (@ILRedAlert vía @GeromanAT). El portavoz militar hutí Yahya Saree reivindicó ataques con drones contra las estaciones de bombeo n.º 8 y n.º 9 del oleoducto Este-Oeste saudí, al oeste de Riad (vía Tasnim, agencia estatal iraní); Arabia Saudí no lo ha confirmado. Frente a Al Mukalla, UKMTO informó de un intento de abordaje de un carguero por un esquife armado, repelido con disparos de advertencia.
 
-**Por qué importa a Europa.** Un avance hutí sobre Adén y los ataques contra el petróleo saudí amenazan Bab el-Mandeb y la ruta del mar Rojo hacia Suez, vital para el comercio europeo, mientras la misión naval europea Aspides es pequeña.
+Un avance hutí sobre Adén y los ataques contra el petróleo saudí amenazan Bab el-Mandeb y la ruta del mar Rojo hacia Suez, vital para el comercio europeo, mientras la misión naval europea Aspides es pequeña.
 
-**Qué vigilar.** línea del frente al norte de Adén; comunicado de Saudi Aramco sobre el oleoducto.
-
-**Fuentes**
+Línea del frente al norte de Adén; comunicado de Saudi Aramco sobre el oleoducto.
 
 - [France 24](https://x.com/i/status/2122631086211842508)
 - [@ILRedAlert vía @GeromanAT](https://x.com/i/status/2122647657722073415)
@@ -146,11 +132,9 @@ La aviación saudí lanzó cuatro ataques contra el norte de Saná (@ILRedAlert 
 
 El portavoz del Kremlin, Peskov, dijo que «todo está acordado» para una reunión Putin–Trump–Xi al margen de la cumbre (TASS, agencia estatal rusa); Trump, ahora en Filipinas, dijo que también querría una reunión bilateral con Putin (@MilitarySummary vía @GeromanAT). El presidente finlandés Alexander Stubb pidió a los líderes europeos hablar directamente con Putin, calificó de «irresponsable» que Europa dependa de las negociaciones dirigidas por EE. UU. y advirtió de un reparto de Europa al estilo de Yalta (Kyiv Independent, @ClashReport). Breaking Defense informa de que Rusia querría que Finlandia saliera de la OTAN como parte de un acuerdo sobre Ucrania. Trump, hablando de las guerras, dijo que «se pierden 25.000 vidas al mes» (@ClashReport, @atrupar).
 
-**Por qué importa a Europa.** Un acuerdo sobre la seguridad europea podría cerrarse entre Washington, Moscú y Pekín sin ningún europeo presente. La exigencia de que Finlandia salga de la OTAN muestra lo que está en juego. Solo una voz unida de la UE tiene peso para hacerse oír.
+Un acuerdo sobre la seguridad europea podría cerrarse entre Washington, Moscú y Pekín sin ningún europeo presente. La exigencia de que Finlandia salga de la OTAN muestra lo que está en juego. Solo una voz unida de la UE tiene peso para hacerse oír.
 
-**Qué vigilar.** resultado de la reunión trilateral; conversaciones del 19 de noviembre. Enlace con las 07:30: «Actualización: conversaciones sobre Ucrania el 19 de noviembre, Kallas rechazada, E5+UE».
-
-**Fuentes**
+Resultado de la reunión trilateral; conversaciones del 19 de noviembre. Enlace con las 07:30: «Actualización: conversaciones sobre Ucrania el 19 de noviembre, Kallas rechazada, E5+UE».
 
 - [mensajes 98950, 98955](https://t.me/s/tassagency_en)
 - [CGTN](https://x.com/i/status/2122749243014385756)

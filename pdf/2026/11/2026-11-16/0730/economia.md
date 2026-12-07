@@ -1,24 +1,18 @@
 # Economy — 16 November 2026
 
-- **Section:** Economy / Economía
-- **Window covered:** Monday edition, covering since Friday’s run (05:45 Europe/Madrid, 13 November) to 06:00 Europe/Madrid, 16 November 2026. List coverage starts at 08:13 Europe/Madrid on 13 November (two pages read); items already covered in the 15 November R&D brief are only linked back.
-- **Compiled from:** the CEAFE Economy section brief, the shared logs and @F_CEAFE posts.
-
 ## Nvidia crisis turns into a test of US export-control enforcement; Beijing calls the spy story a pretext
 
 **Jensen Huang resigned as Nvidia CEO on Thursday, 12 November, after reports about his relationship with Alice Huang, a former executive of Singapore-based data-centre firm Megaspeed whom US officials suspect of spying for China; Megaspeed is suspected of diverting Nvidia chips to China in breach of US export controls.**
 
 CFO Colette Kress is interim CEO. On Sunday, 15 November, Treasury Secretary Scott Bessent told Fox News that the board should look for an outside CEO, that Nvidia needed “a dramatic shake-up”, and that he wanted answers “in the next 10 days” on whether shell companies were used to sell restricted chips to China (CNBC, Axios, Al Jazeera). The Washington Post reported on 13 November an open clash between Bessent and Commerce Secretary Howard Lutnick over why Commerce did not blacklist Megaspeed. A Reuters review published on 13 November found more than $3 billion (about 23 billion yuan) in Chinese computing projects specifying restricted Nvidia H100/H200/H800 processors; Reuters stresses the figure covers whole projects and does not prove delivery.
 
-**China’s reaction (linked):** China’s Foreign Ministry called the “Chinese spy” claims “nothing but smears” (CCTV, 9–10 November) and on 12 November urged Washington to stop using spy narratives to justify technology restrictions (China Daily, Lianhe Zaobao; Chinese state media). No MOFCOM countermeasure has been reported yet; watch for one around the Trump–Xi–Putin meeting in Shenzhen on 19 November announced by China’s MFA.
+China’s Foreign Ministry called the “Chinese spy” claims “nothing but smears” (CCTV, 9–10 November) and on 12 November urged Washington to stop using spy narratives to justify technology restrictions (China Daily, Lianhe Zaobao; Chinese state media). No MOFCOM countermeasure has been reported yet; watch for one around the Trump–Xi–Putin meeting in Shenzhen on 19 November announced by China’s MFA.
 
-**ALERT — not yet reposted by @F_CEAFE:** economic coercion/export-control story with an ASML reciprocity angle. Link: https://www.aljazeera.com/news/2026/11/15/us-treasury-chief-calls-for-outsider-to-lead-embattled-tech-firm-nvidia
+Economic coercion/export-control story with an ASML reciprocity angle. Link: https://www.aljazeera.com/news/2026/11/15/us-treasury-chief-calls-for-outsider-to-lead-embattled-tech-firm-nvidia
 
-**Why it matters for Europe.** Washington is treating enforcement of its own chip controls as a matter of state, publicly steering the leadership of a private company. European firms such as ASML apply these US-driven restrictions on China, yet the EU imposes nothing reciprocal on the US even where it holds leverage (lithography). The episode also shows that US rules follow US hardware wherever it goes, an argument for European-designed compute and for the EU’s own export-control and screening tools rather than borrowed ones.
+Washington is treating enforcement of its own chip controls as a matter of state, publicly steering the leadership of a private company. European firms such as ASML apply these US-driven restrictions on China, yet the EU imposes nothing reciprocal on the US even where it holds leverage (lithography). The episode also shows that US rules follow US hardware wherever it goes, an argument for European-designed compute and for the EU’s own export-control and screening tools rather than borrowed ones.
 
-**What to watch.** Nvidia Q3 results (18 Nov); board response to the 10-day deadline (~25 Nov); any Commerce listing of Megaspeed; Chinese countermeasures; NDAA chip amendments.
-
-**Sources**
+Nvidia Q3 results (18 Nov); board response to the 10-day deadline (~25 Nov); any Commerce listing of Megaspeed; Chinese countermeasures; NDAA chip amendments.
 
 - [Al Jazeera English](https://x.com/i/status/2122109911538790452)
 - [Bloomberg](https://x.com/i/status/2122117463135375607)
@@ -39,11 +33,9 @@ CFO Colette Kress is interim CEO. On Sunday, 15 November, Treasury Secretary Sco
 
 Goldman Sachs likewise sees a “sizeable surplus” in 2027 (about 2 mb/d, per Mint) even allowing for supply risks. Bloomberg reports US LNG exports at a fresh peak as new projects ramp up, easing shortages caused by the Middle East war. Supply risks remain: Zelensky said on 15 November Ukraine has disabled “more than 55%” of Russia’s oil-refining capacity (reposted by @F_CEAFE), and Yemen’s Houthis claimed drone strikes on pumping stations 5 and 6 of Saudi Arabia’s East-West pipeline (claim by the Houthi military spokesman, reposted by @F_CEAFE; no independent confirmation found).
 
-**Why it matters for Europe.** Lower crude prices help European industry, but Europe’s gas balance increasingly runs through US LNG, the same supplier that asks Europe to buy its energy and weapons while practising energy nationalism itself. Diversifying suppliers and accelerating European generation is a sovereignty question, not only a price question.
+Lower crude prices help European industry, but Europe’s gas balance increasingly runs through US LNG, the same supplier that asks Europe to buy its energy and weapons while practising energy nationalism itself. Diversifying suppliers and accelerating European generation is a sovereignty question, not only a price question.
 
-**What to watch.** US EIA STEO and IEA gas report; Brent reaction to Saudi pipeline claim; EU gas storage. Military side of the Gulf/Yemen war: see Conflicts.
-
-**Sources**
+US EIA STEO and IEA gas report; Brent reaction to Saudi pipeline claim; EU gas storage. Military side of the Gulf/Yemen war: see Conflicts.
 
 - [iea.org](https://www.iea.org/reports/oil-market-report-november-2026)
 - [X post 2122175334762025055](https://x.com/i/status/2122175334762025055)
@@ -60,11 +52,9 @@ Goldman Sachs likewise sees a “sizeable surplus” in 2027 (about 2 mb/d, per 
 
 Higher oil-import costs after the de facto closure of Hormuz in Q2 weighed on net exports (−0.6 pp). China’s October industrial output grew 4.8% y/y (5.5% in September), retail sales just 0.4%, and fixed-asset investment fell 8.1% in January–October, with property investment down 21.6% (National Bureau of Statistics). High-tech manufacturing grew 17.6% and semiconductor output 21.9% (NBS; ING).
 
-**Why it matters for Europe.** Weak Chinese domestic demand plus booming high-tech manufacturing and export deliveries (+18.6% y/y, ING) mean more Chinese overcapacity heading to third markets, including Europe. A common EU trade response, rather than 27 national ones, is the only scale that counts against it.
+Weak Chinese domestic demand plus booming high-tech manufacturing and export deliveries (+18.6% y/y, ING) mean more Chinese overcapacity heading to third markets, including Europe. A common EU trade response, rather than 27 national ones, is the only scale that counts against it.
 
-**What to watch.** BoJ December meeting; China stimulus signals around APEC Shenzhen; Eurostat flash GDP/HICP releases this week.
-
-**Sources**
+BoJ December meeting; China stimulus signals around APEC Shenzhen; Eurostat flash GDP/HICP releases this week.
 
 - [Kyodo](https://x.com/i/status/2122145666315227623)
 - [WSJ](https://x.com/i/status/2122126183219273883)
@@ -82,11 +72,9 @@ Higher oil-import costs after the de facto closure of Hormuz in Q2 weighed on ne
 
 CENTCOM says the blockade has prevented more than $25 billion of Iranian crude exports (unverified), and Task Force Iron Gate, launched on 7 November, extends the pressure to land borders and the Caspian. A third US carrier, USS Theodore Roosevelt, entered CENTCOM’s area on 15 November (reposted by @F_CEAFE via Al Jazeera).
 
-**Why it matters for Europe.** US secondary sanctions decide which trade European firms may conduct with Iran, regardless of EU positions; the 2018 experience showed the EU blocking statute did not protect them. Europe pays in energy prices and in lost markets for a policy it does not set.
+US secondary sanctions decide which trade European firms may conduct with Iran, regardless of EU positions; the 2018 experience showed the EU blocking statute did not protect them. Europe pays in energy prices and in lost markets for a policy it does not set.
 
-**What to watch.** Iranian official response (Tasnim/IRNA Telegram, to be checked by Actualidad/Conflicts); oil-market effect. Military dimension: see Conflicts.
-
-**Sources**
+Iranian official response (Tasnim/IRNA Telegram, to be checked by Actualidad/Conflicts); oil-market effect. Military dimension: see Conflicts.
 
 - [Al Jazeera English](https://x.com/i/status/2122170310703342065)
 - [iranintl.com](https://www.iranintl.com/en/202611151817)
@@ -101,11 +89,9 @@ CENTCOM says the blockade has prevented more than $25 billion of Iranian crude e
 
 Covered in detail in the 15 November R&D brief; no new Dutch or Chinese government step found since.
 
-**Why it matters for Europe.** Nexperia is a test of whether Europe can keep control of a strategic chipmaker using its own legal tools, and whether those tools are applied with the same rigour to US acquirers as to Chinese ones.
+Nexperia is a test of whether Europe can keep control of a strategic chipmaker using its own legal tools, and whether those tools are applied with the same rigour to US acquirers as to Chinese ones.
 
-**What to watch.** appeal filing in the Netherlands; MOFCOM statements; Nexperia China supply.
-
-**Sources**
+Appeal filing in the Netherlands; MOFCOM statements; Nexperia China supply.
 
 - [Bloomberg](https://x.com/i/status/2121918643332112741)
 - [Reuters Tech](https://x.com/i/status/2121923685841785009)
@@ -118,11 +104,9 @@ Covered in detail in the 15 November R&D brief; no new Dutch or Chinese governme
 
 These rankings are led first by US and then by Chinese companies; set against them, Poland’s presence is marginal, whatever its G20 aspirations or its claimed privileged relationship with Washington.
 
-**Why it matters for Europe.** It is CEAFE’s editorial line in figures: even the EU’s fastest-growing large economy lacks a base of global-scale companies and R&D investors. No member state alone carries real weight against the US and China; only European scale does.
+It is CEAFE’s editorial line in figures: even the EU’s fastest-growing large economy lacks a base of global-scale companies and R&D investors. No member state alone carries real weight against the US and China; only European scale does.
 
-**What to watch.** The JRC 2026 R&D Scoreboard (December).
-
-**Sources**
+The JRC 2026 R&D Scoreboard (December).
 
 - [@F_CEAFE](https://x.com/i/status/2122006655865160155)
 - [Władysław Kosiniak-Kamysz](https://twitter.com/KosiniakKamysz/status/2121967695650300163)
@@ -133,11 +117,9 @@ These rankings are led first by US and then by Chinese companies; set against th
 
 **Australia’s Resources Minister Madeleine King said state-backed buyer China Mineral Resources Group’s use of purchasing power to push down iron-ore prices may breach international trade rules (Bloomberg, CNA, AFR).**
 
-**Why it matters for Europe.** A single state buyer gives China leverage that no fragmented market can match; Europe only negotiates on equal terms when it acts together.
+A single state buyer gives China leverage that no fragmented market can match; Europe only negotiates on equal terms when it acts together.
 
-**What to watch.** Chinese reaction to Canberra’s remarks.
-
-**Sources**
+Chinese reaction to Canberra’s remarks.
 
 - [Bloomberg](https://x.com/i/status/2122116195339907343)
 - [channelnewsasia.com](https://www.channelnewsasia.com/world/australia-calls-out-china-iron-ore-trade-manipulation-6554051)

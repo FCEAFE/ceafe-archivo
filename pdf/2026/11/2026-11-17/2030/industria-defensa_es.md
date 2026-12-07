@@ -1,18 +1,12 @@
 # Industria de Defensa — 17 de noviembre de 2026
 
-- **Section:** Defence Industry / Industria de Defensa
-- **Window covered:** martes 17 de noviembre de 2026, de 06:00 a 18:58 (hora de Madrid)
-- **Compiled from:** el informe diario de la sección Industria de Defensa de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.
-
 ## La OTAN arranca Starlift, programa de lanzamientos con once países, sin Francia ni EE. UU.
 
 **La OTAN ha empezado a ejecutar Starlift, un proyecto multinacional para asegurar lanzamientos militares de satélites en cohetes comerciales desde puertos espaciales del territorio aliado y de Corea del Sur.**
 
 Diez aliados (Bélgica, Canadá, Finlandia, Alemania, Italia, Países Bajos, Noruega, Suecia, Turquía y Reino Unido) y Corea del Sur se comprometieron a financiarlo a través de la agencia de apoyo y adquisiciones de la OTAN (NSPA). Cuatro participantes originales, Francia, Hungría, Luxemburgo y Estados Unidos, no figuran en el anuncio; la OTAN no dio razones ni costes, según Breaking Defense.
 
-**Por qué importa a Europa.** El lanzamiento rápido es una carencia que Europa ha cubierto comprando plazas a SpaceX. Starlift podría generar demanda para los microlanzadores y puertos espaciales europeos (Andøya en Noruega, Spaceport Cornwall en Reino Unido), pero es un marco de la OTAN, no de la UE, incluye a Corea del Sur y no está Francia, dueña del principal puerto espacial europeo, Kurú. Leído junto al tema 1, refuerza la necesidad de una capacidad de lanzamiento europea, en manos europeas y comprada por europeos.
-
-**Fuentes**
+El lanzamiento rápido es una carencia que Europa ha cubierto comprando plazas a SpaceX. Starlift podría generar demanda para los microlanzadores y puertos espaciales europeos (Andøya en Noruega, Spaceport Cornwall en Reino Unido), pero es un marco de la OTAN, no de la UE, incluye a Corea del Sur y no está Francia, dueña del principal puerto espacial europeo, Kurú. Leído junto al tema 1, refuerza la necesidad de una capacidad de lanzamiento europea, en manos europeas y comprada por europeos.
 
 - [X post 2122715781695729917](https://x.com/i/status/2122715781695729917)
 - [breakingdefense.com](https://breakingdefense.com/2026/11/nato-kicks-off-11-nation-starlift-satellite-launch-program/)
@@ -25,9 +19,7 @@ Diez aliados (Bélgica, Canadá, Finlandia, Alemania, Italia, Países Bajos, Nor
 
 Thales Alenia Space fabricará todo el sistema, incluida la electrónica del radar y la antena. SAR-L dará continuidad a los datos en banda L que Italia recibe hoy de los satélites argentinos SAOCOM y complementará a la constelación COSMO-SkyMed (banda X) y a Copernicus, para vigilar deformaciones del terreno, riesgos geológicos, protección civil y «seguridad del territorio». No se ha publicado el importe.
 
-**Por qué importa a Europa.** Es un activo soberano de observación con usos de seguridad, fabricado íntegramente por una empresa francoitaliana, que pone fin a la dependencia de una fuente no europea para los datos en banda L.
-
-**Fuentes**
+Es un activo soberano de observación con usos de seguridad, fabricado íntegramente por una empresa francoitaliana, que pone fin a la dependencia de una fuente no europea para los datos en banda L.
 
 - [X post 2122701723395399762](https://x.com/i/status/2122701723395399762)
 - [thalesaleniaspace.com](https://www.thalesaleniaspace.com/en/press-releases/thales-alenia-space-develop-l-band-synthetic-aperture-radar-satellite-italian-space)
@@ -44,9 +36,7 @@ Thales Alenia Space fabricará todo el sistema, incluida la electrónica del rad
 - **Sudáfrica:** MBDA y Milkor firmaron un memorando (en AAD 2026, Pretoria) para integrar misiles de MBDA en el dron MALE Milkor 380, exhibido con dos misiles antibuque Sea Venom/ANL (120 kg, cabeza de 30 kg, hasta 30 km). Es un marco, no un contrato: faltan la integración, los disparos de prueba y las licencias de exportación.
 - **Francia:** MBDA y el CEA presentaron IRRIS, un sistema de pruebas de escenas infrarrojas «soberano y libre de ITAR».
 
-**Por qué importa a Europa.** El armamento europeo gana mercados donde compiten EE. UU., Turquía y China (Military Africa recuerda que los drones armados africanos son sobre todo turcos y chinos), y un producto libre de ITAR significa que Washington no puede vetar su reexportación.
-
-**Fuentes**
+El armamento europeo gana mercados donde compiten EE. UU., Turquía y China (Military Africa recuerda que los drones armados africanos son sobre todo turcos y chinos), y un producto libre de ITAR significa que Washington no puede vetar su reexportación.
 
 - [X post 2122655138116427788](https://x.com/i/status/2122655138116427788)
 - [fincantieri.com](https://www.fincantieri.com/en/newsroom/press-releases/2026/fincantieri-wass-submarine-system-and-bharat-dynamics-limited-sign-agreement-to-support-indian-underwater-defense-capabilities)
@@ -64,9 +54,7 @@ Thales Alenia Space fabricará todo el sistema, incluida la electrónica del rad
 
 Es uno de los ocho compromisos de Lockheed Martin (más cinco de Raytheon, unos 1.000 millones de esloti en total) ligados a la compra polaca de seis baterías Patriot más (48 lanzadores), radares LTAMDS y hasta 644 misiles PAC-3 MSE, según Portal Obronny y defence24. @F_CEAFE ha reposteado el anuncio.
 
-**Por qué importa a Europa.** Las compensaciones son el premio de consolación de comprar a EE. UU.: algo de conocimiento queda en Polonia, pero el sistema, sus códigos, sus mejoras y los permisos de exportación siguen en Washington. La alternativa europea existía: el SAMP/T NG francoitaliano (Eurosam: MBDA y Thales), con interceptores Aster fabricados en Europa. Ese mismo día, el ministro alemán Pistorius anunció que Alemania y Noruega comprarán juntas otro paquete de armas estadounidenses para Ucrania (reposteado por @F_CEAFE, https://x.com/i/status/2122658548798660659): más dinero europeo para la industria de EE. UU. La israelí Elbit, gran proveedora de los ejércitos europeos, presentó además una cartera récord de 33.000 millones de dólares y un crecimiento de ingresos del 17 % en el tercer trimestre (https://x.com/i/status/2122584225605943500).
-
-**Fuentes**
+Las compensaciones son el premio de consolación de comprar a EE. UU.: algo de conocimiento queda en Polonia, pero el sistema, sus códigos, sus mejoras y los permisos de exportación siguen en Washington. La alternativa europea existía: el SAMP/T NG francoitaliano (Eurosam: MBDA y Thales), con interceptores Aster fabricados en Europa. Ese mismo día, el ministro alemán Pistorius anunció que Alemania y Noruega comprarán juntas otro paquete de armas estadounidenses para Ucrania (reposteado por @F_CEAFE, https://x.com/i/status/2122658548798660659): más dinero europeo para la industria de EE. UU. La israelí Elbit, gran proveedora de los ejércitos europeos, presentó además una cartera récord de 33.000 millones de dólares y un crecimiento de ingresos del 17 % en el tercer trimestre (https://x.com/i/status/2122584225605943500).
 
 - [X post 2122685864148865296](https://x.com/i/status/2122685864148865296)
 - [defence24.pl](https://defence24.pl/przemysl/lockheed-martin-i-mesko-pracuja-nad-programem-wisla-firma-o-postepach)

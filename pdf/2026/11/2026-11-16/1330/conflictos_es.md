@@ -1,9 +1,5 @@
 # Conflictos — 16 de noviembre de 2026
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** 16 de noviembre de 2026, de las 05:37 a las 12:00 hora de Madrid (2026-11-16T04:37Z a 11:00Z), a continuación de la edición de las 07:30
-- **Compiled from:** el informe diario de la sección Conflictos de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.
-
 > **ALERTA TEMPRANA**
 >
 > **Observado / comunicado oficialmente**
@@ -28,11 +24,9 @@ El tráfico rodado quedó restringido «hasta aproximadamente el mediodía» y s
 
 El ataque al puente formó parte de una oleada masiva de drones. El Ministerio de Defensa ruso asegura haber interceptado 1.336 drones de ala fija durante la noche sobre 17 regiones, Crimea y los mares Negro y de Azov, y 2.049 drones más cuatro misiles de crucero de largo alcance «Flamingo» en 24 horas. El alcalde de Moscú, Serguéi Sobianin, dijo que unos 600 drones volaron hacia la región de la capital entre las 17:00 del domingo y las 08:00 del lunes, 191 de ellos cerca de Moscú. Las autoridades regionales informaron de heridos en Krasnodar (seis personas) y en un depósito de combustible y una estación de gas de Azov, en Rostov (tres). Todo son afirmaciones oficiales rusas sin verificación independiente. Peskov dijo que la defensa antiaérea funciona «con mucha eficacia», pero que «ningún sistema puede dar una protección del 100% ante ataques tan masivos». Añadió que Moscú «no dará un respiro al régimen de Kiev para que se lama las heridas» y que busca una paz duradera, no una tregua corta. La defensora del pueblo rusa, Yana Lantrátova, dijo que se prepara un canje de prisioneros (TASS).
 
-**Por qué importa a Europa.** los drones de largo alcance de Ucrania, cada vez más fabricados en el país y con dinero europeo, ya pueden golpear el enlace logístico más simbólico de Rusia mientras se negocia sin Europa en la sala. Es justo la capacidad de ataque soberana (véase ELSA, tema 5) de la que la propia Europa sigue careciendo a escala.
+Los drones de largo alcance de Ucrania, cada vez más fabricados en el país y con dinero europeo, ya pueden golpear el enlace logístico más simbólico de Rusia mientras se negocia sin Europa en la sala. Es justo la capacidad de ataque soberana (véase ELSA, tema 5) de la que la propia Europa sigue careciendo a escala.
 
-**Qué vigilar.** el informe de daños del Ministerio ruso de Transportes, la reivindicación del Estado Mayor ucraniano y el patrón de represalias rusas contra la energía y los puertos ucranianos del mar Negro.
-
-**Fuentes**
+El informe de daños del Ministerio ruso de Transportes, la reivindicación del Estado Mayor ucraniano y el patrón de represalias rusas contra la energía y los puertos ucranianos del mar Negro.
 
 - [@France24_e (1)](https://www.france24.com/en/europe/20261116-live-600-ukrainian-drones-target-moscow-strike-crimea-bridge-halts-traffic;)
 - [@France24_e (2)](https://x.com/i/status/2122224191030374630)
@@ -55,11 +49,9 @@ El aviso 207-26 dice que un petrolero que salía por el estrecho de Ormuz fue al
 
 En el plano diplomático, el ministro de Exteriores, Abás Araghchi, dijo ante los ministros de la ECO en Islamabad que los ataques iraníes se dirigen «exclusivamente contra los objetivos y bases militares de los agresores», no contra los pueblos o gobiernos vecinos. Aseguró que los miembros de la ECO acogieron con agrado la «propuesta de dos días» de Irán para acabar con la guerra (IRNA). Al Jazeera recogió la afirmación de Teherán de que tiene reservas de alimentos básicos para al menos seis meses pese al «bloqueo marítimo y terrestre» de EE. UU. Trump compartió un mensaje que decía «Que Dios proteja a nuestras tropas» mientras el USS Theodore Roosevelt se sumaba a los otros dos portaaviones estadounidenses en la región (Al Jazeera). @F_CEAFE reposteó una información de @HormuzLetter según la cual el jefe del Mosad, Roman Gofman, informó a Netanyahu y al gabinete de seguridad sobre una posible acción militar contra Irán tras reunirse con el director de la CIA, Ratcliffe, y con el enviado Witkoff. Las reuniones las publicó el Times of Israel (vía @FaytuksNetwork); la sesión del gabinete no está confirmada.
 
-**Por qué importa a Europa.** un impacto confirmado de proyectil en un petrolero que salía del Golfo desmiente la calma que habían descontado los mercados del crudo (Brent en torno a 95 dólares en el informe de esta mañana). El riesgo lo asumen los importadores y armadores europeos, mientras las marinas europeas no tienen voz en la escolta y el bloqueo dirigidos por EE. UU.
+Un impacto confirmado de proyectil en un petrolero que salía del Golfo desmiente la calma que habían descontado los mercados del crudo (Brent en torno a 95 dólares en el informe de esta mañana). El riesgo lo asumen los importadores y armadores europeos, mientras las marinas europeas no tienen voz en la escolta y el bloqueo dirigidos por EE. UU.
 
-**Qué vigilar.** la identidad y bandera del buque, un comentario de CENTCOM sobre el dron, cualquier decisión del gabinete israelí y el punto sobre Irán en la cumbre de Shenzhen del 19 de noviembre.
-
-**Fuentes**
+La identidad y bandera del buque, un comentario de CENTCOM sobre el dron, cualquier decisión del gabinete israelí y el punto sobre Irán en la cumbre de Shenzhen del 19 de noviembre.
 
 - [ukmto.org](https://www.ukmto.org/-/media/ukmto/products/20261116-ukmto_warning_207-26.pdf)
 - [Reuters](https://www.arabnews.com/middle-east/british-authority-tanker-targeted-by-unknown-projectile-in-strait-of-hormuz-fire-erupts-3012196)
@@ -85,11 +77,9 @@ Entre las condiciones citadas figura el compromiso de no ceder territorio, rutas
 
 La respuesta europea sigue siendo plural. Tras la cumbre de Dublín, los líderes optaron por un equipo de siete miembros (Francia, Alemania, Reino Unido, Italia, Polonia, las instituciones de la UE y la OTAN) en lugar de un enviado único, y dejaron fuera a Kallas (Euronews, Politico). Reuters informa además de que EE. UU. y Rusia se opondrán a negociar límites a las armas autónomas.
 
-**Por qué importa a Europa.** los pactos por separado son una oferta de manual para dividir y vencer. Solo funcionan si Europa sigue siendo un conjunto de Estados y no un único actor de seguridad. Una delegación de siete es mejor que ninguna, pero confirma el problema: ningún Estado miembro, ni un pequeño grupo de ellos, tiene el peso de una UE unida con una defensa común.
+Los pactos por separado son una oferta de manual para dividir y vencer. Solo funcionan si Europa sigue siendo un conjunto de Estados y no un único actor de seguridad. Una delegación de siete es mejor que ninguna, pero confirma el problema: ningún Estado miembro, ni un pequeño grupo de ellos, tiene el peso de una UE unida con una defensa común.
 
-**Qué vigilar.** la reunión de la Coalición de Voluntarios en Berlín el 19 de noviembre (plazo de Zelenski para la representación europea) y si alguna capital de la OTAN recoge la oferta de Drobinin.
-
-**Fuentes**
+La reunión de la Coalición de Voluntarios en Berlín el 19 de noviembre (plazo de Zelenski para la representación europea) y si alguna capital de la OTAN recoge la oferta de Drobinin.
 
 - [@AJEnglish (1)](https://www.aljazeera.com/news/2026/11/16/nato-will-collapse-russia-stalls-ukraine-talks-seeks-to-divide-europe;)
 - [@AJEnglish (2)](https://x.com/i/status/2122280086191677640)
@@ -111,11 +101,9 @@ La respuesta europea sigue siendo plural. Tras la cumbre de Dublín, los lídere
 
 Peskov dijo que Estonia y otros países europeos «acusan sin fundamento a Rusia de sabotaje» y que Moscú lo rechaza «categóricamente». Añadió que Estonia está levantando un «muro» con Rusia y que «la historia demuestra que los muros no traen nada bueno a quienes los construyen» (TASS, agencia estatal rusa). TASS, citando a Delfi, informa de que el primer ministro Kristen Michal quiere ahora cerrar la frontera de forma indefinida y de que la guardia fronteriza está preparada para un posible «ataque migratorio». Breaking Defense también cubrió el intento de ataque contra Threod Systems. Un agente de inteligencia europeo dijo al periodista Holger Roonemaa que el FSB interroga a los viajeros que entran en Rusia desde Europa sobre lo que saben de la industria militar y sus contactos en ella (vía @RALee85). Es una información de una sola fuente.
 
-**Por qué importa a Europa.** el objetivo era un fabricante de drones que abastece a Ucrania. La negativa rotunda de Rusia y sus amenazas por la frontera ponen a prueba si la UE trata el sabotaje contra la industria de defensa de un socio como un ataque a la base industrial común.
+El objetivo era un fabricante de drones que abastece a Ucrania. La negativa rotunda de Rusia y sus amenazas por la frontera ponen a prueba si la UE trata el sabotaje contra la industria de defensa de un socio como un ataque a la base industrial común.
 
-**Qué vigilar.** la decisión del Gobierno estonio sobre la duración del cierre y la respuesta de Letonia o Finlandia.
-
-**Fuentes**
+La decisión del Gobierno estonio sobre la duración del cierre y la respuesta de Letonia o Finlandia.
 
 - [mensajes 98801, 98803; agencia estatal rus](https://t.me/s/tassagency_en)
 - [breakingdefense.com](https://breakingdefense.com/2026/11/estonian-drone-company-targeted-in-sabotage-attempt-as-part-of-russias-hybrid-war-against-europe-prime-minister-michal/;)
@@ -130,11 +118,9 @@ Peskov dijo que Estonia y otros países europeos «acusan sin fundamento a Rusia
 
 Otro análisis del IISS (Missile Dialogue Initiative, Matthew Bint) señala que el Enfoque Europeo de Ataque de Largo Alcance (ELSA) ha pasado de la planificación de requisitos a la ejecución y que «el reto ahora es entregar a tiempo». El jefe de la Armada sueca dijo a La Tribune que está «interesado» en el misil de crucero naval MdCN de MBDA para las fragatas FDI de Naval Group que Suecia estudia. La española Indra presentó en Euronaval 2026 su radar naval AESA totalmente digital Prisma-S. En cambio, el Reino Unido probará en 2027 el avión autónomo estadounidense YFQ-48A «Talon Blue» desde un portaaviones de la clase Queen Elizabeth (Navy Recognition), mientras que el dron AR5 de Tekever ha completado pruebas a bordo del HMS Queen Elizabeth (Defence Post).
 
-**Por qué importa a Europa.** el interés sueco por una fragata francesa armada con un misil francés, los radares españoles y el ataque de largo alcance europeo son la compra intraeuropea que construye capacidad soberana, empleo e I+D. Los problemas de entrega de ELSA y la elección británica de un dron estadounidense para sus portaaviones muestran lo rápido que ese hueco lo llenan otros cuando Europa se retrasa.
+El interés sueco por una fragata francesa armada con un misil francés, los radares españoles y el ataque de largo alcance europeo son la compra intraeuropea que construye capacidad soberana, empleo e I+D. Los problemas de entrega de ELSA y la elección británica de un dron estadounidense para sus portaaviones muestran lo rápido que ese hueco lo llenan otros cuando Europa se retrasa.
 
-**Qué vigilar.** la decisión sueca sobre las fragatas y los hitos de ELSA en las reuniones de ministros de Defensa de la UE y la OTAN del 17 y 18 de noviembre.
-
-**Fuentes**
+La decisión sueca sobre las fragatas y los hitos de ELSA en las reuniones de ministros de Defensa de la UE y la OTAN del 17 y 18 de noviembre.
 
 - [@IISS_org, 155 mm](https://x.com/i/status/2122251333377876251)
 - [@IISS_org, ELSA (1)](https://go.iiss.org/47W9rcj;)
@@ -152,11 +138,9 @@ Otro análisis del IISS (Missile Dialogue Initiative, Matthew Bint) señala que 
 
 Cuentas que siguen el frente desde posiciones prohutíes informan de avances en Jor Omeira, Ras al-Ara y Al Madaribah; no está verificado. Mohamed al Bujaiti, miembro del buró político de Ansarolá, dijo a Tasnim (afín al Estado iraní) que «el objetivo de esta operación militar en la provincia de Lahj es garantizar la seguridad de Bab el-Mandeb» mediante una zona de amortiguación, después de lo que llamó intentos saudíes de retomar el estrecho. France 24 insiste en que los hutíes están a unos 60 km de Adén.
 
-**Por qué importa a Europa.** los hutíes ya dicen abiertamente que la ofensiva de Lahj busca controlar el paso de Bab el-Mandeb. Eso condiciona directamente el tráfico de Suez hacia los puertos europeos y el entorno de la misión naval europea Aspides.
+Los hutíes ya dicen abiertamente que la ofensiva de Lahj busca controlar el paso de Bab el-Mandeb. Eso condiciona directamente el tráfico de Suez hacia los puertos europeos y el entorno de la misión naval europea Aspides.
 
-**Qué vigilar.** si el frente se detiene en los distritos costeros de Lahj o avanza hacia Al Anad y Adén, y la respuesta aérea saudí.
-
-**Fuentes**
+Si el frente se detiene en los distritos costeros de Lahj o avanza hacia Al Anad y Adén, y la respuesta aérea saudí.
 
 - [@Reuters, vídeo](https://x.com/i/status/2122239498159346010)
 - [mensaje 47356; tasnimnews.ir/3749904; afín al Estado iraní](https://t.me/s/Tasnimnews_en)

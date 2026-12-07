@@ -331,6 +331,65 @@ figcaption {
   }
 }
 
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
   </style>
 </head>
 <body>
@@ -342,17 +401,16 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> Defence Industry / Industria de Defensa</li>
-<li><strong>Window covered:</strong> del lunes 16 de noviembre de 2026, 19:00, al martes 17 de noviembre de 2026, 06:15 (hora de Madrid)</li>
-<li><strong>Compiled from:</strong> el informe diario de la sección Industria de Defensa de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.</li>
-</ul>
+<!-- ceafe-meta
+section: Defence Industry / Industria de Defensa
+window covered: del lunes 16 de noviembre de 2026, 19:00, al martes 17 de noviembre de 2026, 06:15 (hora de Madrid)
+compiled from: el informe diario de la sección Industria de Defensa de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.
+-->
 <h2 id="s1">Alemania aprueba en comisión un presupuesto de defensa récord de 139.000 millones para 2027, con 16 nuevos Airbus A400M</h2>
 <p><strong>La comisión de presupuestos del Bundestag aprobó en una sesión nocturna que terminó el 13 de noviembre el presupuesto de defensa alemán de 2027 y el plan del fondo especial de la Bundeswehr: más de 139.000 millones de euros en total, de los que unos 109.700 millones corresponden al presupuesto ordinario, 31.400 millones más que en 2026.</strong></p>
 <p>Las enmiendas permiten comprar 16 nuevos aviones de transporte Airbus A400M en versión táctica (autoprotección, contramedidas infrarrojas DIRCM, Link 16) para sustituir a los 16 primeros A400M alemanes, configurados solo para logística en espacio aéreo no disputado; los antiguos podrían venderse a países socios. Según Aviation Week, el presupuesto añade también más fragatas, más satélites de comunicaciones y fondos para una red de sensores espaciales. El pleno del Bundestag vota del 24 al 27 de noviembre y el Bundesrat el 18 de diciembre; no se ha dado precio de los aviones.</p>
-<p><strong>Por qué importa a Europa.</strong> Es el tipo de compra que defiende el CEAFE: un avión europeo, fruto de un programa multinacional europeo (montaje final en Sevilla), comprado por el mayor presupuesto de defensa de Europa. Además, da carga de trabajo a la línea del A400M cuando su cartera se reduce (139 de 178 entregados en marzo, según AFP citada por defence-blog). Un matiz: los A400M tácticos alemanes llevan el sistema DIRCM J-MUSIC de la israelí Elbit; un sistema de autoprotección europeo mantendría toda la cadena de valor en Europa.</p>
-<p><strong>Qué vigilar.</strong> votación en el pleno (24–27 nov.); contrato con Airbus y su importe; qué socio compra los 16 aviones antiguos.</p>
-<p><strong>Fuentes</strong></p>
+<p>Es el tipo de compra que defiende el CEAFE: un avión europeo, fruto de un programa multinacional europeo (montaje final en Sevilla), comprado por el mayor presupuesto de defensa de Europa. Además, da carga de trabajo a la línea del A400M cuando su cartera se reduce (139 de 178 entregados en marzo, según AFP citada por defence-blog). Un matiz: los A400M tácticos alemanes llevan el sistema DIRCM J-MUSIC de la israelí Elbit; un sistema de autoprotección europeo mantendría toda la cadena de valor en Europa.</p>
+<p>Votación en el pleno (24–27 nov.); contrato con Airbus y su importe; qué socio compra los 16 aviones antiguos.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122472536394850397">Aviation Week</a></li>
 <li><a href="https://aviationweek.com/defense/multi-mission-aircraft/germany-acquiring-more-a400ms-after-record-defense-budget-approved">aviationweek.com</a></li>
@@ -365,9 +423,8 @@ figcaption {
 <h2 id="s2">Marruecos, cerca de comprar submarinos Scorpène franceses; también negocia Rafale F4 y A330 MRTT</h2>
 <p><strong>Medios marroquíes y españoles publicaron el 16 de noviembre que Rabat está en la fase final de la compra de submarinos Scorpène a Naval Group, citando un informe de la comisión de Asuntos Exteriores de la Asamblea Nacional francesa (octubre de 2025) según el cual Marruecos estaba «en la fase final de un acuerdo».</strong></p>
 <p>El Español afirma que la operación cubre dos submarinos, tras descartar ofertas de Alemania, Rusia, Portugal y Grecia, e incluye transferencia de tecnología y un centro de mantenimiento en Casablanca; Médias24 apunta a que la firma podría llegar durante la visita del rey Mohamed VI a París. Una publicación difundida por @F_CEAFE describe un paquete más amplio: 12–18 Dassault Rafale F4, 2–3 Scorpène, hasta cuatro aviones cisterna Airbus A330 MRTT y helicópteros Airbus H125/H145. Nada de ello está confirmado oficialmente por París, Rabat, Dassault ni Naval Group; las conversaciones sobre el Rafale se conocieron en julio de 2026 (con entregas en 2030–31).</p>
-<p><strong>Por qué importa a Europa.</strong> Un paquete de este tamaño sería uno de los mayores éxitos de exportación europeos del año, todo él material europeo (francés y de Airbus) en un mercado donde compiten el F-16 estadounidense y otros proveedores no europeos. Para España supondría un cambio importante en su flanco sur: la primera fuerza submarina marroquí, operando en el entorno del Estrecho.</p>
-<p><strong>Qué vigilar.</strong> fecha de la visita real a París y posible firma; reacción en España y Argelia.</p>
-<p><strong>Fuentes</strong></p>
+<p>Un paquete de este tamaño sería uno de los mayores éxitos de exportación europeos del año, todo él material europeo (francés y de Airbus) en un mercado donde compiten el F-16 estadounidense y otros proveedores no europeos. Para España supondría un cambio importante en su flanco sur: la primera fuerza submarina marroquí, operando en el entorno del Estrecho.</p>
+<p>Fecha de la visita real a París y posible firma; reacción en España y Argelia.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122400261427667293">@F_CEAFE, difusión de @warnesyworld</a></li>
 <li><a href="https://x.com/i/status/2122276643880497623">@F_CEAFE, difusión de @warnesyworld (original)</a></li>
@@ -380,9 +437,8 @@ figcaption {
 <h2 id="s3">Italia construirá su propio lanzador naval para el misil de crucero Stratus LO de MBDA</h2>
 <p><strong>El plan plurianual de defensa italiano 2026–2028 (Documento Programmatico Pluriennale, remitido al Parlamento el 10 de noviembre y publicado el 15) formaliza el desarrollo de un sistema nacional de lanzamiento vertical, el «lanciatore polivalente nazionale», para las nuevas fragatas FREMM EVO y los futuros destructores DDX.</strong></p>
 <p>Deberá disparar el Stratus LO, el misil de crucero furtivo de ataque a tierra y antibuque que MBDA desarrolla para Francia, el Reino Unido e Italia; según Rivista Italiana Difesa, tendrá un módulo de ocho celdas, mayores que las del SYLVER francés, y podrá lanzar el Aster 30 y, más adelante, el interceptor antihipersónico Aquila. El programa de ataque en profundidad mantiene sus 260 millones de euros, pero adelanta la financiación (71,2 millones en 2026 y 170,2 millones en 2027). El plan financia además dos fragatas FREMM EVO de Orizzonte Sistemi Navali (Fincantieri–Leonardo). No se nombra fabricante para el lanzador.</p>
-<p><strong>Por qué importa a Europa.</strong> El Stratus LO es un misil europeo de tres países, e instalarlo en buques italianos en lugar de comprar lanzadores Mk 41 y misiles Tomahawk estadounidenses mantiene soberana la capacidad de ataque. Pero un nuevo lanzador italiano junto al SYLVER francés es otro duplicado nacional dentro de Europa; un lanzador franco-italiano común daría un único hogar a los misiles de MBDA.</p>
-<p><strong>Qué vigilar.</strong> elección del fabricante del lanzador (previsiblemente Leonardo o MBDA Italia); otras partidas del plan, incluido el GCAP (véase el gasto italiano en el GCAP, informe del 16 nov., 07:30).</p>
-<p><strong>Fuentes</strong></p>
+<p>El Stratus LO es un misil europeo de tres países, e instalarlo en buques italianos en lugar de comprar lanzadores Mk 41 y misiles Tomahawk estadounidenses mantiene soberana la capacidad de ataque. Pero un nuevo lanzador italiano junto al SYLVER francés es otro duplicado nacional dentro de Europa; un lanzador franco-italiano común daría un único hogar a los misiles de MBDA.</p>
+<p>Elección del fabricante del lanzador (previsiblemente Leonardo o MBDA Italia); otras partidas del plan, incluido el GCAP (véase el gasto italiano en el GCAP, informe del 16 nov., 07:30).</p>
 <ul>
 <li><a href="https://x.com/i/status/2122392254778138961">Breaking Defense</a></li>
 <li><a href="https://breakingdefense.com/2026/11/italy-unveils-plans-to-develop-a-new-naval-missile-launcher/">breakingdefense.com</a></li>
@@ -393,9 +449,8 @@ figcaption {
 <h2 id="s4">El Reino Unido defiende su uso del Starshield de SpaceX mientras Europa debate su dependencia de Musk</h2>
 <p><strong>El ministro británico de Defensa Luke Pollard dijo al Parlamento que «Starlink no se usa en operaciones militares del Reino Unido», pero que el Ministerio de Defensa sí utiliza Starshield, el servicio militar de SpaceX, junto con comunicaciones por satélite militares y comerciales, para lograr «resiliencia operativa mediante la diversidad».</strong></p>
 <p>En respuestas publicadas el 16 de noviembre afirmó que el ministerio dispone de «un número considerable» de terminales Starshield, pero no dio la cifra ni detalló sus usos, alegando seguridad nacional. Las preguntas procedían de diputados liberaldemócratas tras las restricciones impuestas al acceso de Ucrania a los servicios de SpaceX.</p>
-<p><strong>Por qué importa a Europa.</strong> El Reino Unido, primera potencia espacial militar europea junto con Francia, depende en parte de una empresa privada estadounidense cuyo servicio a Ucrania ha sido restringido. Es el riesgo de «interruptor remoto» del que advierte el CEAFE, aplicado a las comunicaciones. Hay alternativas europeas en servicio o en construcción: Eutelsat OneWeb, el Skynet británico y la constelación IRIS² de la UE.</p>
-<p><strong>Qué vigilar.</strong> restricciones de Starshield a Ucrania (sección Conflictos); calendario de IRIS².</p>
-<p><strong>Fuentes</strong></p>
+<p>El Reino Unido, primera potencia espacial militar europea junto con Francia, depende en parte de una empresa privada estadounidense cuyo servicio a Ucrania ha sido restringido. Es el riesgo de «interruptor remoto» del que advierte el CEAFE, aplicado a las comunicaciones. Hay alternativas europeas en servicio o en construcción: Eutelsat OneWeb, el Skynet británico y la constelación IRIS² de la UE.</p>
+<p>Restricciones de Starshield a Ucrania (sección Conflictos); calendario de IRIS².</p>
 <ul>
 <li><a href="https://x.com/i/status/2122388061925585361">@AndrewParsonson</a></li>
 <li><a href="https://europeanspaceflight.com/uk-mod-defends-satcom-resilience-amid-spacex-starshield-concerns/">europeanspaceflight.com</a></li>
@@ -404,25 +459,23 @@ figcaption {
 <h2 id="s5">El Senado de EE. UU. propone un presupuesto de defensa de 1,1 billones de dólares, con 47.000 millones para municiones y 9.400 millones para la Cúpula Dorada</h2>
 <p><strong>Los republicanos de la comisión de Asignaciones del Senado presentaron el 16 de noviembre un proyecto de presupuesto de defensa de 1,072 billones de dólares para el año fiscal 2027 (sin construcción militar), por debajo de los 1,5 billones que pide el Gobierno.</strong></p>
 <p>Trasladan casi 69.000 millones del paquete de 350.000 millones por vía de reconciliación, bloqueado, a las asignaciones ordinarias: 9.400 millones para la defensa antimisiles Golden Dome («Cúpula Dorada»), 3.000 millones para el nuevo Grupo de Guerra Autónoma (DAWG) y 47.200 millones para municiones, de ellos 40.600 millones para contratos plurianuales como AMRAAM, PAC-3 MSE y PrSM. Añaden 25 F-35 (cinco A, cinco B y 15 C; +4.100 millones). El texto incluye 750 millones para la Iniciativa de Asistencia a la Seguridad de Ucrania, unos 175 millones para la Iniciativa de Seguridad del Báltico y alrededor de 1.000 millones para una iniciativa de la Primera Cadena de Islas (Filipinas, Taiwán). Por otro lado, el Pentágono suspendió su noveno ejercicio de auditoría y aspira a una opinión limpia en 2028.</p>
-<p><strong>Por qué importa a Europa.</strong> Los contratos plurianuales de municiones estadounidenses (PAC-3 MSE, AMRAAM) financian las mismas líneas de producción en las que hacen cola los europeos, así que los pedidos de EE. UU. van primero. Con 750 millones para Ucrania y 175 millones para el Báltico, la aportación estadounidense a la seguridad europea es ya pequeña frente a la de la propia UE: solo el 16 de noviembre la Comisión pagó 1.710 millones de euros a Ucrania.</p>
-<p><strong>Qué vigilar.</strong> negociación Cámara–Senado antes del 11 de diciembre; destino del paquete de reconciliación de 350.000 millones.</p>
-<p><strong>Fuentes</strong></p>
+<p>Los contratos plurianuales de municiones estadounidenses (PAC-3 MSE, AMRAAM) financian las mismas líneas de producción en las que hacen cola los europeos, así que los pedidos de EE. UU. van primero. Con 750 millones para Ucrania y 175 millones para el Báltico, la aportación estadounidense a la seguridad europea es ya pequeña frente a la de la propia UE: solo el 16 de noviembre la Comisión pagó 1.710 millones de euros a Ucrania.</p>
+<p>Negociación Cámara–Senado antes del 11 de diciembre; destino del paquete de reconciliación de 350.000 millones.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122500332181676526">Breaking Defense</a></li>
 <li><a href="https://breakingdefense.com/2026/11/senate-appropriators-unveil-1-1t-pentagon-spending-bill-folding-in-reconciliation-priorities/">breakingdefense.com</a></li>
 <li><a href="https://thehill.com/homenews/senate/6224030-senate-gop-defense-appropriations-bill/">thehill.com</a></li>
-<li><a href="https://news.bgov.com/bloomberg-government-news/senate-gop-proposes-nearly-1-1-trillion-pentagon-spending-bill">uditoría: , ; espacio: (SpaceNews (1)</a></li>
-<li><a href="https://x.com/i/status/2122454169399218304">uditoría: , ; espacio: (SpaceNews (2)</a></li>
-<li><a href="https://breakingdefense.com/2026/11/pentagon-fails-9th-audit-asserts-path-towards-clean-books-in-2028/">uditoría: , ; espacio: (SpaceNews (3)</a></li>
-<li><a href="https://x.com/i/status/2122484048777846941">uditoría: , ; espacio: (SpaceNews (4)</a></li>
+<li><a href="https://news.bgov.com/bloomberg-government-news/senate-gop-proposes-nearly-1-1-trillion-pentagon-spending-bill">uditoría:,; espacio: (SpaceNews (1)</a></li>
+<li><a href="https://x.com/i/status/2122454169399218304">uditoría:,; espacio: (SpaceNews (2)</a></li>
+<li><a href="https://breakingdefense.com/2026/11/pentagon-fails-9th-audit-asserts-path-towards-clean-books-in-2028/">uditoría:,; espacio: (SpaceNews (3)</a></li>
+<li><a href="https://x.com/i/status/2122484048777846941">uditoría:,; espacio: (SpaceNews (4)</a></li>
 </ul>
 <hr>
 <h2 id="s6">Actualización: el fallo del Vulcan agrava la escasez de lanzadores en EE. UU.; arranca en Bremen la semana espacial europea</h2>
 <p><strong>Breaking Defense informa de que el fallo del Vulcan del 15 de noviembre probablemente dejará el cohete en tierra durante meses, de modo que los Falcon 9 y Falcon Heavy de SpaceX serán los únicos cohetes estadounidenses certificados para cargas críticas de seguridad nacional mientras el New Glenn de Blue Origin siga sin volar; seis misiones del Vulcan ya se habían pasado a SpaceX antes del 1 de octubre.</strong></p>
 <p>Si el motor BE-4 está implicado, el New Glenn también se verá afectado. SpaceX ha dejado de aceptar pedidos comerciales de Falcon para después de 2028. Mientras, Arianespace promocionó el próximo lanzamiento del Ariane 64 para Amazon Leo (VA271/LE-04), y hoy abre en Bremen la Space Tech Expo Europe (17–19 de noviembre), con presencia de la oficina de pymes de la ESA. También acuden empresas estadounidenses: Redwire presenta su plataforma Hammerhead para órbita baja, fabricada en Kruibeke (Bélgica) por su filial belga, la antigua QinetiQ Space.</p>
-<p><strong>Por qué importa a Europa.</strong> La escasez de lanzadores en EE. UU. revaloriza el Ariane 6, incluso para clientes estadounidenses como Amazon. Europa debe asegurarse de que su capacidad de lanzamiento sirva primero a las misiones soberanas europeas y siga creciendo, en lugar de tapar los huecos de EE. UU.</p>
-<p><strong>Qué vigilar.</strong> investigación de ULA; fecha del VA271; seminario web de la UE sobre vigilancia espacial (EU SST) el 19 de noviembre (https://x.com/i/status/2122396785444602251).</p>
-<p><strong>Fuentes</strong></p>
+<p>La escasez de lanzadores en EE. UU. revaloriza el Ariane 6, incluso para clientes estadounidenses como Amazon. Europa debe asegurarse de que su capacidad de lanzamiento sirva primero a las misiones soberanas europeas y siga creciendo, en lugar de tapar los huecos de EE. UU.</p>
+<p>Investigación de ULA; fecha del VA271; seminario web de la UE sobre vigilancia espacial (EU SST) el 19 de noviembre (https://x.com/i/status/2122396785444602251).</p>
 <ul>
 <li><a href="https://x.com/i/status/2122423019561762847">X post 2122423019561762847</a></li>
 <li><a href="https://breakingdefense.com/2026/11/vulcan-failure-deepens-concerns-over-us-military-launch-capacity/">breakingdefense.com</a></li>
@@ -435,9 +488,9 @@ figcaption {
 <h2 id="s7">Resto del mundo y ventas de armas: Tailandia repetirá el concurso de fragatas ganado por Hanwha; Malasia busca más allá de los proveedores de la OTAN</h2>
 <p><strong>Tailandia: según la prensa local, un comité de recursos ordenó a la Armada tailandesa anular y repetir su concurso de fragatas de 17.000 millones de bahts, en el que la surcoreana Hanwha Ocean había sido elegida con una oferta de 16.730 millones, tras un recurso del Thai Frigate Building Consortium.</strong></p>
 <ul>
-<li><strong>Tailandia:</strong> según la prensa local, un comité de recursos ordenó a la Armada tailandesa anular y repetir su concurso de fragatas de 17.000 millones de bahts, en el que la surcoreana Hanwha Ocean había sido elegida con una oferta de 16.730 millones, tras un recurso del Thai Frigate Building Consortium. La Armada estudia la orden; un nuevo concurso podría tardar unos seis meses. https://x.com/i/status/2122503283445207367 ; https://www.nationthailand.com/news/politics/40073585 ; https://www.bangkokpost.com/thailand/general/3355814/navy-reviews-call-to-scrap-frigate-tender</li>
-<li><strong>Malasia:</strong> Macron está en Kuala Lumpur en busca de una asociación estratégica que incluye la defensa; el ministro de Defensa malasio cuestionó la fiabilidad de los proveedores occidentales después de que Noruega revocara una licencia de exportación de misiles para su armada. Noticia completa en Economía. https://www.france24.com/en/asia-pacific/20261117-macron-malaysia-france-defence-rare-earths-trade-energy</li>
-<li><strong>Ventas de armas de EE. UU.:</strong> notificaciones FMS del Departamento de Estado revisadas hacia las 06:10: ninguna nueva desde México – UH-60M (6 nov. 2026). Sin nuevos avisos DCS. https://www.state.gov/arms-sales-congressional-notifications/</li>
+<li><strong>Tailandia:</strong> según la prensa local, un comité de recursos ordenó a la Armada tailandesa anular y repetir su concurso de fragatas de 17.000 millones de bahts, en el que la surcoreana Hanwha Ocean había sido elegida con una oferta de 16.730 millones, tras un recurso del Thai Frigate Building Consortium. La Armada estudia la orden; un nuevo concurso podría tardar unos seis meses. <a href="https://x.com/i/status/2122503283445207367">https://x.com/i/status/2122503283445207367</a>; <a href="https://www.nationthailand.com/news/politics/40073585">https://www.nationthailand.com/news/politics/40073585</a>; <a href="https://www.bangkokpost.com/thailand/general/3355814/navy-reviews-call-to-scrap-frigate-tender">https://www.bangkokpost.com/thailand/general/3355814/navy-reviews-call-to-scrap-frigate-tender</a></li>
+<li><strong>Malasia:</strong> Macron está en Kuala Lumpur en busca de una asociación estratégica que incluye la defensa; el ministro de Defensa malasio cuestionó la fiabilidad de los proveedores occidentales después de que Noruega revocara una licencia de exportación de misiles para su armada. Noticia completa en Economía. <a href="https://www.france24.com/en/asia-pacific/20261117-macron-malaysia-france-defence-rare-earths-trade-energy">https://www.france24.com/en/asia-pacific/20261117-macron-malaysia-france-defence-rare-earths-trade-energy</a></li>
+<li><strong>Ventas de armas de EE. UU.:</strong> notificaciones FMS del Departamento de Estado revisadas hacia las 06:10: ninguna nueva desde México – UH-60M (6 nov. 2026). Sin nuevos avisos DCS. <a href="https://www.state.gov/arms-sales-congressional-notifications/">https://www.state.gov/arms-sales-congressional-notifications/</a></li>
 </ul>
 <hr>
 <h2>Véase también</h2>
@@ -449,5 +502,6 @@ figcaption {
 <p>Resumen diario de CEAFE — Industria De Defensa. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

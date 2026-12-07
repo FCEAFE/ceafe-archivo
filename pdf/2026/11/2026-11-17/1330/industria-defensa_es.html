@@ -332,12 +332,14 @@ figcaption {
 }
 
 
-@page {
-  /* Extra bottom margin so body text clears the stamped steel bar (~21 mm from the edge). */
-  margin: 12mm 14mm 24mm 14mm;
-}
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
 @media print {
   .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
 }
 .steel-footer {
   position: fixed;
@@ -385,6 +387,7 @@ figcaption {
     bottom: auto;
     margin: 12mm auto 4mm;
   }
+  .steel-footer-spacer { display: none; }
 }
 
   </style>
@@ -398,11 +401,11 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> Defence Industry / Industria de Defensa</li>
-<li><strong>Window covered:</strong> novedades desde la edición de las 07:30, de 05:45 a 11:55 aproximadamente del 17 de noviembre de 2026, hora de Madrid.</li>
-<li><strong>Compiled from:</strong> las listas European, US y RoW Defense Industry ya recogidas esta mañana por el bot de la sección, los registros compartidos y las publicaciones de @F_CEAFE (el informe escrito de la sección no estaba listo para esta edición).</li>
-</ul>
+<!-- ceafe-meta
+section: Defence Industry / Industria de Defensa
+window covered: novedades desde la edición de las 07:30, de 05:45 a 11:55 aproximadamente del 17 de noviembre de 2026, hora de Madrid.
+compiled from: las listas European, US y RoW Defense Industry ya recogidas esta mañana por el bot de la sección, los registros compartidos y las publicaciones de @F_CEAFE (el informe escrito de la sección no estaba listo para esta edición).
+-->
 <h2 id="s1">ICEYE lanza una oferta de 2.050 millones por Avio S.p.A., fabricante del cohete Vega, para crear un campeón espacial europeo</h2>
 <p><strong>La finlandesa ICEYE, fabricante y operadora de satélites, lanzó el 17 de noviembre una oferta pública de adquisición en efectivo por todas las acciones de Avio S.p.A., la empresa italiana de lanzadores con sede en Colleferro que fabrica el cohete Vega.</strong></p>
 <p>Avio S.p.A. no es Avio Aero, el fabricante de motores de aviación propiedad de GE Aerospace. Según European Spaceflight, la oferta se hace a través de la filial italiana de ICEYE Iris 2 (sin relación con la constelación IRIS² de la UE), a 41 euros por acción, una prima del 21,3 % sobre el cierre de Avio del 16 de noviembre, lo que valora la empresa en unos 2.050 millones de euros. ICEYE prevé excluir a Avio de la Bolsa de Milán e invertir otros 1.000 millones de euros en Italia en cinco años, con hasta 400 empleos. «Los gobiernos necesitan controlar su infraestructura espacial crítica, y Europa es quien más lo necesita», dijo el consejero delegado de ICEYE, Rafal Modrzewski. El consejo de Avio dijo que estudiará la oferta. European Spaceflight informa de que la operación necesita autorizaciones regulatorias de Italia, Francia, el Reino Unido y Estados Unidos, además de la aprobación conforme al Reglamento de Subvenciones Extranjeras de la UE.</p>
@@ -412,9 +415,8 @@ figcaption {
 </figure>
 
 <p>Actuar juntos no es un adorno político: es la única forma de alcanzar una escala que ya tienen otros.</p>
-<p><strong>Por qué importa a Europa.</strong> Es una adquisición intraeuropea en un sector estratégico, del tipo que CEAFE apoya: una empresa de satélites y un fabricante de lanzadores unidos bajo propiedad europea, cuando la capacidad de lanzamiento de Europa está muy por detrás de la de Estados Unidos. Que las autorizaciones incluyan, según la fuente, a Washington muestra hasta dónde llegan las normas estadounidenses en las operaciones europeas.</p>
-<p><strong>Qué vigilar.</strong> La respuesta del consejo de Avio, la postura del Gobierno italiano con sus normas de «golden power» y la reacción de los principales accionistas de Avio.</p>
-<p><strong>Fuentes</strong></p>
+<p>Es una adquisición intraeuropea en un sector estratégico, del tipo que CEAFE apoya: una empresa de satélites y un fabricante de lanzadores unidos bajo propiedad europea, cuando la capacidad de lanzamiento de Europa está muy por detrás de la de Estados Unidos. Que las autorizaciones incluyan, según la fuente, a Washington muestra hasta dónde llegan las normas estadounidenses en las operaciones europeas.</p>
+<p>La respuesta del consejo de Avio, la postura del Gobierno italiano con sus normas de «golden power» y la reacción de los principales accionistas de Avio.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122578032825372934">ICEYE en X</a></li>
 <li><a href="https://x.com/i/status/2122593217648771216">Rafal Modrzewski en X</a></li>
@@ -425,9 +427,8 @@ figcaption {
 <h2 id="s2">La israelí Elbit Systems anuncia una cartera récord de 33.000 millones de dólares</h2>
 <p><strong>Elbit Systems presentó el 17 de noviembre sus resultados del tercer trimestre de 2026, con una cartera de pedidos récord de 33.000 millones de dólares, ingresos de 2.300 millones y un crecimiento de los ingresos del 17 %, según la empresa.</strong></p>
 <p>Elbit comunicó también un beneficio neto por acción de 3,70 dólares según las normas GAAP y de 4,36 dólares sin GAAP, y un crecimiento del beneficio por acción de más del 30 %.</p>
-<p><strong>Por qué importa a Europa.</strong> Varios gobiernos europeos compran sistemas israelíes; la edición de las 07:30 informó de que Praga estudia el Arrow 3 y el Barak israelíes. Cada compra de ese tipo es dinero que no va a la base industrial de defensa europea.</p>
-<p><strong>Qué vigilar.</strong> Qué parte de la cartera de Elbit procede de clientes europeos, desglose que la empresa ofrece en su informe trimestral.</p>
-<p><strong>Fuentes</strong></p>
+<p>Varios gobiernos europeos compran sistemas israelíes; la edición de las 07:30 informó de que Praga estudia el Arrow 3 y el Barak israelíes. Cada compra de ese tipo es dinero que no va a la base industrial de defensa europea.</p>
+<p>Qué parte de la cartera de Elbit procede de clientes europeos, desglose que la empresa ofrece en su informe trimestral.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122584225605943500">Elbit Systems en X</a></li>
 </ul>
@@ -435,9 +436,8 @@ figcaption {
 <h2 id="s3">MBDA y el CEA francés presentan IRRIS, un sistema de pruebas infrarrojas «libre de ITAR»</h2>
 <p><strong>MBDA y la Comisión de Energías Alternativas y Energía Atómica de Francia (CEA) presentaron IRRIS el 17 de noviembre, y lo describen como «una nueva capacidad soberana y libre de ITAR» para probar sistemas infrarrojos con gran realismo.</strong></p>
 <p>ITAR es la normativa estadounidense sobre exportación de material de defensa; los equipos con componentes controlados por EE. UU. necesitan la aprobación de Washington para reexportarse. Las empresas dicen que IRRIS se desarrolló conjuntamente por sus equipos.</p>
-<p><strong>Por qué importa a Europa.</strong> «Libre de ITAR» significa que EE. UU. no puede bloquear la exportación de los sistemas probados con él. Es un ejemplo pequeño pero concreto de soberanía tecnológica europea.</p>
-<p><strong>Qué vigilar.</strong> Si IRRIS se ofrece a otros fabricantes europeos de misiles y sensores.</p>
-<p><strong>Fuentes</strong></p>
+<p>«Libre de ITAR» significa que EE. UU. no puede bloquear la exportación de los sistemas probados con él. Es un ejemplo pequeño pero concreto de soberanía tecnológica europea.</p>
+<p>Si IRRIS se ofrece a otros fabricantes europeos de misiles y sensores.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122607130955927772">MBDA en X</a></li>
 </ul>
@@ -452,6 +452,6 @@ figcaption {
 <p>Resumen diario de CEAFE — Industria De Defensa. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
-<div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

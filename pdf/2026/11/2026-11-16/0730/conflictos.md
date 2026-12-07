@@ -1,9 +1,5 @@
 # Conflicts — 16 November 2026
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** 15 November 2026, 14:58 to 16 November 2026, 05:37 Europe/Madrid (2026-11-15T13:58Z to 2026-11-16T04:37Z), continuing from the 15 November Defense News brief
-- **Compiled from:** the CEAFE Conflicts section brief, the shared logs and @F_CEAFE posts.
-
 > **EARLY WARNING**
 >
 > **Observed / officially reported**
@@ -30,11 +26,9 @@ At sea, the IRGC Navy, via Tasnim (Iranian state-affiliated), claimed that two m
 
 On the diplomatic and political side, Parliament Speaker Mohammad-Baqer Qalibaf said Tehran “will not accept a prolonged state of neither war nor peace” and demanded that the US accept Iran's seven-point plan. Foreign Minister Abbas Araghchi arrived in Islamabad for the ECO ministerial (IRNA) and will go on to Oman (CGTN). Foreign Ministry spokesman Esmail Baghaei rejected Germany's demand that Iran stop enriching uranium (Al Jazeera, reposted by @F_CEAFE). The IRGC also clashed with the Kurdish group PJAK near the Iraqi border; PJAK said one fighter was killed (AP). @F_CEAFE reposted a 60 Minutes analysis saying Iran has hit at least 31 US military and diplomatic sites since the war began.
 
-**Why it matters for Europe.** Europe gets oil, LNG and shipping costs from a war it is not running, and its only roles are diplomatic statements such as Berlin's enrichment demand and individual naval contributions. Three US carriers set against a handful of European statements show the gap between Europe's exposure and its ability to influence events.
+Europe gets oil, LNG and shipping costs from a war it is not running, and its only roles are diplomatic statements such as Berlin's enrichment demand and individual naval contributions. Three US carriers set against a handful of European statements show the gap between Europe's exposure and its ability to influence events.
 
-**What to watch.** Any CENTCOM statement on Bandar Lengeh and Sirik, and the IRGC response against Gulf bases. Watch UKMTO and JMIC for confirmation of the tanker claims, Araghchi's talks in Muscat, and the Iran item on the 19 November Shenzhen agenda.
-
-**Sources**
+Any CENTCOM statement on Bandar Lengeh and Sirik, and the IRGC response against Gulf bases. Watch UKMTO and JMIC for confirmation of the tanker claims, Araghchi's talks in Muscat, and the Iran item on the 19 November Shenzhen agenda.
 
 - [@EricSchmittNYT via @shashj (1)](https://x.com/i/status/2122063488436555926)
 - [@EricSchmittNYT via @shashj (2)](https://www.nytimes.com/2026/11/15/world/middleeast/bahrain-iran-israel.html)
@@ -59,11 +53,9 @@ Reuters called it the apparent end of a six-week counteroffensive to retake the 
 
 The Houthis also escalated against Saudi Arabia. Military spokesman Yahya Saree claimed two ballistic missiles at Riyadh's King Khalid International Airport and the King Abdullah Financial District, drones at pumping stations 5 and 6 on the East–West pipeline, and six ballistic missiles at coalition forces in Lahj. These are Houthi claims. The coalition said it intercepted a drone over the Medina region, and Reuters reported that Gulf stock markets fell. Saree said Saudi aircraft carried out 75 air strikes in 24 hours. The ICRC confirmed that the Houthis unilaterally released 600 detainees in Sanaa, outside the Stockholm agreement. The US Embassy warned Americans in Bahrain about possible attacks by the Iranian-backed Houthis.
 
-**Why it matters for Europe.** If the Houthis hold both shores of the Bab al-Mandab chokepoint, Suez traffic to European ports stays hostage, and the EU's own Red Sea mission (EUNAVFOR Aspides) faces a harder environment. The reported daily presence of a British tanker supporting the Saudi air campaign is a European military involvement with little parliamentary visibility.
+If the Houthis hold both shores of the Bab al-Mandab chokepoint, Suez traffic to European ports stays hostage, and the EU's own Red Sea mission (EUNAVFOR Aspides) faces a harder environment. The reported daily presence of a British tanker supporting the Saudi air campaign is a European military involvement with little parliamentary visibility.
 
-**What to watch.** Whether the Houthis push on Aden or stop to consolidate, Saudi air and diplomatic moves, any Houthi statement on shipping through the strait (they say they will target only Saudi vessels), and Aspides posture.
-
-**Sources**
+Whether the Houthis push on Aden or stop to consolidate, Saudi air and diplomatic moves, any Houthi statement on shipping through the strait (they say they will target only Saudi vessels), and Aspides posture.
 
 - [france24.com](https://www.france24.com/en/middle-east/20261115-yemen-houthis-advance-to-within-60-kilometres-of-aden-military-sources-say)
 - [bbc.com](https://www.bbc.com/news/articles/cqvg2xgyvnjpo)
@@ -84,11 +76,9 @@ The Houthis also escalated against Saudi Arabia. Military spokesman Yahya Saree 
 
 The general cargo ship Larissa 1 had been hit on 13 November. Crews put out the fires and nobody was hurt (Romanian MoD, Reuters). Prime Minister Luca Niculescu called the attacks “unacceptable” and a violation of international law, and blamed the “deteriorating security situation caused by Russia's ongoing war against Ukraine” without naming the attacker. Defence Minister Ștefan-Radu Oprea said he would ask allies in Brussels for surveillance aircraft and counter-drone equipment, and that Thales would deliver Gap Filler radars early. Reuters notes that Russia denies targeting Ukraine's neighbours. The Russian MoD's Telegram said on 15 November that it had struck “port infrastructure facilities, and vessels used in the interests of the AFU”. Maritime Executive reports that Russia has claimed attacks on 15 Ukraine-linked ships in the past week.
 
-**Why it matters for Europe.** These are strikes inside the territorial waters of an EU and NATO member, on the Danube–Black Sea route Ukraine uses for exports. They test whether Europeans can defend their own sea lanes. A French aircraft and Thales radars are a European answer, but Europe still has no common maritime surveillance and counter-drone capability for the Black Sea.
+These are strikes inside the territorial waters of an EU and NATO member, on the Danube–Black Sea route Ukraine uses for exports. They test whether Europeans can defend their own sea lanes. A French aircraft and Thales radars are a European answer, but Europe still has no common maritime surveillance and counter-drone capability for the Black Sea.
 
-**What to watch.** The NATO and EU defence ministers' meetings in Brussels on 17–18 November, any attribution by Bucharest, and Bulgarian and Turkish positions.
-
-**Sources**
+The NATO and EU defence ministers' meetings in Brussels on 17–18 November, any attribution by Bucharest, and Bulgarian and Turkish positions.
 
 - [Reuters](https://www.nbcnews.com/world/europe/three-ships-struck-drones-black-sea-romanian-shipping-canal-rcna609077)
 - [politico.eu](https://www.politico.eu/article/romanian-pm-condemns-unacceptable-drone-strikes-black-sea-ships/)
@@ -108,11 +98,9 @@ Security staff and police stopped them. Eight residents of Latvia were detained,
 
 Russia's response: Foreign Ministry spokeswoman Maria Zakharova told TASS that Moscow “will verify all this to see if it's true”, but that if Estonia really closes the border it would be “yet another bout of aggressive and unbridled Russophobia” (reported by AFP and Delfi from TASS). Russia did not address the GRU accusation itself. Nothing on it had appeared on the MFA's Telegram channel when it was checked.
 
-**Why it matters for Europe.** European defence makers that supply Ukraine are being targeted on EU soil, and this is now the second Estonian drone or robotics firm. Protecting the industrial base and coordinating the response (Finland, Latvia and Lithuania were informed) is a common European task, not just a national one.
+European defence makers that supply Ukraine are being targeted on EU soil, and this is now the second Estonian drone or robotics firm. Protecting the industrial base and coordinating the response (Finland, Latvia and Lithuania were informed) is a common European task, not just a national one.
 
-**What to watch.** The FAC decisions on 16 November, a formal Russian MFA statement, the investigation's findings on how the cell was recruited, and whether Latvia or Finland take similar steps.
-
-**Sources**
+The FAC decisions on 16 November, a formal Russian MFA statement, the investigation's findings on how the cell was recruited, and whether Latvia or Finland take similar steps.
 
 - [vm.ee](https://www.vm.ee/en/news/foreign-minister-tsahkna-estonia-close-road-border-crossings-russia)
 - [politico.eu](https://www.politico.eu/article/estonia-accuses-russia-of-attempted-arson-attack-on-drone-maker/)
@@ -132,11 +120,9 @@ Both are Ukrainian claims and were not independently verified. The General Staff
 
 On dependencies: after Zelenskyy's complaint that Starshield speed caps hamper interceptor drones (see the 15 November brief), a Ukrainian brigade commander, Kyrylo Veres (K-2 Brigade), warned that if Russia deploys its planned 347-satellite “Rassvet” constellation, it would be “the end for us”. That quote was relayed by @HavryshkoMarta and has not yet been checked against the primary interview. Zelenskyy also announced a review of the coalitions supporting Ukraine, to see “which ones are truly fulfilling their tasks and which remain empty shells”.
 
-**Why it matters for Europe.** Ukraine's air defence depends on a US company's satellite service whose limits Kyiv cannot control, while Russia builds its own constellation. This is the case for Europe's IRIS² and sovereign milsatcom, and for not repeating the dependency in European forces.
+Ukraine's air defence depends on a US company's satellite service whose limits Kyiv cannot control, while Russia builds its own constellation. This is the case for Europe's IRIS² and sovereign milsatcom, and for not repeating the dependency in European forces.
 
-**What to watch.** Confirmation of Russian refinery outages from Russian or industry data, any SpaceX or US move on Starshield caps, and Rassvet launch dates.
-
-**Sources**
+Confirmation of Russian refinery outages from Russian or industry data, any SpaceX or US move on Starshield caps, and Rassvet launch dates.
 
 - [@F_CEAFE repost of @clashreport](https://x.com/i/status/2122082673250460095)
 - [@KyivIndependent](https://x.com/i/status/2121973432073982369)

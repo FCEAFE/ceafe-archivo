@@ -1,9 +1,5 @@
 # Conflictos / Conflicts — 30 de noviembre de 2026, edición de las 14:30
 
-- **Sección:** Conflictos / Conflicts
-- **Periodo cubierto:** desde las 07:00 aprox. hasta las 13:00 aprox. del lunes 30 de noviembre, hora de Madrid: todo lo nuevo desde la edición de las 08:30.
-- **Elaborado a partir de:** los informes de sección de CEAFE, las publicaciones y reposts de @F_CEAFE y el archivo de CEAFE en X.
-
 ## Actualización: Ormuz y el golfo de Omán: ataques de «doble golpe», un petrolero alcanzado y el bloqueo de EE. UU. se amplía
 
 - Al Jazeera, citando a EOS Risk Group, afirma que al menos seis buques han sido atacados varias veces por Irán en los dos últimos meses en ataques de «doble golpe» (https://x.com/i/status/2127367043712463158). Aviso tardío del UKMTO sobre el petrolero alcanzado el 28 de noviembre (arriba). En Jordania se celebró el funeral del marino Mohammed al-Otaibi, muerto según las informaciones en un ataque contra un carguero en el estrecho (Reuters, https://x.com/i/status/2127330545126232289).
@@ -11,7 +7,7 @@
 - Bloqueo de EE. UU.: según Army Recognition, el 26 de noviembre un avión estadounidense inutilizó en el golfo de Omán el granelero *Pacific Archer*, con bandera de Palaos (52.407 tpm, no sancionado; tripulación ilesa), el sexto buque comercial inutilizado desde que se reanudó el bloqueo; el CENTCOM contabiliza 158 buques desviados desde el 14 de julio. Los datos AIS muestran una salida de Fujairah el 23 de noviembre y no confirman la supuesta escala en Bandar Abbas (https://www.armyrecognition.com/news/navy-news/2026/us-strikes-bulk-carrier-m-v-pacific-archer-in-gulf-of-oman-as-iran-naval-blockade-intensifies). Llega tras la ampliación de las restricciones, el 18 de noviembre, a buques de terceros países con carga de origen iraní.
 - La línea de Teherán: el secretario del Consejo Supremo de Seguridad Nacional, Mohsen Rezaei, dijo a la CNN que Irán está dispuesto a provocar a EE. UU. «la mayor crisis económica del siglo» y que «la nueva guerra será prolongada» (https://x.com/i/status/2127292541665952208); añadió que el vicepresidente Vance firmó el memorando de Islamabad y Trump «lo rompió» (https://x.com/i/status/2127305005824921833). El portavoz de Exteriores, Esmaeil Baghaei, calificó el equipo Starlink suministrado por EE. UU. de «botín legítimo» (@ClashReport https://x.com/i/status/2127343852247773376).
 
-**Antecedentes (archivo CEAFE):** Ormuz aparece en 283 publicaciones de @F_CEAFE: en febrero de 2020 Alemania buscaba una misión de la UE en el estrecho (https://x.com/i/status/1229154750580613125) y en marzo de 2026 el petróleo superó los 100 dólares tras ataques a petroleros en el Golfo y el estrecho (https://x.com/i/status/2032062752684933496); 270 de esas publicaciones son de 2026.
+Ormuz aparece en 283 publicaciones de @F_CEAFE: en febrero de 2020 Alemania buscaba una misión de la UE en el estrecho (https://x.com/i/status/1229154750580613125) y en marzo de 2026 el petróleo superó los 100 dólares tras ataques a petroleros en el Golfo y el estrecho (https://x.com/i/status/2032062752684933496); 270 de esas publicaciones son de 2026.
 
 ## Italia: mueren dos técnicos de Rheinmetall en un ataque contra una base en Kuwait; Teherán pregunta qué hacían allí
 

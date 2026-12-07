@@ -1,17 +1,12 @@
 # Conflicts — 25 November 2026, 20:30 edition
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** Wednesday 25 November from about 13:30 to about 20:00 Europe/Madrid: everything new since the 14:30 edition.
-- **Compiled from:** the CEAFE Conflicts section brief, the posts of @F_CEAFE and the CEAFE X archive.
-
 ## Update: Iran war — Tehran says tankers hit mines in Hormuz and demands "coordinated" passage
 
 Iran's navy says a tanker hit a naval mine east of the Strait of Hormuz and caught fire, after allegedly ignoring warnings and switching off its transponder (Al Jazeera English, https://x.com/i/status/2125607765234106736). Reuters reports Iran saying ships hit mines and warning vessels to coordinate their passage (https://x.com/i/status/2125620778058055951). The IRGC Navy spoke of two "rogue" tankers on fire and released drone footage (https://x.com/i/status/2125568864217936305). US Treasury Secretary Scott Bessent claims Iran has not loaded a single oil tanker since Washington launched "Operation Economic Outcast" in August (Al Jazeera English, https://x.com/i/status/2125608823326945706). In Washington, CNN links October's inflation rise partly to the Iran war (via @atrupar, https://x.com/i/status/2125625301686276125).
 
+Mines in Hormuz are a recurring thread in the CEAFE archive: reports of Iran laying mines in the US-backed southern Omani corridor (27 Sep. 2026) and the IRGC Navy's claim that two supertankers caught fire after hitting mines in the southern strait (Al Jazeera, 19 Nov. 2026).
 
-**Background (CEAFE archive):** Mines in Hormuz are a recurring thread in the CEAFE archive: reports of Iran laying mines in the US-backed southern Omani corridor (27 Sep. 2026) and the IRGC Navy's claim that two supertankers caught fire after hitting mines in the southern strait (Al Jazeera, 19 Nov. 2026).
-
-**Why it matters for Europe:** a declared mine threat in Hormuz affects European energy supply and shipping insurance directly; Europe has no naval mine-countermeasure presence of its own there under a common flag.
+A declared mine threat in Hormuz affects European energy supply and shipping insurance directly; Europe has no naval mine-countermeasure presence of its own there under a common flag.
 
 ## Finland and Norway's back channel to Putin over the Baltic
 

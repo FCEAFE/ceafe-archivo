@@ -1,14 +1,10 @@
 # Conflictos — 26 de noviembre de 2026, edición de las 08:30
 
-- **Sección:** Conflictos / Conflicts
-- **Periodo cubierto:** desde las 20:00 aprox. del miércoles 25 de noviembre hasta las 07:30 aprox. del jueves 26 de noviembre (hora de Madrid): todo lo nuevo desde la edición de las 20:30.
-- **Elaborado a partir de:** el informe de la sección Conflictos de CEAFE, las publicaciones de @F_CEAFE y el archivo de CEAFE en X.
-
 ## Actualización: guerra de Yemen — los hutíes reivindican ataques contra Ras Tanura, Yeda, Jizán y Riad
 
 Ansarolá (los hutíes) reivindicó el 25 de noviembre ataques contra cuatro objetivos en Arabia Saudí, entre ellos la refinería y terminal exportadora de Ras Tanura, en la Provincia Oriental (Drop Site News vía @MenchOsint, https://x.com/i/status/2125677126405746923; Antiwar.com citando al portavoz Yahya Saree, https://x.com/i/status/2125742753904509431). El grupo afirma haber atacado también los puertos de Yeda y Jizán. El portavoz saudí admitió un impacto en Jizán y la caída de restos en Yeda (@MenchOsint, https://x.com/i/status/2125663583174602826, https://x.com/i/status/2125678483967971398; imagen: https://pbs.twimg.com/media/HX_tT-xXUAAkbqt.jpg). Durante la noche, la coalición informó de la interceptación de dos misiles balísticos dirigidos contra Riad y de un misil de crucero lanzado hacia el oeste del reino (Al Jazeera English, https://x.com/i/status/2125705039268221282, https://x.com/i/status/2125692731947094275). La televisión estatal china CGTN emitió imágenes de humo sobre una refinería saudí (https://x.com/i/status/2125816827850985478). No está confirmado el alcance de los daños en Ras Tanura. Una cuenta de la lista lo califica de «golpe enorme» a la mayor instalación de carga de crudo en alta mar del mundo (https://x.com/i/status/2125687840059330723, opinión).
 
-**Por qué importa a Europa:** Ras Tanura es un nodo clave de las exportaciones saudíes. Una campaña hutí sostenida contra la energía saudí, sumada a las minas en Ormuz, amenaza los precios del petróleo y los carburantes en Europa.
+Ras Tanura es un nodo clave de las exportaciones saudíes. Una campaña hutí sostenida contra la energía saudí, sumada a las minas en Ormuz, amenaza los precios del petróleo y los carburantes en Europa.
 
 ## Actualización: guerra de Irán — petrolero alcanzado frente a Dubái mientras Washington estrecha la «acción coordinada» en Ormuz
 
@@ -18,7 +14,7 @@ Después de que Irán dijera que varios buques habían chocado con minas en Ormu
 
 Polonia ha pedido formalmente a la OTAN que estudie interceptar drones y misiles rusos sobre Ucrania cuando se dirijan hacia territorio aliado, después de que tres misiles de crucero rusos Kh-101 impactaran en Polonia la semana pasada (@sentdefender, https://x.com/i/status/2125795946369806648; imagen: https://pbs.twimg.com/media/HYBYJYxXYAAJ9Zn.jpg; no cita fuente original, sin verificar).
 
-**Por qué importa a Europa:** supondría llevar por primera vez la defensa aérea de la OTAN más allá de sus fronteras. Es el debate de escalada más directo en el flanco oriental.
+Supondría llevar por primera vez la defensa aérea de la OTAN más allá de sus fronteras. Es el debate de escalada más directo en el flanco oriental.
 
 ## Guerra de Ucrania — ataque balístico contra Kiev y retrasos en los misiles antiaéreos de EE. UU.
 

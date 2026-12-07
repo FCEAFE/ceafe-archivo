@@ -332,12 +332,14 @@ figcaption {
 }
 
 
-@page {
-  /* Extra bottom margin so body text clears the stamped steel bar (~21 mm from the edge). */
-  margin: 12mm 14mm 24mm 14mm;
-}
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
 @media print {
   .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
 }
 .steel-footer {
   position: fixed;
@@ -385,6 +387,7 @@ figcaption {
     bottom: auto;
     margin: 12mm auto 4mm;
   }
+  .steel-footer-spacer { display: none; }
 }
 
   </style>
@@ -398,11 +401,11 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> Defence Industry / Industria de Defensa</li>
-<li><strong>Window covered:</strong> new items since the 07:30 edition, about 05:45 to 11:55 on 17 November 2026, Europe/Madrid.</li>
-<li><strong>Compiled from:</strong> the European, US and RoW Defense Industry lists already collected by the section bot this morning, the shared logs and @F_CEAFE posts (the section&rsquo;s written brief was not ready for this edition).</li>
-</ul>
+<!-- ceafe-meta
+section: Defence Industry / Industria de Defensa
+window covered: new items since the 07:30 edition, about 05:45 to 11:55 on 17 November 2026, Europe/Madrid.
+compiled from: the European, US and RoW Defense Industry lists already collected by the section bot this morning, the shared logs and @F_CEAFE posts (the section's written brief was not ready for this edition).
+-->
 <h2 id="s1">ICEYE bids €2.05bn for Avio S.p.A., the Vega rocket maker, to build a European space champion</h2>
 <p><strong>Finland&rsquo;s ICEYE, a satellite builder and operator, launched on 17 November an all-cash tender offer for all the shares of Avio S.p.A., the Italian launcher company based in Colleferro that builds the Vega rocket.</strong></p>
 <p>Avio S.p.A. is not Avio Aero, the aero-engine maker owned by GE Aerospace. According to European Spaceflight, the offer is made through ICEYE&rsquo;s Italian subsidiary Iris 2 (unrelated to the EU&rsquo;s IRIS² constellation) at €41 per share, a 21.3% premium over Avio&rsquo;s closing price on 16 November, valuing the company at about €2.05 billion. ICEYE plans to delist Avio from the Milan stock exchange and to invest a further €1 billion in Italy over five years, with up to 400 jobs. &ldquo;Governments need control of their critical space infrastructure, and Europe needs it most,&rdquo; said ICEYE chief executive Rafal Modrzewski. Avio&rsquo;s board said it would assess the offer. European Spaceflight reports that the deal needs regulatory clearances involving Italy, France, the UK and the United States, as well as approval under the EU&rsquo;s Foreign Subsidies Regulation.</p>
@@ -412,9 +415,8 @@ figcaption {
 </figure>
 
 <p>Acting together is not a political ornament: it is the only way to reach a scale that others already have.</p>
-<p><strong>Why it matters for Europe.</strong> This is an intra-European takeover in a strategic sector, of the kind CEAFE supports: a satellite company and a launcher maker joined under European ownership, at a time when Europe&rsquo;s launch capacity is far behind that of the United States. The fact that clearances are reported to involve Washington shows how far US rules reach into European deals.</p>
-<p><strong>What to watch.</strong> The Avio board&rsquo;s response, the Italian government&rsquo;s position under its golden-power rules, and the reaction of Avio&rsquo;s main shareholders.</p>
-<p><strong>Sources</strong></p>
+<p>This is an intra-European takeover in a strategic sector, of the kind CEAFE supports: a satellite company and a launcher maker joined under European ownership, at a time when Europe&rsquo;s launch capacity is far behind that of the United States. The fact that clearances are reported to involve Washington shows how far US rules reach into European deals.</p>
+<p>The Avio board&rsquo;s response, the Italian government&rsquo;s position under its golden-power rules, and the reaction of Avio&rsquo;s main shareholders.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122578032825372934">ICEYE on X</a></li>
 <li><a href="https://x.com/i/status/2122593217648771216">Rafal Modrzewski on X</a></li>
@@ -425,9 +427,8 @@ figcaption {
 <h2 id="s2">Israel&rsquo;s Elbit Systems reports a record $33bn backlog</h2>
 <p><strong>Elbit Systems reported its third-quarter 2026 results on 17 November, with a record backlog of $33 billion, revenues of $2.3 billion and 17% revenue growth, according to the company.</strong></p>
 <p>Elbit also reported GAAP net earnings per share of $3.70 and non-GAAP EPS of $4.36, and said EPS grew by more than 30%.</p>
-<p><strong>Why it matters for Europe.</strong> European governments are among the buyers of Israeli systems; the 07:30 edition reported that Prague is looking at Israel&rsquo;s Arrow 3 and Barak. Every such purchase is money that does not go to the European defence industrial base.</p>
-<p><strong>What to watch.</strong> How much of Elbit&rsquo;s backlog comes from European customers, which the company breaks down in its quarterly report.</p>
-<p><strong>Sources</strong></p>
+<p>European governments are among the buyers of Israeli systems; the 07:30 edition reported that Prague is looking at Israel&rsquo;s Arrow 3 and Barak. Every such purchase is money that does not go to the European defence industrial base.</p>
+<p>How much of Elbit&rsquo;s backlog comes from European customers, which the company breaks down in its quarterly report.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122584225605943500">Elbit Systems on X</a></li>
 </ul>
@@ -435,9 +436,8 @@ figcaption {
 <h2 id="s3">MBDA and France&rsquo;s CEA present IRRIS, an &ldquo;ITAR-free&rdquo; infrared test system</h2>
 <p><strong>MBDA and France&rsquo;s Alternative Energies and Atomic Energy Commission (CEA) presented IRRIS on 17 November, describing it as &ldquo;a new sovereign and ITAR-free capability&rdquo; for realistic infrared system testing.</strong></p>
 <p>ITAR is the US regulation on the export of defence articles; equipment that contains US-controlled parts needs Washington&rsquo;s approval before it can be re-exported. The companies say IRRIS was developed jointly by their teams.</p>
-<p><strong>Why it matters for Europe.</strong> &ldquo;ITAR-free&rdquo; means that the US cannot block the export of systems tested with it. It is a small but concrete example of European technological sovereignty.</p>
-<p><strong>What to watch.</strong> Whether IRRIS is offered to other European missile and sensor makers.</p>
-<p><strong>Sources</strong></p>
+<p>&ldquo;ITAR-free&rdquo; means that the US cannot block the export of systems tested with it. It is a small but concrete example of European technological sovereignty.</p>
+<p>Whether IRRIS is offered to other European missile and sensor makers.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122607130955927772">MBDA on X</a></li>
 </ul>
@@ -452,6 +452,6 @@ figcaption {
 <p>CEAFE daily briefing — Defence Industry. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
-<div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

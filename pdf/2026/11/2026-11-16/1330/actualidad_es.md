@@ -1,22 +1,16 @@
 # Actualidad — 16 de noviembre de 2026
 
-- **Section:** World / Actualidad
-- **Window covered:** 16 de noviembre de 2026, de las 05:10 a las 12:00 aprox. (hora de Madrid): solo lo nuevo desde el informe de las 07:30.
-- **Compiled from:** el informe diario de la sección Actualidad de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.
-
 ## Actualización: los ministros de Exteriores de la UE responden a las «exigencias máximas» rusas con las suyas, aprueban 8.000 millones para Kiev y 113 nuevas sanciones
 
 **En el Consejo de Asuntos Exteriores celebrado hoy en Bruselas, la Alta Representante Kaja Kallas explicó que, una vez fijado el viernes el formato negociador E5 + UE, los ministros trabajarán en «el fondo» y plantearán «exigencias máximas» propias «para responder a las exigencias máximas que Rusia sigue presentando».**
 
 Recordó que la lista rusa de 2021 «fue un pretexto para la guerra» y que la misma lista, ampliada, es ahora «un pretexto para prolongarla», y que antes de hablar «de cualquier otra cosa» hace falta un alto el fuego (transcripción del SEAE). Según Euronews, Rusia vuelve a exigir que la OTAN retire su presencia militar a las posiciones de 1997. El Consejo aprobó el mayor pago único del Mecanismo para Ucrania, casi 8.000 millones de euros (Zelenski lo agradeció a Von der Leyen), y la presidencia irlandesa anunció 113 nuevas designaciones de sanciones, entre ellas a rusos acusados de ciberataques y sabotajes. El Financial Times, en una exclusiva compartida por @F_CEAFE, informa de que la Comisión ofrecerá cubrir casi dos tercios del déficit de financiación de Ucrania para el año próximo, estimado en 70.000 millones, en una propuesta que llegará a los Estados el miércoles. El polaco Radosław Sikorski subrayó que «Estados Unidos dejó de financiar la ayuda a Ucrania en enero del año pasado… Es Europa quien sostiene a Ucrania». El ministro ucraniano Andrii Sibiga dijo al Consejo que las conversaciones trilaterales «se han reanudado tras nueve meses de pausa» y que «Europa tendrá un nuevo papel en el proceso de paz».
 
-**La versión rusa:** en un mensaje difundido por el Ministerio de Exteriores ruso (fuente oficial rusa), Putin afirmó que Rusia «rechaza firmemente toda manifestación de neocolonialismo, incluido el uso de la fuerza y de las sanciones para presionar». Aún no hay reacción oficial rusa a las nuevas sanciones; habrá que seguir la rueda de prensa de Zajárova.
+En un mensaje difundido por el Ministerio de Exteriores ruso (fuente oficial rusa), Putin afirmó que Rusia «rechaza firmemente toda manifestación de neocolonialismo, incluido el uso de la fuerza y de las sanciones para presionar». Aún no hay reacción oficial rusa a las nuevas sanciones; habrá que seguir la rueda de prensa de Zajárova.
 
-**Por qué importa a Europa.** El dato clave es el de Sikorski: Europa financia ya en solitario a Ucrania, pero se sienta en la mesa como un grupo improvisado E5 + UE, con la Alta Representante trabajando «en el fondo» desde detrás. El dinero y las sanciones son europeos; también debería serlo el formato. Una sola voz negociadora de la UE, respaldada por el plan de 70.000 millones, convertiría el peso de Europa en capacidad de presión.
+El dato clave es el de Sikorski: Europa financia ya en solitario a Ucrania, pero se sienta en la mesa como un grupo improvisado E5 + UE, con la Alta Representante trabajando «en el fondo» desde detrás. El dinero y las sanciones son europeos; también debería serlo el formato. Una sola voz negociadora de la UE, respaldada por el plan de 70.000 millones, convertiría el peso de Europa en capacidad de presión.
 
-**Qué vigilar.** rueda de prensa de esta tarde; propuesta de financiación de la Comisión (miércoles); Consejo Europeo extraordinario sobre financiación, 26–27 de noviembre; ministros de Exteriores de la OTAN, 2 de diciembre.
-
-**Fuentes**
+Rueda de prensa de esta tarde; propuesta de financiación de la Comisión (miércoles); Consejo Europeo extraordinario sobre financiación, 26–27 de noviembre; ministros de Exteriores de la OTAN, 2 de diciembre.
 
 - [eeas.europa.eu](https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-remarks-high-representativevice-president-kaja-kallas-upon-arrival_en)
 - [consilium.europa.eu](https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-facility-council-approves-largest-ever-payment-of-8-billion-to-kyiv/)
@@ -39,11 +33,9 @@ Recordó que la lista rusa de 2021 «fue un pretexto para la guerra» y que la m
 
 La portavoz Mao Ning dijo que será «el primer encuentro cara a cara de la historia entre los jefes de Estado de China, Rusia y EE. UU.» y que tratarán de «salvaguardar la paz mundial» y la «estabilidad estratégica entre las grandes potencias»; @F_CEAFE compartió su mensaje y el de Global Times. Un editorial de Global Times (medio estatal chino) presenta la cumbre como reconocimiento de China como «gran país estable y responsable». Reuters prevé que las nuevas restricciones de EE. UU. al acceso chino a chips avanzados de IA ensombrecerán la reunión, aunque podría haber avances en seguridad de la IA. Al Jazeera señala que Washington quiere a China en un nuevo tratado nuclear con Rusia, algo que Pekín rechaza por su arsenal mucho menor. Los expertos consultados por Yonhap no esperan que Corea del Norte tenga mucho peso.
 
-**Por qué importa a Europa.** Las tres potencias hablarán de «paz mundial» y estabilidad estratégica, Ucrania incluida, sin ningún europeo en la mesa. Alice Ekman (EUISS), en Le Monde, sostiene que Pekín quiere usar el APEC para «acelerar la reestructuración de la gobernanza mundial y marginar a los países occidentales». A una Europa con 27 voces es fácil dejarla fuera: es el mejor argumento para una sola voz europea en política exterior y de seguridad.
+Las tres potencias hablarán de «paz mundial» y estabilidad estratégica, Ucrania incluida, sin ningún europeo en la mesa. Alice Ekman (EUISS), en Le Monde, sostiene que Pekín quiere usar el APEC para «acelerar la reestructuración de la gobernanza mundial y marginar a los países occidentales». A una Europa con 27 voces es fácil dejarla fuera: es el mejor argumento para una sola voz europea en política exterior y de seguridad.
 
-**Qué vigilar.** comunicados sobre Ucrania, Irán, Taiwán y chips; si se menciona a Europa; comparar las versiones china y rusa con la de la Casa Blanca.
-
-**Fuentes**
+Comunicados sobre Ucrania, Irán, Taiwán y chips; si se menciona a Europa; comparar las versiones china y rusa con la de la Casa Blanca.
 
 - [mfa.gov.cn](https://www.mfa.gov.cn/eng/xw/wsrc/202611/t20261116_12059663.html)
 - [@F_CEAFE comparte a Mao Ning) · (1)](https://x.com/i/status/2122266023521087854)
@@ -62,13 +54,11 @@ La portavoz Mao Ning dijo que será «el primer encuentro cara a cara de la hist
 
 Según sus fuentes, no combaten: forman a tropas ucranianas y mantienen el material francés entregado (cañones Caesar, cazas Mirage 2000, misiles de precisión). El destacamento oficial «Gerfaut» en Polonia (dentro de EUMAM-Ucrania, prorrogada hasta el 15 de noviembre de 2028) serviría de tapadera y puerta de entrada; a los soldados se les pediría decir que van a Polonia. Una fuente de AFP confirmó el despliegue de pequeños contingentes para formación y mantenimiento. RFI asegura que no se informó al Parlamento, pese a que el artículo 35 de la Constitución lo exige para cualquier despliegue de fuerzas convencionales en el exterior; el presidente de la comisión de Defensa del Senado, Cédric Perrin, lo calificó de «obligación constitucional» (JDD, citando a RFI). @F_CEAFE compartió el mensaje de Florian Philippot que habla de «mentira de Estado desenmascarada».
 
-**La versión rusa:** al cierre no se encontró reacción oficial rusa al reportaje. Moscú ya advirtió de que cualquier tropa extranjera en Ucrania sería un «objetivo legítimo» (Exteriores ruso, enero de 2026, según CNN). Habrá que seguir las ruedas de prensa del Kremlin y de Exteriores.
+Al cierre no se encontró reacción oficial rusa al reportaje. Moscú ya advirtió de que cualquier tropa extranjera en Ucrania sería un «objetivo legítimo» (Exteriores ruso, enero de 2026, según CNN). Habrá que seguir las ruedas de prensa del Kremlin y de Exteriores.
 
-**Por qué importa a Europa.** Si se confirma, Volia muestra a un Estado europeo haciendo ya en Ucrania lo que la Coalición de Voluntarios solo ha debatido: mantener operativas las armas europeas donde se usan. También muestra el coste de hacerlo en solitario y en secreto: sin mandato democrático, sin marco común de la UE y con un nuevo pretexto para la escalada rusa. El apoyo europeo a Ucrania es más fuerte y legítimo si es común, declarado y parlamentario.
+Si se confirma, Volia muestra a un Estado europeo haciendo ya en Ucrania lo que la Coalición de Voluntarios solo ha debatido: mantener operativas las armas europeas donde se usan. También muestra el coste de hacerlo en solitario y en secreto: sin mandato democrático, sin marco común de la UE y con un nuevo pretexto para la escalada rusa. El apoyo europeo a Ucrania es más fuerte y legítimo si es común, declarado y parlamentario.
 
-**Qué vigilar.** respuesta del Elíseo y del Ministerio de las Fuerzas Armadas; preguntas parlamentarias; reacción rusa.
-
-**Fuentes**
+Respuesta del Elíseo y del Ministerio de las Fuerzas Armadas; preguntas parlamentarias; reacción rusa.
 
 - [rfi.fr](https://www.rfi.fr/fr/europe/20261116-mission-volia-comment-l-arm%C3%A9e-fran%C3%A7aise-op%C3%A8re-en-ukraine)
 - [AFP](https://www.arabnews.com/world/french-troops-deployed-in-ukraine-on-secret-mission-rfi-3012217)
@@ -84,11 +74,9 @@ Según sus fuentes, no combaten: forman a tropas ucranianas y mantienen el mater
 
 Según Reuters, se firmarán acuerdos alimentarios, se vincularán los mercados de carbono y habrá un compromiso en defensa, mientras el programa de movilidad juvenil y las tasas universitarias siguen en disputa y el paquete completo podría tardar seis meses más. Burnham dirá esta noche que el Reino Unido «ha perdido más de lo que ha ganado» con un «Brexit innecesariamente duro» (BBC). Londres tendrá «voz» pero no voto en las normas alimentarias de la UE, y el acuerdo sumaría un 0,4 % al PIB británico (BBC, citando al ministro Hamish Falconer). Además, quiere saber si su industria del automóvil podrá entrar en el esquema «Made in Europe» (Reuters). El presidente finlandés, Alexander Stubb, afirmó que «salir de la UE es malo, política y económicamente… el Brexit lo ha demostrado» (vía @ClashReport).
 
-**Por qué importa a Europa.** Diez años después, el Reino Unido redescubre lo que defiende el CEAFE: un Estado europeo mediano en solitario acaba aceptando normas ajenas. Una asociación de defensa con Londres refuerza a Europa, pero la UE debe exigir que su participación en «Made in Europe» y en programas tipo SAFE suponga cadenas de suministro europeas, no controladas por EE. UU. (Trident, F-35 y Palantir son dependencias estadounidenses del Reino Unido).
+Diez años después, el Reino Unido redescubre lo que defiende el CEAFE: un Estado europeo mediano en solitario acaba aceptando normas ajenas. Una asociación de defensa con Londres refuerza a Europa, pero la UE debe exigir que su participación en «Made in Europe» y en programas tipo SAFE suponga cadenas de suministro europeas, no controladas por EE. UU. (Trident, F-35 y Palantir son dependencias estadounidenses del Reino Unido).
 
-**Qué vigilar.** discurso de Burnham esta noche; declaración de la cumbre el viernes; acceso británico a «Made in Europe» y SAFE.
-
-**Fuentes**
+Discurso de Burnham esta noche; declaración de la cumbre el viernes; acceso británico a «Made in Europe» y SAFE.
 
 - [Reuters) · (1)](https://x.com/i/status/2122247060279673038)
 - [Reuters) · (2)](https://live.euronext.com/en/financial-news/britain-seeks-closer-eu-ties-brexit-trade-offs-return)
@@ -105,11 +93,9 @@ Según Reuters, se firmarán acuerdos alimentarios, se vincularán los mercados 
 
 Francia había atribuido los ciberataques del 11 y 12 de octubre contra la refrigeración de unos 700 comercios a Shahid Kaveh, unidad vinculada a la Guardia Revolucionaria (Iran International). En paralelo, @F_CEAFE compartió que el jefe del Mosad informó al gabinete de seguridad israelí sobre una posible acción militar contra Irán (vía @HormuzLetter, que cita a Ynet). El secretario del Tesoro de EE. UU., Bessent, dijo que los dirigentes iraníes «no pueden volar al extranjero», y el presidente del Parlamento, Ghalibaf, que a Irán «no le importa si EE. UU. quiere guerra o negociación» (ambos según ClashReport). Pakistán acogió en Islamabad el 30.º Consejo de Ministros de la ECO, con el ministro iraní Abbás Araghchi.
 
-**Por qué importa a Europa.** La atribución francesa convierte la campaña híbrida iraní en un asunto directo de seguridad de la UE. El desmentido iraní es la versión de una fuente estatal oficial y no rebate las pruebas francesas; la respuesta europea debería ser común (régimen de ciber-sanciones de la UE) y no nacional.
+La atribución francesa convierte la campaña híbrida iraní en un asunto directo de seguridad de la UE. El desmentido iraní es la versión de una fuente estatal oficial y no rebate las pruebas francesas; la respuesta europea debería ser común (régimen de ciber-sanciones de la UE) y no nacional.
 
-**Qué vigilar.** respuesta francesa o europea; decisiones del gabinete israelí; escalada EE. UU.–Irán (sección Conflictos).
-
-**Fuentes**
+Respuesta francesa o europea; decisiones del gabinete israelí; escalada EE. UU.–Irán (sección Conflictos).
 
 - [@F_CEAFE) · (Exteriores de Irá (1)](https://x.com/i/status/2122262190267007134)
 - [@F_CEAFE) · (Exteriores de Irá (2)](https://x.com/i/status/2122256854059208945)
@@ -126,11 +112,9 @@ Francia había atribuido los ciberataques del 11 y 12 de octubre contra la refri
 
 Subrayó que «aún no hay conclusión»: el ámbito geográfico, los términos de referencia y su carácter jurídicamente vinculante siguen abiertos, y el texto pasa a la presidencia de Singapur en 2027. Sí se acordó que la Declaración de 2002 es la base del código y que respetará la CNUDM. En paralelo, la ASEAN celebró cumbres con China (el primer ministro Li Qiang defendió el libre comercio «frente a las restricciones comerciales»), la ONU (Guterres: en Myanmar «el sufrimiento humano ha alcanzado proporciones épicas»), Australia y Corea del Sur, y llegaron a Manila la primera ministra japonesa Takaichi y el primer ministro indio Modi.
 
-**Por qué importa a Europa.** Por el mar de China Meridional pasa una parte importante del comercio de la UE. La UE no es parte, pero su interés coincide con el de la ASEAN: normas frente a fuerza, bajo la CNUDM. Un código no vinculante dejaría abierta la puerta a la coacción. La credibilidad europea en la región depende de actuar como una sola potencia comercial y naval, no como Estados que envían buques a petición de Washington.
+Por el mar de China Meridional pasa una parte importante del comercio de la UE. La UE no es parte, pero su interés coincide con el de la ASEAN: normas frente a fuerza, bajo la CNUDM. Un código no vinculante dejaría abierta la puerta a la coacción. La credibilidad europea en la región depende de actuar como una sola potencia comercial y naval, no como Estados que envían buques a petición de Washington.
 
-**Qué vigilar.** declaración de la presidencia; Cumbre de Asia Oriental; llegada de Trump a la región antes de Shenzhen.
-
-**Fuentes**
+Declaración de la presidencia; Cumbre de Asia Oriental; llegada de Trump a la región antes de Shenzhen.
 
 - [businessmirror.com.ph](https://businessmirror.com.ph/2026/11/16/asean-china-in-substantial-completion-of-scs-code-talks/)
 - [globalnation.inquirer.net](https://globalnation.inquirer.net/347925/coc-unresolved-as-ph-turns-over-asean-helm)

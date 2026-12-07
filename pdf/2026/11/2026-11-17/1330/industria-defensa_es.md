@@ -1,9 +1,5 @@
 # Industria de Defensa — 17 de noviembre de 2026
 
-- **Section:** Defence Industry / Industria de Defensa
-- **Window covered:** novedades desde la edición de las 07:30, de 05:45 a 11:55 aproximadamente del 17 de noviembre de 2026, hora de Madrid.
-- **Compiled from:** las listas European, US y RoW Defense Industry ya recogidas esta mañana por el bot de la sección, los registros compartidos y las publicaciones de @F_CEAFE (el informe escrito de la sección no estaba listo para esta edición).
-
 ## ICEYE lanza una oferta de 2.050 millones por Avio S.p.A., fabricante del cohete Vega, para crear un campeón espacial europeo
 
 **La finlandesa ICEYE, fabricante y operadora de satélites, lanzó el 17 de noviembre una oferta pública de adquisición en efectivo por todas las acciones de Avio S.p.A., la empresa italiana de lanzadores con sede en Colleferro que fabrica el cohete Vega.**
@@ -14,11 +10,9 @@ Avio S.p.A. no es Avio Aero, el fabricante de motores de aviación propiedad de 
 
 Actuar juntos no es un adorno político: es la única forma de alcanzar una escala que ya tienen otros.
 
-**Por qué importa a Europa.** Es una adquisición intraeuropea en un sector estratégico, del tipo que CEAFE apoya: una empresa de satélites y un fabricante de lanzadores unidos bajo propiedad europea, cuando la capacidad de lanzamiento de Europa está muy por detrás de la de Estados Unidos. Que las autorizaciones incluyan, según la fuente, a Washington muestra hasta dónde llegan las normas estadounidenses en las operaciones europeas.
+Es una adquisición intraeuropea en un sector estratégico, del tipo que CEAFE apoya: una empresa de satélites y un fabricante de lanzadores unidos bajo propiedad europea, cuando la capacidad de lanzamiento de Europa está muy por detrás de la de Estados Unidos. Que las autorizaciones incluyan, según la fuente, a Washington muestra hasta dónde llegan las normas estadounidenses en las operaciones europeas.
 
-**Qué vigilar.** La respuesta del consejo de Avio, la postura del Gobierno italiano con sus normas de «golden power» y la reacción de los principales accionistas de Avio.
-
-**Fuentes**
+La respuesta del consejo de Avio, la postura del Gobierno italiano con sus normas de «golden power» y la reacción de los principales accionistas de Avio.
 
 - [ICEYE en X](https://x.com/i/status/2122578032825372934)
 - [Rafal Modrzewski en X](https://x.com/i/status/2122593217648771216)
@@ -33,11 +27,9 @@ Actuar juntos no es un adorno político: es la única forma de alcanzar una esca
 
 Elbit comunicó también un beneficio neto por acción de 3,70 dólares según las normas GAAP y de 4,36 dólares sin GAAP, y un crecimiento del beneficio por acción de más del 30 %.
 
-**Por qué importa a Europa.** Varios gobiernos europeos compran sistemas israelíes; la edición de las 07:30 informó de que Praga estudia el Arrow 3 y el Barak israelíes. Cada compra de ese tipo es dinero que no va a la base industrial de defensa europea.
+Varios gobiernos europeos compran sistemas israelíes; la edición de las 07:30 informó de que Praga estudia el Arrow 3 y el Barak israelíes. Cada compra de ese tipo es dinero que no va a la base industrial de defensa europea.
 
-**Qué vigilar.** Qué parte de la cartera de Elbit procede de clientes europeos, desglose que la empresa ofrece en su informe trimestral.
-
-**Fuentes**
+Qué parte de la cartera de Elbit procede de clientes europeos, desglose que la empresa ofrece en su informe trimestral.
 
 - [Elbit Systems en X](https://x.com/i/status/2122584225605943500)
 
@@ -49,11 +41,9 @@ Elbit comunicó también un beneficio neto por acción de 3,70 dólares según l
 
 ITAR es la normativa estadounidense sobre exportación de material de defensa; los equipos con componentes controlados por EE. UU. necesitan la aprobación de Washington para reexportarse. Las empresas dicen que IRRIS se desarrolló conjuntamente por sus equipos.
 
-**Por qué importa a Europa.** «Libre de ITAR» significa que EE. UU. no puede bloquear la exportación de los sistemas probados con él. Es un ejemplo pequeño pero concreto de soberanía tecnológica europea.
+«Libre de ITAR» significa que EE. UU. no puede bloquear la exportación de los sistemas probados con él. Es un ejemplo pequeño pero concreto de soberanía tecnológica europea.
 
-**Qué vigilar.** Si IRRIS se ofrece a otros fabricantes europeos de misiles y sensores.
-
-**Fuentes**
+Si IRRIS se ofrece a otros fabricantes europeos de misiles y sensores.
 
 - [MBDA en X](https://x.com/i/status/2122607130955927772)
 

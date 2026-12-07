@@ -1,14 +1,10 @@
 # Conflicts — 26 November 2026, 08:30 edition
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** from about 20:00 on Wednesday 25 November to about 07:30 on Thursday 26 November, Europe/Madrid: everything new since the 20:30 edition.
-- **Compiled from:** the CEAFE Conflicts section brief, the posts of @F_CEAFE and the CEAFE X archive.
-
 ## Update: Yemen war — Houthis claim strikes on Ras Tanura, Jeddah, Jizan and Riyadh
 
 Ansarallah (the Houthis) claimed attacks on four targets inside Saudi Arabia on 25 November, including the Ras Tanura refinery and export terminal in the Eastern Province (Drop Site News via @MenchOsint, https://x.com/i/status/2125677126405746923; Antiwar.com relaying spokesman Yahya Saree, https://x.com/i/status/2125742753904509431). The group says it also targeted the ports of Jeddah and Jizan. The Saudi spokesperson acknowledged a hit at Jizan and debris falling at Jeddah (@MenchOsint, https://x.com/i/status/2125663583174602826, https://x.com/i/status/2125678483967971398; image: https://pbs.twimg.com/media/HX_tT-xXUAAkbqt.jpg). Overnight the coalition reported intercepting two ballistic missiles aimed at Riyadh and a cruise missile aimed at the west of the kingdom (Al Jazeera English, https://x.com/i/status/2125705039268221282, https://x.com/i/status/2125692731947094275). CGTN (Chinese state media) aired smoke over a Saudi refinery (https://x.com/i/status/2125816827850985478). The scale of damage at Ras Tanura is unconfirmed; one account on the list calls it a "major blow" to the world's largest offshore crude loading facility (https://x.com/i/status/2125687840059330723, commentary).
 
-**Why it matters for Europe:** Ras Tanura is a key node for Saudi exports. A sustained Houthi campaign against Saudi energy, on top of the Hormuz mining, threatens oil and fuel prices in Europe.
+Ras Tanura is a key node for Saudi exports. A sustained Houthi campaign against Saudi energy, on top of the Hormuz mining, threatens oil and fuel prices in Europe.
 
 ## Update: Iran war — tanker hit off Dubai as Washington tightens "coordinated action" in Hormuz
 
@@ -18,7 +14,7 @@ After Iran said ships had hit mines in Hormuz and warned vessels to coordinate p
 
 Poland has formally asked NATO to explore intercepting Russian drones and missiles over Ukraine when they are heading towards Alliance territory, after three Russian Kh-101 cruise missiles struck Poland last week (@sentdefender, https://x.com/i/status/2125795946369806648; image: https://pbs.twimg.com/media/HYBYJYxXYAAJ9Zn.jpg; original source not cited, unverified).
 
-**Why it matters for Europe:** this would push NATO air defence beyond its borders for the first time. It is the most direct escalation debate on the eastern flank.
+This would push NATO air defence beyond its borders for the first time. It is the most direct escalation debate on the eastern flank.
 
 ## Ukraine war — ballistic strike on Kyiv; delays on US air-defence missiles
 

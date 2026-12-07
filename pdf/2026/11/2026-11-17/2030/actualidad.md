@@ -1,20 +1,14 @@
 # World — 17 November 2026
 
-- **Section:** World / Actualidad
-- **Window covered:** 17 November 2026 about 06:00 to about 18:50 Europe/Madrid (05:00–17:50 UTC): everything new since the 07:30 brief (the 13:30 brief of this section was not produced, so this edition also covers its window).
-- **Compiled from:** the CEAFE World section brief, the shared logs and @F_CEAFE posts.
-
 ## Ukraine Defence Contact Group: Europe pays, but part of the money still buys American
 
 **The 37th Ukraine Defence Contact Group met at NATO headquarters in Brussels, co-chaired by UK Defence Secretary Wes Streeting, with about 50 nations.**
 
 The UK announced a £240 million package of more than 1,000 short-range air-defence missiles and launchers, effective against Russia's jet-powered Shahed drones, plus more than a dozen radars; the missiles come from Thales Belfast and the radars from the UK and Europe, with deliveries from mid-December (UK MoD). Germany's Boris Pistorius said Germany and Norway will jointly buy another package of US weapons for Ukraine through NATO's PURL mechanism, focused on air defence, with a German contribution of about €273 million. Ukraine signed a memorandum on joint defence production with Finland and a letter of intent with Sweden and the UK on arming the Gripen jets it has procured (munitions, equipment, spare parts). Minister Khmara told the EU ministers that Ukraine plans to double drone supplies in 2027, when drones will be more than half of its weapons needs, and proposed joint production in Europe.
 
-**Why it matters for Europe.** Two models were on show on the same day. The British package, the Finnish memorandum and the Swedish Gripen deal keep money, jobs and know-how in European industry. PURL does the opposite: European taxpayers fund US production lines, and Europe stays dependent on American export permission for the air defence that protects Ukraine and, tomorrow, itself. Ukraine's call for joint drone production in Europe points to the better path.
+Two models were on show on the same day. The British package, the Finnish memorandum and the Swedish Gripen deal keep money, jobs and know-how in European industry. PURL does the opposite: European taxpayers fund US production lines, and Europe stays dependent on American export permission for the air defence that protects Ukraine and, tomorrow, itself. Ukraine's call for joint drone production in Europe points to the better path.
 
-**What to watch.** The UK prime minister will set out the rest of the winter support at the Coalition of the Willing meeting on Thursday 19 November (UK MoD).
-
-**Sources**
+The UK prime minister will set out the rest of the winter support at the Coalition of the Willing meeting on Thursday 19 November (UK MoD).
 
 - [UK MoD, 17 Nov 2026](https://www.gov.uk/government/news/more-than-1000-air-defence-missiles-for-ukraine-as-uk-delivers-240-million-in-winter-support)
 - [X post 2122734533636391411](https://x.com/i/status/2122734533636391411)
@@ -33,11 +27,9 @@ The UK announced a £240 million package of more than 1,000 short-range air-defe
 
 We are now awaiting the announcement of further details." Deputy Prime Minister and Defence Minister Władysław Kosiniak-Kamysz, after meeting Elbridge Colby, whom he called deputy head of the Pentagon, wrote that "a week after the visit to Washington we returned to talks on a permanent US troop base in Poland. The matter is going in a good direction and is a priority for us." At the same doorstep he said: "There can be no European security architecture without Poland playing a leading role." The Polish foreign ministry separately met the US-Poland Business Council on American investment.
 
-**Why it matters for Europe.** Warsaw wants to lead European security while negotiating its core security bilaterally with Washington. A permanent US base deepens the "special relationship" bet that CEAFE questions: it ties Poland's defence to decisions taken in Washington. A leading role in European security would mean investing in European capabilities and a common army, not in a separate deal with Washington.
+Warsaw wants to lead European security while negotiating its core security bilaterally with Washington. A permanent US base deepens the "special relationship" bet that CEAFE questions: it ties Poland's defence to decisions taken in Washington. A leading role in European security would mean investing in European capabilities and a common army, not in a separate deal with Washington.
 
-**What to watch.** Any Pentagon or White House confirmation; cost-sharing terms; how this fits the EU's CARD findings.
-
-**Sources**
+Any Pentagon or White House confirmation; cost-sharing terms; how this fits the EU's CARD findings.
 
 - [Polish Permanent Representation to the EU, quoting Zalewski; quoted by @Poland_MOD](https://x.com/i/status/2122716775393718503)
 - [Polish Permanent Representation to the EU, quoting Zalewski; quoted by @Poland_MOD (original)](https://x.com/i/status/2122720646870515814)
@@ -53,11 +45,9 @@ We are now awaiting the announcement of further details." Deputy Prime Minister 
 
 High Representative Kaja Kallas called the Kremlin's demands to redesign Europe's security architecture "absurd" (Euronews). The EEAS said new sanctions target international shipping and fleet-management firms helping Russia move oil, and that EU money flowing into Russia's energy sector is down 85% since 2021. The EU Institute for Security Studies wrote that the Abu Dhabi talks produced no breakthrough and that Russia's "interest" in a new European security architecture is "an attempt to sow discord", meant to keep the Americans talking and confront Europeans with the fear that a new order could be negotiated "over their heads". Zelensky said a prisoner exchange, one of the main agreements reached at the trilateral meeting in Abu Dhabi, is being prepared.
 
-**Why it matters for Europe.** Sanctions are one of the few tools the EU wields as a bloc, and the last package was watered down by national vetoes (Euronews). Russia's line on a "new security architecture" is aimed at precisely that weakness. Euronews also notes that Moscow could use the package as a pretext to keep refusing talks with the European delegation, so Europe needs both unity on sanctions and a single negotiating voice.
+Sanctions are one of the few tools the EU wields as a bloc, and the last package was watered down by national vetoes (Euronews). Russia's line on a "new security architecture" is aimed at precisely that weakness. Euronews also notes that Moscow could use the package as a pretext to keep refusing talks with the European delegation, so Europe needs both unity on sanctions and a single negotiating voice.
 
-**What to watch.** Formal Commission proposal before end-November; whether any member state blocks; Russia's reaction.
-
-**Sources**
+Formal Commission proposal before end-November; whether any member state blocks; Russia's reaction.
 
 - [Euronews, 17 Nov 2026](https://www.euronews.com/2026/11/17/eu-readies-fresh-sanctions-on-russia-amid-absurd-demands-and-winter-strikes)
 - [EUISS, Ondrej Ditrych, 17 Nov 2026](https://www.iss.europa.eu/publications/commentary/putins-preposterous-proposals-are-no-path-peace)
@@ -73,11 +63,9 @@ High Representative Kaja Kallas called the Kremlin's demands to redesign Europe'
 
 Trump and Thai PM Anutin Charnvirakul signed a joint trade statement: according to Trump, Thailand will eliminate all tariffs on US exports and remove "substantial non-tariff barriers" on US vehicles, medical devices, pharmaceuticals, ethanol and poultry, with the deal to be finalised in the coming weeks (Anadolu, Bloomberg). Asked about a separate meeting with Vladimir Putin, Trump said: "If it's available, I would do that" (Euronews). At the East Asia Summit, Sergey Lavrov said NATO members are "expanding their presence in the Asia-Pacific, openly seeking to contain China", and called the coming US-China-Russia trilateral "useful under any circumstances, because these are three nuclear powers". In Shenzhen, Xi Jinping received the leaders of Chile, Peru, Mexico, Vietnam and Papua New Guinea before APEC; PNG's prime minister told Xi it "wasn't easy" to close his country's Taiwan office (Reuters).
 
-**Why it matters for Europe.** The Quad is one of the US-led blocs CEAFE tracks: Washington now ties AI and critical minerals to it, two areas where Europe has no seat. The Thai deal shows the US method: bilateral, tariff-free access for American goods in exchange for relief, the same template Washington wants with each EU state. And on 19 November the three nuclear powers will meet in Shenzhen while Europe meets in Berlin: as Lavrov says, they have never met in this format, and Europe is not in the room.
+The Quad is one of the US-led blocs CEAFE tracks: Washington now ties AI and critical minerals to it, two areas where Europe has no seat. The Thai deal shows the US method: bilateral, tariff-free access for American goods in exchange for relief, the same template Washington wants with each EU state. And on 19 November the three nuclear powers will meet in Shenzhen while Europe meets in Berlin: as Lavrov says, they have never met in this format, and Europe is not in the room.
 
-**What to watch.** APEC and the Shenzhen trilateral on 19 November; India-Japan 2+2 on 18–19 November (Indian MoD).
-
-**Sources**
+APEC and the Shenzhen trilateral on 19 November; India-Japan 2+2 on 18–19 November (Indian MoD).
 
 - [The Japan Times](https://x.com/i/status/2122671566580318371)
 - [Al Jazeera](https://x.com/i/status/2122676136836468929)
@@ -100,11 +88,9 @@ Trump and Thai PM Anutin Charnvirakul signed a joint trade statement: according 
 
 Ed Miliband said: "We will not be bystanders in the destruction of the two-state solution." Israel's foreign minister Gideon Sa'ar said Israel "views with the utmost gravity" the sanctions, called them "a hostile act targeting private, law-abiding companies" and said Israel "will not yield and will not change its policy under external pressure". On the same day Benjamin Netanyahu addressed Europe directly: "EUROPE, WAKE UP! … Europe is not a spectator. Europe is the target", referring to Iran's missiles and nuclear programme.
 
-**Why it matters for Europe.** London acted alone; the EU as a bloc still has no agreed measures of this kind. Israel answers European criticism by casting Europe as Iran's next target, which also feeds Israeli arms sales such as the Arrow 3 that Czechia is studying (07:30 edition). European policy on the Middle East is credible only if it is common.
+London acted alone; the EU as a bloc still has no agreed measures of this kind. Israel answers European criticism by casting Europe as Iran's next target, which also feeds Israeli arms sales such as the Arrow 3 that Czechia is studying (07:30 edition). European policy on the Middle East is credible only if it is common.
 
-**What to watch.** EU reaction; whether other member states follow the UK.
-
-**Sources**
+EU reaction; whether other member states follow the UK.
 
 - [Ed Miliband, reposted by @F_CEAFE](https://x.com/i/status/2122639982519333310)
 - [Anadolu](https://x.com/i/status/2122664819945873649)

@@ -1,9 +1,5 @@
 # Conflictos — 28 de noviembre de 2026, edición de las 14:30
 
-- **Sección:** Conflictos / Conflicts
-- **Periodo cubierto:** desde las 18:55 aprox. del viernes 27 de noviembre hasta las 13:30 aprox. del sábado 28 de noviembre, hora de Madrid: todo lo nuevo desde la edición del viernes a las 20:30.
-- **Elaborado a partir de:** el informe de la sección Conflictos de CEAFE, las publicaciones de @F_CEAFE y el archivo de CEAFE en X.
-
 ## Actualización: Bloqueo de EE. UU. a Irán: minas, un ataque discutido y los plazos de Trump
 
 - **Hechos:** el CENTCOM afirma que inutilizó el *Pacific Archer* con un ataque de precisión contra su popa el 26 de noviembre (@sentdefender https://x.com/i/status/2126514662971724034). La IRGC asegura que dos petroleros chocaron con minas cerca de Jasab y en el este del estrecho (Al Jazeera https://x.com/i/status/2126442190276591784). El comandante de la Armada iraní afirma que el CENTCOM cobra 2,5 millones de dólares por cada buque escoltado por el corredor sur, sin reembolso si es atacado (@MenchOsint https://x.com/i/status/2126420765377482900); es una afirmación iraní. El secretario general de la OMI, Arsenio Domínguez, dijo a Al Jazeera que la organización no tiene constancia de ningún acuerdo entre Irán y Omán para regular el tráfico en el estrecho (https://x.com/i/status/2126567092963209320). Trump dice que la victoria sobre Irán llegará «cuando yo quiera», pero que da al régimen «una oportunidad de ser listo» (@FaytuksNetwork https://x.com/i/status/2126378283633684836; vídeo original no comprobado).

@@ -331,6 +331,65 @@ figcaption {
   }
 }
 
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
   </style>
 </head>
 <body>
@@ -342,17 +401,16 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> World / Actualidad</li>
-<li><strong>Window covered:</strong> 16 November 2026, about 12:00 to 19:00 Europe/Madrid (11:00–18:00 UTC): only items new since the 13:30 brief.</li>
-<li><strong>Compiled from:</strong> the CEAFE World section brief, the shared logs and @F_CEAFE posts.</li>
-</ul>
+<!-- ceafe-meta
+section: World / Actualidad
+window covered: 16 November 2026, about 12:00 to 19:00 Europe/Madrid (11:00–18:00 UTC): only items new since the 13:30 brief.
+compiled from: the CEAFE World section brief, the shared logs and @F_CEAFE posts.
+-->
 <h2 id="s1">Update: Moscow confirms Putin&rsquo;s Shenzhen trip as Trump leaves for Asia and says he &ldquo;may&rdquo; meet Kim Jong Un</h2>
 <p><strong>Russia&rsquo;s Foreign Ministry announced that President Putin will pay a working visit to China on 18–19 November, attend the APEC summit in Shenzhen and take part in a planned trilateral meeting with the leaders of China and the US, then visit Tajikistan on 19–20 November (official Russian source).</strong></p>
 <p>Departing the White House, Donald Trump said: &ldquo;we&rsquo;re also going to meet with President Putin, and we may meet with Kim Jong Un also&rdquo;, adding that Kim&rsquo;s presence was &ldquo;up to President Xi&rdquo; (Reuters, Yonhap). Senior US officials told ABC News that denuclearisation will be the focus of the trilateral, that they expect no concrete agreement, and that Trump and Putin will not meet one-on-one; ABC reports Ukraine is not meant to be discussed in the trilateral, while AP reports Trump said he plans to raise the war. Before China, Trump stops in Manila for a Quad meeting, a trade deal with Thailand and the ASEAN summits. North Korea has publicly said it has no intention of meeting the US president at this time (Reuters).</p>
-<p><strong>Why it matters for Europe.</strong> Nuclear arms control, the Iran war and, possibly, Ukraine will be discussed by Washington, Beijing and Moscow in a room with no European present, three days after 40 European states declared in Dublin that no decision on Europe&rsquo;s security can be taken without Europeans. Only a Union speaking and acting as one has the weight to be invited to such a table.</p>
-<p><strong>What to watch.</strong> Whether Xi invites Kim; whether Ukraine enters the trilateral agenda; any European reaction before Thursday.</p>
-<p><strong>Sources</strong></p>
+<p>Nuclear arms control, the Iran war and, possibly, Ukraine will be discussed by Washington, Beijing and Moscow in a room with no European present, three days after 40 European states declared in Dublin that no decision on Europe&rsquo;s security can be taken without Europeans. Only a Union speaking and acting as one has the weight to be invited to such a table.</p>
+<p>Whether Xi invites Kim; whether Ukraine enters the trilateral agenda; any European reaction before Thursday.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122371551781921090">Russian MFA, Shenzhen); (Russian MFA, Tajikistan); (EAS (1)</a></li>
 <li><a href="https://x.com/i/status/2122386995288944653">Russian MFA, Shenzhen); (Russian MFA, Tajikistan); (EAS (2)</a></li>
@@ -369,9 +427,8 @@ figcaption {
 <h2 id="s2">Pax Silica: the US signs a tech-security declaration with nine partners, the UK among them, as Germany, Sweden, the Netherlands and the Commission line up to join</h2>
 <p><strong>On 15 November in San Francisco, the United States and nine Pax Silica participants (Australia, India, Israel, Japan, South Korea, Qatar, Singapore, the UAE and the United Kingdom) signed the &ldquo;San Francisco Declaration on the Secure Foundations of Enduring Prosperity&rdquo;, convened by Under Secretary of State Jacob Helberg (State Department).</strong></p>
 <p>It states that &ldquo;economic security is fundamental to national security&rdquo;, sets a common understanding of the sensitive technologies and critical infrastructure behind &ldquo;Super Intelligence&rdquo; supply chains, from materials and know-how to ports, networks and energy, and creates five working groups to deliver results within six months. Reuters describes Pax Silica as a US push for allies&rsquo; joint projects and export controls to cut reliance on &ldquo;adversaries&rdquo; in critical minerals, AI models and chips, in the context of the rivalry with China. The FT, cited by Reuters, reports that Germany, Sweden, the Netherlands and the European Commission are set to sign next week.</p>
-<p><strong>Why it matters for Europe.</strong> This is the US double standard in plain text: Washington defines economic security as national security and organises others&rsquo; supply chains and export controls around its own lead, while asking Europe not to protect its own markets. The UK has already signed alone, and three Member States are set to sign one by one alongside the Commission. Europe&rsquo;s leverage (ASML, materials, its market) only counts if it negotiates as one, sets its own conditions and asks for reciprocity.</p>
-<p><strong>What to watch.</strong> The exact terms Germany, Sweden, the Netherlands and the Commission sign next week; China&rsquo;s response (MOFCOM/MFA): none found yet.</p>
-<p><strong>Sources</strong></p>
+<p>This is the US double standard in plain text: Washington defines economic security as national security and organises others&rsquo; supply chains and export controls around its own lead, while asking Europe not to protect its own markets. The UK has already signed alone, and three Member States are set to sign one by one alongside the Commission. Europe&rsquo;s leverage (ASML, materials, its market) only counts if it negotiates as one, sets its own conditions and asks for reciprocity.</p>
+<p>The exact terms Germany, Sweden, the Netherlands and the Commission sign next week; China&rsquo;s response (MOFCOM/MFA): none found yet.</p>
 <ul>
 <li><a href="https://www.state.gov/releases/office-of-the-spokesman/2026/11/the-san-francisco-declaration-on-the-secure-foundations-of-enduring-prosperity">state.gov</a></li>
 <li><a href="https://www.investing.com/news/world-news/us-allies-team-up-to-protect-ai-tech-and-infrastructure-amid-china-rivalry-5028738">Reuters</a></li>
@@ -383,10 +440,9 @@ figcaption {
 <h2 id="s3">Update: EU lists 140 more targets over Russia&rsquo;s war, including its largest set yet against disinformation and cyberattacks</h2>
 <p><strong>After the Foreign Affairs Council, High Representative Kaja Kallas said ministers approved 140 new listings targeting &ldquo;Russian refineries, banks, e-commerce, and companies in the Gulf and East Asia&rdquo; that support the shadow fleet, including &ldquo;the largest set of listings to date&rdquo; against those behind Russia&rsquo;s cyber and disinformation attacks; the 22nd sanctions package will be presented &ldquo;in the coming days&rdquo; (EEAS).</strong></p>
 <p>The Council&rsquo;s FIMI and cyber decision covers 30 individuals and two entities: the Moscow-based Social Design Agency and 24 of its staff, propagandists including RT International&rsquo;s Chay Bowes, and the pro-Russian hacker group NoName057(16) for DDoS attacks on critical infrastructure and election-related targets (Council; Kyiv Independent). The EEAS says nearly 50 Russian banks were added to the more than 100 banks and financial institutions already cut off. Ministers also called for tighter visa policies and for keeping Russian athletes out of sports events held in the EU.</p>
-<p><strong>Response:</strong> Chay Bowes said the &ldquo;authoritarian EU&rdquo; had sanctioned him with &ldquo;no hearing, no evidence&rdquo; and that he would fight it. @F_CEAFE reposted his statement and a post by Max Blumenthal citing former MEP Clare Daly, who argues the listing freezes his accounts and bans travel without due process. No official Russian reaction yet; MFA spokeswoman Zakharova briefs on Friday 20 November.</p>
-<p><strong>Why it matters for Europe.</strong> Sanctions are the EU&rsquo;s main collective instrument and today showed it can act fast and at scale. Listing a journalist, however, puts the Union&rsquo;s credibility on free expression at stake: the evidence behind each listing must be public and open to challenge before the EU Court.</p>
-<p><strong>What to watch.</strong> The 22nd package; Moscow&rsquo;s countermeasures; any legal challenge by Bowes.</p>
-<p><strong>Sources</strong></p>
+<p>Chay Bowes said the &ldquo;authoritarian EU&rdquo; had sanctioned him with &ldquo;no hearing, no evidence&rdquo; and that he would fight it. @F_CEAFE reposted his statement and a post by Max Blumenthal citing former MEP Clare Daly, who argues the listing freezes his accounts and bans travel without due process. No official Russian reaction yet; MFA spokeswoman Zakharova briefs on Friday 20 November.</p>
+<p>Sanctions are the EU&rsquo;s main collective instrument and today showed it can act fast and at scale. Listing a journalist, however, puts the Union&rsquo;s credibility on free expression at stake: the evidence behind each listing must be public and open to challenge before the EU Court.</p>
+<p>The 22nd package; Moscow&rsquo;s countermeasures; any legal challenge by Bowes.</p>
 <ul>
 <li><a href="https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-conference-high-representative-kaja-kallas-6_en">eeas.europa.eu</a></li>
 <li><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/russia-s-fimi-and-malicious-cyber-activities-council-imposes-sanctions-on-30-individuals-and-two-entities/">consilium.europa.eu</a></li>
@@ -402,9 +458,8 @@ figcaption {
 <h2 id="s4">China&rsquo;s defence minister in Italy: first visit in more than 18 years, and a Chinese delegation aboard an Italian navy ship</h2>
 <p><strong>Italian Defence Minister Guido Crosetto received his Chinese counterpart, Admiral Dong Jun, calling it &ldquo;particularly significant, the first by a Chinese defence minister to Italy in over 18 years&rdquo;; they agreed to follow up the understandings reached by their leaders, strengthen dialogue &ldquo;including between the armed forces&rdquo; and contribute to regional and global security (Italian MoD).</strong></p>
 <p>China&rsquo;s MoD says the two sides agreed to &ldquo;push the deepening of military relations&rdquo; (Chinese MoD, state source). Italian press reports Dong Jun will meet Italian Navy leaders on Tuesday aboard the logistics ship Atlante in Brindisi, in a closed, two-hour programme that may include the arsenal (Quotidiano di Puglia, Corriere).</p>
-<p><strong>Why it matters for Europe.</strong> A Member State opening military-to-military channels with China on its own, days before Washington, Moscow and Beijing meet without Europe, shows the pull of national bilateralism. Contacts with China are legitimate, but they carry weight only when they follow a common EU line; otherwise Beijing can play capitals against each other, just as Washington does.</p>
-<p><strong>What to watch.</strong> Any statement after the Brindisi visit; Rome&rsquo;s coordination with EU partners.</p>
-<p><strong>Sources</strong></p>
+<p>A Member State opening military-to-military channels with China on its own, days before Washington, Moscow and Beijing meet without Europe, shows the pull of national bilateralism. Contacts with China are legitimate, but they carry weight only when they follow a common EU line; otherwise Beijing can play capitals against each other, just as Washington does.</p>
+<p>Any statement after the Brindisi visit; Rome&rsquo;s coordination with EU partners.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122370995038101886">Italian MoD</a></li>
 <li><a href="http://www.mod.gov.cn/gfbw/qwfb/16500085.html">Chinese MoD</a></li>
@@ -415,9 +470,8 @@ figcaption {
 <h2 id="s5">Le Pen tells Ukraine&rsquo;s ambassador France would stop new financial aid to Kyiv if she is elected</h2>
 <p><strong>Marine Le Pen told Ukraine&rsquo;s ambassador in Paris that, if elected president in 2027, France&rsquo;s public finances would no longer allow financial aid to Ukraine (Le Monde, Le Figaro, AFP).</strong></p>
 <p>According to the reports, she would keep equipment donations, humanitarian aid and diplomatic support, and honour existing commitments, including the EU&rsquo;s €90bn loan. The same day Barrot, citing the Dublin declaration of 40 European states, said &ldquo;no one can dictate&rdquo; Ukraine&rsquo;s security choices (Anadolu), and Germany&rsquo;s Foreign Minister (@AussenMinDE) said in Brussels that &ldquo;no decision on Europe without Europe… We do not need a new security architecture, but respect for existing principles&rdquo;.</p>
-<p><strong>Why it matters for Europe.</strong> Europe now carries Ukraine&rsquo;s financing almost alone (see the 13:30 brief, item 1). A national veto on that effort by a future French government would weaken the whole Union&rsquo;s leverage at the negotiating table; common, EU-level instruments are what protect Ukraine&rsquo;s support from changes in national politics.</p>
-<p><strong>What to watch.</strong> Reaction from Kyiv and other French parties.</p>
-<p><strong>Sources</strong></p>
+<p>Europe now carries Ukraine&rsquo;s financing almost alone (see the 13:30 brief, item 1). A national veto on that effort by a future French government would weaken the whole Union&rsquo;s leverage at the negotiating table; common, EU-level instruments are what protect Ukraine&rsquo;s support from changes in national politics.</p>
+<p>Reaction from Kyiv and other French parties.</p>
 <ul>
 <li><a href="https://www.lemonde.fr/politique/article/2026/11/16/marine-le-pen-assure-aupres-de-l-ambassadeur-ukrainien-que-la-france-ne-pourrait-plus-aider-financierement-kiev-si-elle-est-elue-presidente-de-la-republique_6812229_823448.html">lemonde.fr</a></li>
 <li><a href="https://www.lefigaro.fr/politique/marine-le-pen-reitere-aupres-de-l-ambassadeur-ukrainien-a-paris-que-la-france-ne-pourra-plus-aider-financierement-kiev-si-elle-est-elue-20261116">lefigaro.fr</a></li>
@@ -429,8 +483,7 @@ figcaption {
 <h2 id="s6">Enlargement Forum: Costa expects Moldova&rsquo;s last two accession clusters to open by year-end</h2>
 <p><strong>European Council President António Costa said he was &ldquo;confident that the two remaining accession clusters will be opened by the end of the year&rdquo; for Moldova, and discussed Moldova&rsquo;s security &ldquo;in light of the recent surge in drone incursions and hybrid attacks&rdquo;; Commissioner Andrius Kubilius said Moldova &ldquo;already today participates in European defence projects&rdquo; and discussed its gradual integration into the European defence architecture.</strong></p>
 <p>Costa called enlargement &ldquo;the best geopolitical investment in Europe&rsquo;s peace, security, democracy, stability and prosperity&rdquo;. Reuters reports diplomats are privately cautious about Kyiv&rsquo;s path, saying elections in key Member States could make progress harder. At the FAC, Ministers also backed moving ahead with an EU–Syria Association Agreement; Kallas said &ldquo;a stable Syria is in Europe&rsquo;s interest&rdquo; (EEAS).</p>
-<p><strong>Why it matters for Europe.</strong> Enlargement extends the Union&rsquo;s weight and its security perimeter eastwards; bringing Moldova into common defence projects is the kind of integration that makes a larger Union stronger.</p>
-<p><strong>Sources</strong></p>
+<p>Enlargement extends the Union&rsquo;s weight and its security perimeter eastwards; bringing Moldova into common defence projects is the kind of integration that makes a larger Union stronger.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122329825847222283">Costa); (Kubilius (1)</a></li>
 <li><a href="https://x.com/i/status/2122356075425108351">Costa); (Kubilius (2)</a></li>
@@ -449,5 +502,6 @@ figcaption {
 <p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

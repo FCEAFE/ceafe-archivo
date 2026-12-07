@@ -1,22 +1,16 @@
 # World — 16 November 2026
 
-- **Section:** World / Actualidad
-- **Window covered:** 16 November 2026, about 05:10 to 12:00 Europe/Madrid (04:10–11:00 UTC): only items new since the 07:30 brief.
-- **Compiled from:** the CEAFE World section brief, the shared logs and @F_CEAFE posts.
-
 ## Update: EU foreign ministers answer Russia's "maximum demands" with their own, approve €8bn for Kyiv and 113 new listings
 
 **At today's Foreign Affairs Council in Brussels, High Representative Kaja Kallas said the ministers would work on "the substance" after leaders fixed the E5 + EU negotiating format on Friday, setting out "maximum demands" of their own "to reply to the maximum demands that Russia is still presenting".**
 
 She said Russia's 2021 list of demands "was a pretext for war" and the same list, enlarged, is now "a pretext for keeping the war going", and that a ceasefire must come before "talks about anything else" (EEAS transcript). Euronews reports Russia is again demanding that NATO roll its military presence back to 1997 positions. The Council approved the largest single payment yet under the Ukraine Facility, nearly €8bn (Council press release; Zelenskyy thanked von der Leyen), and Ireland's presidency said ministers would adopt 113 new sanctions designations, including Russians blamed for cyberattacks and sabotage. The FT reports, in an exclusive reposted by @F_CEAFE, that the Commission will offer to cover almost two-thirds of Ukraine's estimated €70bn financing gap for next year, in a proposal due to member states on Wednesday. Poland's Radosław Sikorski noted that "the United States stopped funding aid to Ukraine in January last year… It is Europe that is supporting Ukraine". Ukraine's FM Andrii Sybiha told the Council that trilateral talks "have resumed after a nine-month pause" and that "Europe will play a new role in the peace process".
 
-**Russia's side:** President Putin, in a message published by the Russian MFA (official Russian source), said Russia "firmly rejects all manifestations of neocolonialism, including the use of force & sanctions to exert pressure". No Russian official reaction to today's listings yet; watch MFA spokeswoman Zakharova's briefing.
+President Putin, in a message published by the Russian MFA (official Russian source), said Russia "firmly rejects all manifestations of neocolonialism, including the use of force & sanctions to exert pressure". No Russian official reaction to today's listings yet; watch MFA spokeswoman Zakharova's briefing.
 
-**Why it matters for Europe.** Sikorski's line is the key fact: Europe now carries Ukraine's financing alone, yet it sits at the table only as an ad hoc E5 + EU group, with the High Representative working "on the substance" behind it. The money and the sanctions are European; the decision on the format should be too. A single EU negotiating voice, backed by the €70bn financing plan, would turn Europe's weight into leverage.
+Sikorski's line is the key fact: Europe now carries Ukraine's financing alone, yet it sits at the table only as an ad hoc E5 + EU group, with the High Representative working "on the substance" behind it. The money and the sanctions are European; the decision on the format should be too. A single EU negotiating voice, backed by the €70bn financing plan, would turn Europe's weight into leverage.
 
-**What to watch.** FAC press conference this afternoon; the Commission's €70bn financing proposal (Wednesday); the extraordinary European Council on financing on 26–27 Nov; NATO foreign ministers on 2 Dec.
-
-**Sources**
+FAC press conference this afternoon; the Commission's €70bn financing proposal (Wednesday); the extraordinary European Council on financing on 26–27 Nov; NATO foreign ministers on 2 Dec.
 
 - [eeas.europa.eu](https://www.eeas.europa.eu/eeas/foreign-affairs-council-press-remarks-high-representativevice-president-kaja-kallas-upon-arrival_en)
 - [consilium.europa.eu](https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-facility-council-approves-largest-ever-payment-of-8-billion-to-kyiv/)
@@ -42,11 +36,9 @@ She said Russia's 2021 list of demands "was a pretext for war" and the same list
 
 Spokeswoman Mao Ning said it will be "the first ever face-to-face meeting between the Chinese, Russian and U.S. heads of state" and that the leaders will discuss "safeguarding world peace" and "strategic stability in major-country relations"; @F_CEAFE reposted both her post and Global Times' version. A Global Times editorial (Chinese state media) calls the summit proof of "high recognition of China's image as a stable and responsible major country" and a rebuttal of the idea that great powers are "destined for confrontation". Reuters reports that tighter US curbs on Chinese access to advanced AI chips will likely overshadow the Trump–Xi talks, though AI-safety cooperation is possible. Al Jazeera notes Washington wants China in a new nuclear arms-control treaty with Russia, which Beijing resists because of its much smaller arsenal. Yonhap's experts expect the North Korean nuclear issue to feature little.
 
-**Why it matters for Europe.** The three powers will discuss "world peace" and strategic stability, Ukraine included, with no European at the table. EUISS's Alice Ekman (in Le Monde) says Beijing wants to use APEC to "accelerate the restructuring of global governance and marginalise Western countries". A Europe that speaks with 27 voices is easy to leave out; this is the clearest case yet for a single EU foreign and security policy voice.
+The three powers will discuss "world peace" and strategic stability, Ukraine included, with no European at the table. EUISS's Alice Ekman (in Le Monde) says Beijing wants to use APEC to "accelerate the restructuring of global governance and marginalise Western countries". A Europe that speaks with 27 voices is easy to leave out; this is the clearest case yet for a single EU foreign and security policy voice.
 
-**What to watch.** Summit readouts on Ukraine, Iran, Taiwan and chips; any reference to Europe; Chinese and Russian readouts compared with the White House's.
-
-**Sources**
+Summit readouts on Ukraine, Iran, Taiwan and chips; any reference to Europe; Chinese and Russian readouts compared with the White House's.
 
 - [mfa.gov.cn](https://www.mfa.gov.cn/eng/xw/wsrc/202611/t20261116_12059663.html)
 - [@F_CEAFE repost of Mao Ning) · (@F_CEAFE repost of Global Times (1)](https://x.com/i/status/2122266023521087854)
@@ -67,13 +59,11 @@ Spokeswoman Mao Ning said it will be "the first ever face-to-face meeting betwee
 
 Their task, according to RFI's sources, is not combat but training Ukrainian troops and maintaining French-supplied equipment (Caesar guns, Mirage 2000 jets, precision missiles). The officially acknowledged "Gerfaut" training detachment in Poland (part of EUMAM-Ukraine, extended to 15 Nov 2028) is said to serve as a cover and gateway; soldiers are reportedly told to say they are going to Poland. An AFP source confirmed small contingents are deployed for training and maintenance. RFI says Parliament was not informed, although Article 35 of the Constitution requires it for any deployment of conventional forces abroad; Senate defence committee chair Cédric Perrin called informing Parliament "a constitutional obligation" (JDD, quoting RFI). @F_CEAFE reposted Florian Philippot's post calling it a "state lie unmasked".
 
-**Russia's side:** No official Russian reaction to the RFI report was found at the time of writing. Moscow has previously said any foreign troops in Ukraine would be "legitimate targets" (Russian MFA, January 2026, reported by CNN). Watch the Kremlin and MFA briefings.
+No official Russian reaction to the RFI report was found at the time of writing. Moscow has previously said any foreign troops in Ukraine would be "legitimate targets" (Russian MFA, January 2026, reported by CNN). Watch the Kremlin and MFA briefings.
 
-**Why it matters for Europe.** If confirmed, Volia shows a European state already doing in Ukraine what the Coalition of the Willing has only discussed: keeping European weapons working where they are used. It also shows the cost of doing it nationally and in secret: no democratic mandate, no common EU framework, and a fresh pretext for Russian escalation. Europe's support for Ukraine is stronger and more legitimate when it is common, declared and parliamentary.
+If confirmed, Volia shows a European state already doing in Ukraine what the Coalition of the Willing has only discussed: keeping European weapons working where they are used. It also shows the cost of doing it nationally and in secret: no democratic mandate, no common EU framework, and a fresh pretext for Russian escalation. Europe's support for Ukraine is stronger and more legitimate when it is common, declared and parliamentary.
 
-**What to watch.** Élysée / Armed Forces Ministry response; parliamentary questions; Russian reaction; any similar reports on other European states.
-
-**Sources**
+Élysée / Armed Forces Ministry response; parliamentary questions; Russian reaction; any similar reports on other European states.
 
 - [rfi.fr](https://www.rfi.fr/fr/europe/20261116-mission-volia-comment-l-arm%C3%A9e-fran%C3%A7aise-op%C3%A8re-en-ukraine)
 - [AFP](https://www.arabnews.com/world/french-troops-deployed-in-ukraine-on-secret-mission-rfi-3012217)
@@ -90,11 +80,9 @@ Their task, according to RFI's sources, is not combat but training Ukrainian tro
 
 Reuters reports the sides will sign deals on food and link carbon markets and make a commitment on defence, while a youth-mobility scheme and tuition fees remain disputed and the full package could take another six months. Burnham is expected to say tonight that the UK "has lost more than it gained" from a "needlessly hard Brexit" (BBC). The UK will have a "voice" but no vote on EU food rules, and the deal is calculated to add 0.4% to UK GDP (BBC, citing minister Hamish Falconer). London also wants a signal on whether its car industry can join the "Made in Europe" scheme (Reuters). Finland's President Alexander Stubb said "leaving the EU is a bad thing, both politically and economically… Brexit has proven that to be true", while keeping "all options open" with the UK (via @ClashReport).
 
-**Why it matters for Europe.** Ten years on, the UK is rediscovering what CEAFE argues: a mid-sized European state alone is a rule-taker. A defence and security partnership with London strengthens Europe, but the EU should insist that UK participation in "Made in Europe" and SAFE-type programmes means European, not US-controlled, supply chains (Trident, F-35 and Palantir are all US dependencies for Britain).
+Ten years on, the UK is rediscovering what CEAFE argues: a mid-sized European state alone is a rule-taker. A defence and security partnership with London strengthens Europe, but the EU should insist that UK participation in "Made in Europe" and SAFE-type programmes means European, not US-controlled, supply chains (Trident, F-35 and Palantir are all US dependencies for Britain).
 
-**What to watch.** Burnham's Lord Mayor's Banquet speech tonight; summit declaration on Friday; "Made in Europe" and SAFE access for UK firms.
-
-**Sources**
+Burnham's Lord Mayor's Banquet speech tonight; summit declaration on Friday; "Made in Europe" and SAFE access for UK firms.
 
 - [Reuters) · (1)](https://x.com/i/status/2122247060279673038)
 - [Reuters) · (2)](https://live.euronext.com/en/financial-news/britain-seeks-closer-eu-ties-brexit-trade-offs-return)
@@ -112,11 +100,9 @@ Reuters reports the sides will sign deals on food and link carbon markets and ma
 
 France had attributed the 11–12 October cyberattacks on refrigeration systems at about 700 retail sites to Shahid Kaveh, an IRGC-affiliated cyber unit (Iran International). In parallel, @F_CEAFE reposted a report (via @HormuzLetter, citing Ynet) that Mossad chief Roman Gofman briefed Israel's security cabinet on possible military action against Iran after returning from Washington. US Treasury Secretary Bessent said Iranian officials "cannot fly abroad as isolation tightens", and Parliament Speaker Ghalibaf said Iran "does not care whether the U.S. wants war or talks" (both via ClashReport articles). Pakistan hosted the 30th ECO Council of Ministers in Islamabad with Iran's FM Abbas Araghchi present.
 
-**Why it matters for Europe.** France's attribution makes Iran's hybrid campaign a direct EU security issue, not only a US–Israel matter. Iran's denial is a claim from an official state source and does not refute France's evidence; Europe's answer should be common (EU cyber-sanctions regime) rather than national.
+France's attribution makes Iran's hybrid campaign a direct EU security issue, not only a US–Israel matter. Iran's denial is a claim from an official state source and does not refute France's evidence; Europe's answer should be common (EU cyber-sanctions regime) rather than national.
 
-**What to watch.** Any French or EU response to Tehran's denial; Israeli cabinet decisions; US–Iran escalation (Conflicts section).
-
-**Sources**
+Any French or EU response to Tehran's denial; Israeli cabinet decisions; US–Iran escalation (Conflicts section).
 
 - [@F_CEAFE repost of @IRIMFA_SPOX) · (Iran MFA (1)](https://x.com/i/status/2122262190267007134)
 - [@F_CEAFE repost of @IRIMFA_SPOX) · (Iran MFA (2)](https://x.com/i/status/2122256854059208945)
@@ -135,11 +121,9 @@ France had attributed the 11–12 October cyberattacks on refrigeration systems 
 
 She stressed "there's no conclusion yet": geographic scope, terms of reference and whether the code is legally binding are still open, and the text passes to Singapore's chairmanship in 2027. The parties did agree that the 2002 Declaration (DOC) is the code's foundation and that it will uphold UNCLOS. Around it, ASEAN held summits with China (Premier Li Qiang, who praised free trade "in the face of global trade restrictions"), the UN (Secretary-General Guterres said Myanmar's "human suffering has reached epic proportions"), Australia, South Korea (President Lee Jae Myung), and Japan's PM Takaichi and India's PM Modi arrived in Manila. Greece marked the anniversary of UNCLOS as "the only basis for the peaceful resolution of disputes".
 
-**Why it matters for Europe.** The South China Sea carries a large share of EU trade. The EU is not a party, but its interest is the same as ASEAN's: rules over force, under UNCLOS. A non-binding code would leave the door open to coercion. Europe's credibility in the region depends on acting as one trading and naval power, not as members sending ships on Washington's request.
+The South China Sea carries a large share of EU trade. The EU is not a party, but its interest is the same as ASEAN's: rules over force, under UNCLOS. A non-binding code would leave the door open to coercion. Europe's credibility in the region depends on acting as one trading and naval power, not as members sending ships on Washington's request.
 
-**What to watch.** Chairman's statement; East Asia Summit; Trump's arrival in the region before Shenzhen.
-
-**Sources**
+Chairman's statement; East Asia Summit; Trump's arrival in the region before Shenzhen.
 
 - [businessmirror.com.ph](https://businessmirror.com.ph/2026/11/16/asean-china-in-substantial-completion-of-scs-code-talks/)
 - [globalnation.inquirer.net](https://globalnation.inquirer.net/347925/coc-unresolved-as-ph-turns-over-asean-helm)

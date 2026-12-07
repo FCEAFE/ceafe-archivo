@@ -1,20 +1,16 @@
 # Defence Industry — 21 November 2026
 
-- **Section:** Defence Industry / Industria de Defensa
-- **Window covered:** Friday 20 November about 19:00 to Saturday 21 November about 13:00 Europe/Madrid: everything new since Friday’s 20:30 edition.
-- **Compiled from:** the CEAFE Defence Industry section brief, the shared logs and @F_CEAFE posts.
-
 ## Auterion and Ukraine's SkyFall plan a drone joint venture producing in Germany
 
 **Auterion and SkyFall announced on 20 November that they intend to form a joint venture, "Skyfall x Auterion", to build drones at high volume in a new factory in Germany, with German funding and a path to supplying the German armed forces.**
 
 The partners say they have already delivered more than 50,000 Shrike strike drones to Ukraine together. Production starts with SkyFall's Shrike FPV airframes running Auterion's avionics and AuterionOS; interceptors and deeper-strike drones may follow (Auterion; Breaking Defense).
 
-**Why it matters for Europe.** European money and a German site, but the autonomy software layer comes from Auterion, which operates from the US. Europe gains production capacity and Ukrainian combat experience. The question is who controls the software and its export licences.
+European money and a German site, but the autonomy software layer comes from Auterion, which operates from the US. Europe gains production capacity and Ukrainian combat experience. The question is who controls the software and its export licences.
 
-**What to watch.** The JV's ownership split, where the IP sits, and whether the Bundeswehr orders.
+The JV's ownership split, where the IP sits, and whether the Bundeswehr orders.
 
-**Sources:** [auterion.com](https://auterion.com/auterion-and-skyfall-intend-to-form-a-joint-venture-to-build-drones-for-ukraine-in-germany/), [·](https://breakingdefense.com/2026/11/autonomy-firm-auterion-to-launch-joint-venture-with-ukrainian-drone-maker-skyfall/)
+[auterion.com](https://auterion.com/auterion-and-skyfall-intend-to-form-a-joint-venture-to-build-drones-for-ukraine-in-germany/), [·](https://breakingdefense.com/2026/11/autonomy-firm-auterion-to-launch-joint-venture-with-ukrainian-drone-maker-skyfall/)
 
 ---
 
@@ -24,11 +20,11 @@ The partners say they have already delivered more than 50,000 Shrike strike dron
 
 By 2035 it aims to create about 50,000 jobs, produce 40% of its military and security equipment at home and earn over 65% of sector revenue from exports. Priorities are drones and autonomous systems, land and naval systems, defence electronics, cyber defence and AI, with industrial zones in Benguerir and Benslimane.
 
-**Why it matters for Europe.** It is a market and a partner on Europe's southern flank. European firms (French, Spanish) compete there with US, Israeli and Turkish suppliers for joint ventures.
+It is a market and a partner on Europe's southern flank. European firms (French, Spanish) compete there with US, Israeli and Turkish suppliers for joint ventures.
 
-**What to watch.** The first foreign industrial partners named for the Benguerir and Benslimane zones.
+The first foreign industrial partners named for the Benguerir and Benslimane zones.
 
-**Sources:** [maroc.ma](https://maroc.ma/en/news/statement-royal-office-12), [·](https://www.euronews.com/2026/11/20/morocco-commits-366-million-to-build-a-national-defence-industry-by-2035)
+[maroc.ma](https://maroc.ma/en/news/statement-royal-office-12), [·](https://www.euronews.com/2026/11/20/morocco-commits-366-million-to-build-a-national-defence-industry-by-2035)
 
 ---
 
@@ -38,11 +34,11 @@ By 2035 it aims to create about 50,000 jobs, produce 40% of its military and sec
 
 Awardees include Boeing, GE Aerospace, Honeywell, Lockheed Martin, Northrop Grumman, RTX, Rolls-Royce, Safran, Williams International and Hermeus. The ceiling is not guaranteed spending: only small initial amounts were obligated. The owner reposted the story.
 
-**Why it matters for Europe.** European engine makers get access to the US market through their US subsidiaries, under US control rules (FOCI, ITAR). European firms have no reciprocal multi-billion European propulsion framework.
+European engine makers get access to the US market through their US subsidiaries, under US control rules (FOCI, ITAR). European firms have no reciprocal multi-billion European propulsion framework.
 
-**What to watch.** Task orders, and whether the European firms' share goes through US subsidiaries.
+Task orders, and whether the European firms' share goes through US subsidiaries.
 
-**Sources:** [breakingdefense.com](https://breakingdefense.com/2026/11/air-force-issues-massive-16b-contract-for-engine-work-to-dozens-of-companies/)
+[breakingdefense.com](https://breakingdefense.com/2026/11/air-force-issues-massive-16b-contract-for-engine-work-to-dozens-of-companies/)
 
 ---
 
@@ -52,11 +48,11 @@ Awardees include Boeing, GE Aerospace, Honeywell, Lockheed Martin, Northrop Grum
 
 The EDA says it helps member states identify strategic dependencies and assess supply-chain weaknesses in the European Defence Technological and Industrial Base.
 
-**Why it matters for Europe.** Security of supply is where dependence on non-European components (chips, raw materials, propulsion) turns into an operational risk. Joint European action is the only scale that works.
+Security of supply is where dependence on non-European components (chips, raw materials, propulsion) turns into an operational risk. Joint European action is the only scale that works.
 
-**What to watch.** Whether the statement leads to joint stockpiles or binding priority-order rules.
+Whether the statement leads to joint stockpiles or binding priority-order rules.
 
-**Sources:** [eda.europa.eu](https://www.eda.europa.eu/what-we-do/all-activities/activities-search/security-of-supply), [·](https://x.com/i/status/2124050186439643403)
+[eda.europa.eu](https://www.eda.europa.eu/what-we-do/all-activities/activities-search/security-of-supply), [·](https://x.com/i/status/2124050186439643403)
 
 ---
 
@@ -66,9 +62,9 @@ The EDA says it helps member states identify strategic dependencies and assess s
 
 GomSpace called the customer only "a leading North American space company"; European Spaceflight identifies it as Blue Origin from the company's earnings calls. An initial €2.9 million contract was awarded in January 2026.
 
-**Why it matters for Europe.** European satellite know-how is going into a US lunar resource programme. Europe still has no comparable lunar programme of its own to keep it at home. SpaceNews meanwhile reports that Europe's space community is again making the case for a European human spaceflight programme.
+European satellite know-how is going into a US lunar resource programme. Europe still has no comparable lunar programme of its own to keep it at home. SpaceNews meanwhile reports that Europe's space community is again making the case for a European human spaceflight programme.
 
-**Sources:** [europeanspaceflight.com](https://europeanspaceflight.com/denmarks-gomspace-secures-e8m-contract-for-blue-origin-moon-mission/), [·](https://x.com/i/status/2124065966812184678)
+[europeanspaceflight.com](https://europeanspaceflight.com/denmarks-gomspace-secures-e8m-contract-for-blue-origin-moon-mission/), [·](https://x.com/i/status/2124065966812184678)
 
 ---
 
@@ -78,6 +74,6 @@ GomSpace called the customer only "a leading North American space company"; Euro
 - Arianespace completed the launch readiness review for Ariane 6 flight VA271; liftoff is planned for Monday 23 November between 11:09 and 11:38 UTC (Arianespace).
 - Breaking Defense / SpaceNews: China has left 52 rocket bodies in orbit while building its satellite networks.**
 
-**Sources:** [X](https://x.com/i/status/2123995383625924847), [·](https://x.com/i/status/2123864721862406579), [·](https://x.com/i/status/2123909158529270042)
+[X](https://x.com/i/status/2123995383625924847), [·](https://x.com/i/status/2123864721862406579), [·](https://x.com/i/status/2123909158529270042)
 
 ---

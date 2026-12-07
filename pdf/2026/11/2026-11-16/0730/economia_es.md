@@ -1,24 +1,18 @@
 # Economía — 16 de noviembre de 2026
 
-- **Section:** Economy / Economía
-- **Window covered:** 15–16 de noviembre de 2026
-- **Compiled from:** el informe diario de la sección Economía de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.
-
 ## La crisis de Nvidia se convierte en una prueba del control de exportaciones de EE. UU.; Pekín habla de pretexto
 
 **Jensen Huang dimitió como consejero delegado de Nvidia el jueves 12 de noviembre tras conocerse su relación con Alice Huang, exdirectiva de Megaspeed, empresa de centros de datos con sede en Singapur, a quien funcionarios estadounidenses consideran sospechosa de espiar para China; se sospecha que Megaspeed desvió chips de Nvidia a China vulnerando los controles de exportación.**
 
 La directora financiera, Colette Kress, es consejera delegada interina. El domingo 15, el secretario del Tesoro, Scott Bessent, dijo en Fox News que el consejo debe buscar un CEO externo, que Nvidia necesita «una sacudida drástica» y que quiere respuestas «en los próximos 10 días» sobre si se usaron sociedades pantalla para vender chips restringidos a China (CNBC, Axios, Al Jazeera). The Washington Post informó el 13 de noviembre de un choque abierto entre Bessent y el secretario de Comercio, Howard Lutnick, por no haber incluido a Megaspeed en la lista negra. Una revisión de Reuters del 13 de noviembre halló más de 3.000 millones de dólares (unos 23.000 millones de yuanes) en proyectos chinos de computación que especifican procesadores H100/H200/H800 restringidos; Reuters subraya que la cifra abarca proyectos completos y no prueba entregas.
 
-**Reacción de China (vinculada):** el Ministerio de Asuntos Exteriores chino calificó las acusaciones de «espía chino» de «puras calumnias» (CCTV, 9-10 de noviembre) y el 12 de noviembre pidió a Washington que deje de usar relatos de espionaje para justificar restricciones tecnológicas (China Daily, Lianhe Zaobao; medios estatales chinos). No consta aún ninguna contramedida del MOFCOM; atención a la cumbre Trump–Xi–Putin del 19 de noviembre en Shenzhen anunciada por Exteriores chino.
+El Ministerio de Asuntos Exteriores chino calificó las acusaciones de «espía chino» de «puras calumnias» (CCTV, 9-10 de noviembre) y el 12 de noviembre pidió a Washington que deje de usar relatos de espionaje para justificar restricciones tecnológicas (China Daily, Lianhe Zaobao; medios estatales chinos). No consta aún ninguna contramedida del MOFCOM; atención a la cumbre Trump–Xi–Putin del 19 de noviembre en Shenzhen anunciada por Exteriores chino.
 
-**ALERTA — aún no reposteado por @F_CEAFE:** caso de coerción económica y control de exportaciones con ángulo de reciprocidad (ASML). Enlace: https://www.aljazeera.com/news/2026/11/15/us-treasury-chief-calls-for-outsider-to-lead-embattled-tech-firm-nvidia
+Caso de coerción económica y control de exportaciones con ángulo de reciprocidad (ASML). Enlace: https://www.aljazeera.com/news/2026/11/15/us-treasury-chief-calls-for-outsider-to-lead-embattled-tech-firm-nvidia
 
-**Por qué importa a Europa.** Washington trata la aplicación de sus controles de chips como asunto de Estado, hasta el punto de orientar públicamente la dirección de una empresa privada. Empresas europeas como ASML aplican esas restricciones impulsadas por EE. UU. contra China, mientras la UE no impone nada recíproco a EE. UU. ni siquiera donde tiene palanca (la litografía). El caso demuestra además que las normas estadounidenses viajan con su hardware: un argumento a favor de capacidad de cómputo de diseño europeo y de instrumentos propios de control de exportaciones y de filtrado de inversiones, no prestados.
+Washington trata la aplicación de sus controles de chips como asunto de Estado, hasta el punto de orientar públicamente la dirección de una empresa privada. Empresas europeas como ASML aplican esas restricciones impulsadas por EE. UU. contra China, mientras la UE no impone nada recíproco a EE. UU. ni siquiera donde tiene palanca (la litografía). El caso demuestra además que las normas estadounidenses viajan con su hardware: un argumento a favor de capacidad de cómputo de diseño europeo y de instrumentos propios de control de exportaciones y de filtrado de inversiones, no prestados.
 
-**Qué vigilar.** resultados de Nvidia (18 de noviembre); respuesta del consejo al plazo (~25 de noviembre); posible inclusión de Megaspeed en listas de Comercio; contramedidas chinas; enmiendas sobre chips en la NDAA.
-
-**Fuentes**
+Resultados de Nvidia (18 de noviembre); respuesta del consejo al plazo (~25 de noviembre); posible inclusión de Megaspeed en listas de Comercio; contramedidas chinas; enmiendas sobre chips en la NDAA.
 
 - [Al Jazeera English](https://x.com/i/status/2122109911538790452)
 - [Bloomberg](https://x.com/i/status/2122117463135375607)
@@ -39,11 +33,9 @@ La directora financiera, Colette Kress, es consejera delegada interina. El domin
 
 Goldman Sachs también anticipa un «excedente considerable» en 2027 (unos 2 mb/d, según Mint). Bloomberg informa de un nuevo máximo de exportaciones de GNL de EE. UU., que alivia la escasez provocada por la guerra en Oriente Medio. Persisten los riesgos: Zelenski afirmó el 15 de noviembre que Ucrania ha inutilizado «más del 55 %» de la capacidad de refino rusa (reposteado por @F_CEAFE), y los hutíes de Yemen reivindicaron ataques con drones contra las estaciones de bombeo 5 y 6 del oleoducto saudí Este-Oeste (reivindicación del portavoz militar hutí, reposteada por @F_CEAFE; sin confirmación independiente).
 
-**Por qué importa a Europa.** un crudo más barato ayuda a la industria europea, pero el equilibrio gasista de Europa pasa cada vez más por el GNL estadounidense, el mismo proveedor que exige a Europa comprar su energía y sus armas mientras practica el nacionalismo energético. Diversificar proveedores y acelerar la generación europea es una cuestión de soberanía, no solo de precio.
+Un crudo más barato ayuda a la industria europea, pero el equilibrio gasista de Europa pasa cada vez más por el GNL estadounidense, el mismo proveedor que exige a Europa comprar su energía y sus armas mientras practica el nacionalismo energético. Diversificar proveedores y acelerar la generación europea es una cuestión de soberanía, no solo de precio.
 
-**Qué vigilar.** STEO de la EIA e informe de gas de la AIE; reacción del Brent; almacenamiento de gas en la UE. Vertiente militar: ver Conflictos.
-
-**Fuentes**
+STEO de la EIA e informe de gas de la AIE; reacción del Brent; almacenamiento de gas en la UE. Vertiente militar: ver Conflictos.
 
 - [iea.org](https://www.iea.org/reports/oil-market-report-november-2026)
 - [X post 2122175334762025055](https://x.com/i/status/2122175334762025055)
@@ -60,11 +52,9 @@ Goldman Sachs también anticipa un «excedente considerable» en 2027 (unos 2 mb
 
 El encarecimiento del crudo importado tras el cierre de facto de Ormuz restó 0,6 puntos por el sector exterior. En China, la producción industrial de octubre creció un 4,8 % interanual (5,5 % en septiembre), las ventas minoristas solo un 0,4 % y la inversión en activos fijos cayó un 8,1 % en enero-octubre, con la inmobiliaria en −21,6 % (Oficina Nacional de Estadística). La manufactura de alta tecnología creció un 17,6 % y la producción de semiconductores un 21,9 %.
 
-**Por qué importa a Europa.** una demanda interna china débil junto con una manufactura de alta tecnología y unas entregas para exportación en auge (+18,6 %, ING) anticipan más sobrecapacidad china hacia terceros mercados, Europa incluida. Solo una respuesta comercial común de la UE, y no 27 nacionales, tiene la escala necesaria.
+Una demanda interna china débil junto con una manufactura de alta tecnología y unas entregas para exportación en auge (+18,6 %, ING) anticipan más sobrecapacidad china hacia terceros mercados, Europa incluida. Solo una respuesta comercial común de la UE, y no 27 nacionales, tiene la escala necesaria.
 
-**Qué vigilar.** reunión de diciembre del Banco de Japón; señales de estímulo chino en torno a APEC Shenzhen; datos de Eurostat esta semana.
-
-**Fuentes**
+Reunión de diciembre del Banco de Japón; señales de estímulo chino en torno a APEC Shenzhen; datos de Eurostat esta semana.
 
 - [Kyodo](https://x.com/i/status/2122145666315227623)
 - [WSJ](https://x.com/i/status/2122126183219273883)
@@ -82,11 +72,9 @@ El encarecimiento del crudo importado tras el cierre de facto de Ormuz restó 0,
 
 El CENTCOM afirma que el bloqueo ha impedido exportar más de 25.000 millones de dólares en crudo (cifra no verificada), y la Task Force Iron Gate, creada el 7 de noviembre, extiende la presión a las fronteras terrestres y al Caspio. Un tercer portaaviones, el USS Theodore Roosevelt, entró el 15 de noviembre en la zona del CENTCOM (reposteado por @F_CEAFE vía Al Jazeera).
 
-**Por qué importa a Europa.** las sanciones secundarias de EE. UU. deciden qué comercio pueden mantener las empresas europeas con Irán, al margen de la posición de la UE; en 2018 el estatuto de bloqueo europeo no las protegió. Europa paga en precios de la energía y en mercados perdidos por una política que no decide.
+Las sanciones secundarias de EE. UU. deciden qué comercio pueden mantener las empresas europeas con Irán, al margen de la posición de la UE; en 2018 el estatuto de bloqueo europeo no las protegió. Europa paga en precios de la energía y en mercados perdidos por una política que no decide.
 
-**Qué vigilar.** respuesta oficial iraní (Tasnim/IRNA en Telegram); efecto en el petróleo. Vertiente militar: ver Conflictos.
-
-**Fuentes**
+Respuesta oficial iraní (Tasnim/IRNA en Telegram); efecto en el petróleo. Vertiente militar: ver Conflictos.
 
 - [X post 2122170310703342065](https://x.com/i/status/2122170310703342065)
 - [iranintl.com](https://www.iranintl.com/en/202611151817)
@@ -101,9 +89,7 @@ El CENTCOM afirma que el bloqueo ha impedido exportar más de 25.000 millones de
 
 Tratado en detalle en el informe R&D del 15 de noviembre; sin nuevas medidas de los Gobiernos neerlandés o chino desde entonces.
 
-**Por qué importa a Europa.** Nexperia pone a prueba si Europa puede conservar el control de un fabricante de chips estratégico con sus propias herramientas jurídicas, y si las aplica con el mismo rigor a compradores estadounidenses que a chinos.
-
-**Fuentes**
+Nexperia pone a prueba si Europa puede conservar el control de un fabricante de chips estratégico con sus propias herramientas jurídicas, y si las aplica con el mismo rigor a compradores estadounidenses que a chinos.
 
 - [X post 2121918643332112741](https://x.com/i/status/2121918643332112741)
 - [X post 2121923685841785009](https://x.com/i/status/2121923685841785009)
@@ -117,11 +103,9 @@ Tratado en detalle en el informe R&D del 15 de noviembre; sin nuevas medidas de 
 
 Estas clasificaciones las encabezan, en primer lugar, las empresas de EE. UU. y, después, las chinas; frente a ellas, la presencia polaca es marginal, por mucho que aspire al G20 o presuma de una relación privilegiada con Washington.
 
-**Por qué importa a Europa.** Es la línea editorial de CEAFE en cifras: incluso la gran economía de la UE que más crece carece de una base de empresas de escala mundial e inversores en I+D. Ningún Estado miembro tiene por sí solo un peso real frente a EE. UU. y China; solo lo tiene la escala europea.
+Es la línea editorial de CEAFE en cifras: incluso la gran economía de la UE que más crece carece de una base de empresas de escala mundial e inversores en I+D. Ningún Estado miembro tiene por sí solo un peso real frente a EE. UU. y China; solo lo tiene la escala europea.
 
-**Qué vigilar.** El Scoreboard de I+D 2026 del JRC (diciembre).
-
-**Fuentes**
+El Scoreboard de I+D 2026 del JRC (diciembre).
 
 - [@F_CEAFE](https://x.com/i/status/2122006655865160155)
 - [Władysław Kosiniak-Kamysz](https://twitter.com/KosiniakKamysz/status/2121967695650300163)
@@ -132,11 +116,9 @@ Estas clasificaciones las encabezan, en primer lugar, las empresas de EE. UU. y,
 
 **La ministra australiana de Recursos, Madeleine King, advirtió de que el uso del poder de compra de la estatal China Mineral Resources Group para rebajar el precio del mineral de hierro podría vulnerar las normas comerciales internacionales (Bloomberg, CNA, AFR).**
 
-**Por qué importa a Europa.** Un único comprador estatal da a China una palanca que ningún mercado fragmentado puede igualar; Europa solo negocia de igual a igual cuando actúa unida.
+Un único comprador estatal da a China una palanca que ningún mercado fragmentado puede igualar; Europa solo negocia de igual a igual cuando actúa unida.
 
-**Qué vigilar.** La reacción china a las palabras de Canberra.
-
-**Fuentes**
+La reacción china a las palabras de Canberra.
 
 - [Bloomberg](https://x.com/i/status/2122116195339907343)
 - [channelnewsasia.com](https://www.channelnewsasia.com/world/australia-calls-out-china-iron-ore-trade-manipulation-6554051)

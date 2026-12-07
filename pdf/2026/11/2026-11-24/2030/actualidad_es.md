@@ -1,9 +1,5 @@
 # Actualidad — 24 de noviembre de 2026, edición de las 20:30
 
-- **Section:** World / Actualidad
-- **Window covered:** del martes 24 de noviembre desde las 14:30 hasta hacia las 19:30 (hora de Madrid): todo lo nuevo desde la edición de las 14:30.
-- **Compiled from:** el informe de la sección Actualidad de CEAFE y las publicaciones de @F_CEAFE.
-
 ## Washington prepara nuevos aranceles de la Sección 301 contra la UE, China y otras 14 economías; Bruselas aún no ha respondido
 
 La Administración Trump prepara nuevas subidas arancelarias sobre productos de la Unión Europea, China, México, Japón y otros doce socios comerciales, según Politico y Bloomberg Law, que citan a personas conocedoras de los planes. Al cierre de esta edición no había anuncio oficial: la página de prensa del Representante Comercial de EE. UU. (USTR) y su expediente de la Sección 301 sobre «exceso estructural de capacidad» no recogen ninguna resolución hoy, y no se ha encontrado texto de la Casa Blanca ni del Federal Register. Politico informa de que el USTR sigue previendo presentar las propuestas el martes por la noche, hora de EE. UU., es decir, después de esta edición o de madrugada en Europa. Los aranceles cerrarían la investigación de la Sección 301 (Ley de Comercio de 1974) abierta en marzo, después de que el Tribunal Supremo de EE. UU. anulara en febrero de 2026 los aranceles globales anteriores del presidente.
@@ -14,11 +10,11 @@ Hoy no se ha encontrado ninguna nueva reacción de la Comisión Europea. La últ
 
 Un recordatorio gráfico de que el mercado y la política de un solo Estado europeo no equivalen a los de una potencia global.
 
-**Por qué importa a Europa:** la UE afronta esta ronda como bloque, que es la única razón por la que tiene un techo negociado; pero el límite del 15 % se aceptó sin reciprocidad, y Washington recurre ahora a un instrumento unilateral para reimponer lo que su propio Tribunal Supremo anuló. China responde a cada medida estadounidense con palancas que puede activar y desactivar; la lista europea de 93.000 millones sigue en el cajón.
+La UE afronta esta ronda como bloque, que es la única razón por la que tiene un techo negociado; pero el límite del 15 % se aceptó sin reciprocidad, y Washington recurre ahora a un instrumento unilateral para reimponer lo que su propio Tribunal Supremo anuló. China responde a cada medida estadounidense con palancas que puede activar y desactivar; la lista europea de 93.000 millones sigue en el cajón.
 
-**Qué vigilar:** el anuncio del USTR (previsto para el martes por la noche, hora de EE. UU.) y el tipo para la UE; la reacción de la Comisión (portavoz de Comercio, Šefčovič); el Consejo de Asuntos Exteriores (Comercio) del 30 de noviembre, con rueda de prensa previa el miércoles 25 de noviembre a las 13:00 (EU Council Press).
+El anuncio del USTR (previsto para el martes por la noche, hora de EE. UU.) y el tipo para la UE; la reacción de la Comisión (portavoz de Comercio, Šefčovič); el Consejo de Asuntos Exteriores (Comercio) del 30 de noviembre, con rueda de prensa previa el miércoles 25 de noviembre a las 13:00 (EU Council Press).
 
-**Fuentes:** @F_CEAFE https://x.com/i/status/2125252123222831333, Politico (24 nov.): https://www.politico.com/news/2026/11/24/trump-tariffs-china-eu-mexico-manufacturing-01181685, Bloomberg Law (24 nov.): https://news.bloomberglaw.com/international-trade/us-readies-tariff-hike-on-china-eu-goods-as-soon-as-tuesday, Bloomberg: https://x.com/i/status/2125287109833429138, Clash Report, citando al WSJ: https://clashreport.com/world/articles/u-s-prepares-higher-tariffs-on-china-and-dozens-of-other-countries-p8g0v9wje5n, Investing.com: https://www.investing.com/news/stock-market-news/white-house-prepares-sweeping-new-tariffs-on-china-eu-and-dozens-of-nations-5048285, expediente de la Sección 301 del USTR: https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors, Eunews (12 mar. 2026): https://www.eunews.it/en/2026/03/12/new-us-trade-investigations-brussels-warns-we-will-respond-to-any-violation-of-the-tariff-agreement/, China Daily: https://www.chinadaily.com.cn/a/202611/24/WS6b0569ade4b03ebf8519e6c2.html, OMC: https://x.com/i/status/2125242424108970423, EU Council Press: https://x.com/i/status/2125196431233347758, @F_CEAFE (oct. 2019): https://x.com/i/status/1180772219527421952
+@F_CEAFE https://x.com/i/status/2125252123222831333, Politico (24 nov.): https://www.politico.com/news/2026/11/24/trump-tariffs-china-eu-mexico-manufacturing-01181685, Bloomberg Law (24 nov.): https://news.bloomberglaw.com/international-trade/us-readies-tariff-hike-on-china-eu-goods-as-soon-as-tuesday, Bloomberg: https://x.com/i/status/2125287109833429138, Clash Report, citando al WSJ: https://clashreport.com/world/articles/u-s-prepares-higher-tariffs-on-china-and-dozens-of-other-countries-p8g0v9wje5n, Investing.com: https://www.investing.com/news/stock-market-news/white-house-prepares-sweeping-new-tariffs-on-china-eu-and-dozens-of-nations-5048285, expediente de la Sección 301 del USTR: https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors, Eunews (12 mar. 2026): https://www.eunews.it/en/2026/03/12/new-us-trade-investigations-brussels-warns-we-will-respond-to-any-violation-of-the-tariff-agreement/, China Daily: https://www.chinadaily.com.cn/a/202611/24/WS6b0569ade4b03ebf8519e6c2.html, OMC: https://x.com/i/status/2125242424108970423, EU Council Press: https://x.com/i/status/2125196431233347758, @F_CEAFE (oct. 2019): https://x.com/i/status/1180772219527421952
 
 ## Alemania se define como «potencia media»: Wadephul dice que Berlín «no es neutral» y Merz afirma que la entrada en la OTAN en 2008 habría podido evitar la guerra
 
@@ -26,11 +22,11 @@ En la apertura del Foro de Política Exterior de Berlín de la Fundación Körbe
 
 Ese mismo día, Wadephul se declaró «conmocionado» por la intervención del presidente Trump para que Nvidia readmitiera a Jensen Huang (dpa). El canciller Friedrich Merz dijo que la guerra podría haberse evitado si Ucrania hubiera sido admitida en la OTAN en 2008, y calificó de «lógico» el impulso de Francia para reabrir el debate sobre la adhesión (Euronews). DW informa de crecientes llamamientos en Alemania a la «contención» en política exterior, después de que una encuesta recogida en la edición de las 08:30 mostrara que el 53 % se opone ya a la ayuda militar a Ucrania.
 
-**Por qué importa a Europa:** el discurso nombra el problema que describe CEAFE: los europeos estuvieron ausentes de la mesa en la que Washington, Pekín y Moscú hablaron de Ucrania. Pero incluso la mayor economía de la UE se define ya como «potencia media»; ningún Estado miembro de la UE puede sentarse solo en esa mesa, solo la Unión puede. Más coaliciones ad hoc y asociaciones bilaterales no sustituyen a una política exterior y de defensa común.
+El discurso nombra el problema que describe CEAFE: los europeos estuvieron ausentes de la mesa en la que Washington, Pekín y Moscú hablaron de Ucrania. Pero incluso la mayor economía de la UE se define ya como «potencia media»; ningún Estado miembro de la UE puede sentarse solo en esa mesa, solo la Unión puede. Más coaliciones ad hoc y asociaciones bilaterales no sustituyen a una política exterior y de defensa común.
 
-**Qué vigilar:** el Consejo Europeo del 26 y 27 de noviembre y si adopta una posición común sobre la representación europea en las negociaciones de paz.
+El Consejo Europeo del 26 y 27 de noviembre y si adopta una posición común sobre la representación europea en las negociaciones de paz.
 
-**Fuentes:** Auswärtiges Amt, discurso (24 nov., en alemán): https://www.diplo.de/2812450, @GermanyDiplo: https://x.com/i/status/2125286577354252706, https://x.com/i/status/2125286591602245959, dpa: https://x.com/i/status/2125201502952165394, Euronews: https://x.com/i/status/2125210252496834699, DW: https://x.com/i/status/2125275754418049294
+Auswärtiges Amt, discurso (24 nov., en alemán): https://www.diplo.de/2812450, @GermanyDiplo: https://x.com/i/status/2125286577354252706, https://x.com/i/status/2125286591602245959, dpa: https://x.com/i/status/2125201502952165394, Euronews: https://x.com/i/status/2125210252496834699, DW: https://x.com/i/status/2125275754418049294
 
 ## Actualización: Ucrania necesita otros 25.000 millones de euros para 2027, Noruega promete al menos 7.000 millones de dólares y Zelenski dice que Washington quiere un acuerdo «para diciembre o enero»
 
@@ -38,11 +34,11 @@ El presidente Volodímir Zelenski dijo que Ucrania necesita «al menos 115.000 m
 
 Zelenski dijo que «el equipo estadounidense quiere cerrarlo para diciembre o enero… pero he dejado claro que esto no debe ocurrir» a costa de Ucrania, y se quejó de que «Starshield funciona en un momento y al siguiente sufre restricciones, mientras que los misiles para los sistemas Patriot no solo escasean cada vez más, sino que además se dan pasos adicionales que impiden las entregas», tras la información recogida a las 14:30 de que unos 60 interceptores pagados por europeos están retenidos. También sostuvo que «la adhesión de Ucrania a la OTAN es algo que los rusos necesitan incluso más que Ucrania». El Kremlin volvió a decir que no ve «valor añadido» en la participación europea en las negociaciones (Anadolu, agencia estatal turca).
 
-**Por qué importa a Europa:** Europa paga la mayor parte de la factura de Ucrania (90.000 de 115.000 millones de euros), pero depende de una red de satélites estadounidense (Starshield) y de interceptores estadounidenses cuyo suministro controla Washington. La coproducción noruega, alemana y ucraniana es el camino para reducir esa dependencia.
+Europa paga la mayor parte de la factura de Ucrania (90.000 de 115.000 millones de euros), pero depende de una red de satélites estadounidense (Starshield) y de interceptores estadounidenses cuyo suministro controla Washington. La coproducción noruega, alemana y ucraniana es el camino para reducir esa dependencia.
 
-**Qué vigilar:** de dónde salen los 25.000 millones adicionales (Consejo Europeo, 26 y 27 de noviembre); las entregas de Patriot.
+De dónde salen los 25.000 millones adicionales (Consejo Europeo, 26 y 27 de noviembre); las entregas de Patriot.
 
-**Fuentes:** Zelenski: https://x.com/i/status/2125232536733290846, https://x.com/i/status/2125206768221364353, https://x.com/i/status/2125205243633787378, https://x.com/i/status/2125203760989217036, Clash Report: https://x.com/i/status/2125265985070649352, Ministerio de Defensa de Ucrania: https://x.com/i/status/2125241780979327247, https://x.com/i/status/2125221145125278198, Anadolu: https://x.com/i/status/2125288342170562954
+Zelenski: https://x.com/i/status/2125232536733290846, https://x.com/i/status/2125206768221364353, https://x.com/i/status/2125205243633787378, https://x.com/i/status/2125203760989217036, Clash Report: https://x.com/i/status/2125265985070649352, Ministerio de Defensa de Ucrania: https://x.com/i/status/2125241780979327247, https://x.com/i/status/2125221145125278198, Anadolu: https://x.com/i/status/2125288342170562954
 
 ## La guerra en la sombra de Rusia: el OIEA nombra adjunto a un alto cargo ruso sancionado y un comisario europeo llama a Rusia «enemigo de Europa»
 
@@ -50,21 +46,21 @@ Los ministerios ucranianos de Exteriores y de Energía expresaron su «profunda 
 
 Del lado ruso, el Ministerio de Exteriores convocó al encargado de negocios de Letonia (TASS, agencia estatal rusa), y el ministro Serguéi Lavrov estuvo en Gómel para la reunión anual conjunta de los colegios de los ministerios de Exteriores de Rusia y Bielorrusia (MAE ruso, fuente oficial rusa). La portavoz María Zajárova afirmó que la OTAN «se prepara abiertamente para un conflicto armado con Rusia» (embajada rusa en EE. UU., fuente oficial rusa).
 
-**Por qué importa a Europa:** un alto cargo sancionado del regulador nuclear ruso en la dirección del OIEA afecta directamente a la seguridad de Zaporiyia y de las infraestructuras nucleares europeas; y cuando un comisario llama «enemigo» a Rusia, la Unión necesita una respuesta común a los ataques híbridos, no veintisiete respuestas nacionales.
+Un alto cargo sancionado del regulador nuclear ruso en la dirección del OIEA afecta directamente a la seguridad de Zaporiyia y de las infraestructuras nucleares europeas; y cuando un comisario llama «enemigo» a Rusia, la Unión necesita una respuesta común a los ataques híbridos, no veintisiete respuestas nacionales.
 
-**Qué vigilar:** la reacción de los Estados miembros de la UE en la Junta de Gobernadores del OIEA; cualquier iniciativa ucraniana o europea para impugnar el nombramiento.
+La reacción de los Estados miembros de la UE en la Junta de Gobernadores del OIEA; cualquier iniciativa ucraniana o europea para impugnar el nombramiento.
 
-**Fuentes:** MAE de Ucrania: https://x.com/i/status/2125227828832522509, Euronews (Jørgensen): https://x.com/i/status/2125285082009145648, OTAN: https://www.nato.int/en/news-and-events/articles/news/2026/11/24/deputy-secretary-general-addresses-the-2026-nato-resilience-symposium, Prensa del PE: https://x.com/i/status/2125284562435531080, TASS: https://x.com/i/status/2125236169348706750, MAE ruso: https://x.com/i/status/2125267639924834505, Zajárova: https://x.com/i/status/2125234894087352744
+MAE de Ucrania: https://x.com/i/status/2125227828832522509, Euronews (Jørgensen): https://x.com/i/status/2125285082009145648, OTAN: https://www.nato.int/en/news-and-events/articles/news/2026/11/24/deputy-secretary-general-addresses-the-2026-nato-resilience-symposium, Prensa del PE: https://x.com/i/status/2125284562435531080, TASS: https://x.com/i/status/2125236169348706750, MAE ruso: https://x.com/i/status/2125267639924834505, Zajárova: https://x.com/i/status/2125234894087352744
 
 ## La IA en el campo de batalla: Guterres alerta al Consejo de Seguridad mientras los Estados aplazan a 2028 las normas vinculantes sobre los «robots asesinos»
 
 El secretario general de la ONU, António Guterres, dijo en un debate del Consejo de Seguridad sobre IA, drones y desinformación en la guerra que la llegada de la IA al campo de batalla entraña graves riesgos y que «la decisión de usar armas nucleares debe quedar siempre exclusivamente en manos de seres humanos» (UN News). En Ginebra, los Estados acordaron prolongar hasta 2028 las conversaciones sobre sistemas de armas autónomas letales, sin lograr abrir negociaciones sobre normas jurídicamente vinculantes (Anadolu, agencia estatal turca). El nuevo plan de seguridad de Japón buscará convertir al país en potencia de la IA «solo por detrás de EE. UU. y China» (Kyodo).
 
-**Por qué importa a Europa:** las normas sobre la IA militar se aplazan mientras EE. UU. y China lideran la tecnología y otros, como Japón, aspiran abiertamente al tercer puesto. Sin capacidades propias, Europa tendrá poco peso a la hora de redactar esas normas.
+Las normas sobre la IA militar se aplazan mientras EE. UU. y China lideran la tecnología y otros, como Japón, aspiran abiertamente al tercer puesto. Sin capacidades propias, Europa tendrá poco peso a la hora de redactar esas normas.
 
-**Qué vigilar:** la próxima ronda de Ginebra; si la UE define una posición común sobre las armas autónomas.
+La próxima ronda de Ginebra; si la UE define una posición común sobre las armas autónomas.
 
-**Fuentes:** UN News: https://x.com/i/status/2125280818830471446, Anadolu: https://x.com/i/status/2125283304320471378, Kyodo: https://english.kyodonews.net/articles/-/92489
+UN News: https://x.com/i/status/2125280818830471446, Anadolu: https://x.com/i/status/2125283304320471378, Kyodo: https://english.kyodonews.net/articles/-/92489
 
 ## Breves
 
@@ -77,4 +73,4 @@ El secretario general de la ONU, António Guterres, dijo en un debate del Consej
 - **Japón–India.** Japón traslada sus ejercicios con misiles a suelo indio (SCMP).
 - **Israel deporta a un diputado polaco** antes de una visita a Cisjordania (Haaretz).
 
-**Fuentes:** Consejo de la UE: https://x.com/i/status/2125270753608344045, Clash Report: https://x.com/i/status/2125238754063323331, https://x.com/i/status/2125227602763788546, Euronews: https://x.com/i/status/2125254566446809142, MAE ruso: https://x.com/i/status/2125197753785422146, Al Jazeera: https://www.aljazeera.com/news/2026/11/24/china-walks-thin-line-in-push-to-prevent-another-horn-of-africa-war, SCMP: https://www.scmp.com/news/asia/east-asia/article/3375602/north-korea-threatens-shut-swiss-office-over-russian-youth-camp-sanctions, https://www.scmp.com/week-asia/politics/article/3375590/why-japan-taking-its-missile-drills-indian-soil, Haaretz: https://x.com/i/status/2125269504842199053
+Consejo de la UE: https://x.com/i/status/2125270753608344045, Clash Report: https://x.com/i/status/2125238754063323331, https://x.com/i/status/2125227602763788546, Euronews: https://x.com/i/status/2125254566446809142, MAE ruso: https://x.com/i/status/2125197753785422146, Al Jazeera: https://www.aljazeera.com/news/2026/11/24/china-walks-thin-line-in-push-to-prevent-another-horn-of-africa-war, SCMP: https://www.scmp.com/news/asia/east-asia/article/3375602/north-korea-threatens-shut-swiss-office-over-russian-youth-camp-sanctions, https://www.scmp.com/week-asia/politics/article/3375590/why-japan-taking-its-missile-drills-indian-soil, Haaretz: https://x.com/i/status/2125269504842199053

@@ -331,6 +331,65 @@ figcaption {
   }
 }
 
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
   </style>
 </head>
 <body>
@@ -342,18 +401,17 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> Economy / Economía</li>
-<li><strong>Window covered:</strong> new items since the 20:30 edition, i.e. from 18:45 on 16 November to 05:45 on 17 November 2026, Europe/Madrid (incremental reads from the last post seen).</li>
-<li><strong>Compiled from:</strong> the CEAFE Economy section brief, the shared logs and @F_CEAFE posts.</li>
-</ul>
+<!-- ceafe-meta
+section: Economy / Economía
+window covered: new items since the 20:30 edition, i.e. from 18:45 on 16 November to 05:45 on 17 November 2026, Europe/Madrid (incremental reads from the last post seen).
+compiled from: the CEAFE Economy section brief, the shared logs and @F_CEAFE posts.
+-->
 <h2 id="s1">Brussels sets a precedent: EU anti-dumping duties now count the knock-on effect of Chinese overcapacity</h2>
 <p><strong>The European Commission imposed definitive anti-dumping duties on 16 November on cold-rolled flat steel from India, Japan, Taiwan, Türkiye and Vietnam.</strong></p>
 <p>For the first time in an EU trade-defence case it established “Particular Market Situations”, which let it construct the normal value instead of using distorted domestic prices. In India the distortion came from government measures on the price of iron ore. In Taiwan, the Commission found that Chinese overcapacity had pushed Chinese cold-rolled steel into the Taiwanese market, depressing local prices and the profitability of Taiwanese producers. In other words, Brussels now treats the price-depressing effect of Chinese overcapacity on third countries as something it can correct for (the “push-out” effect, in the words of the law firm Gide, which worked on the case). The Commission calls the investigation “of systemic importance for trade defence, beyond the products and industry sectors it concerns”, and Bloomberg reports that it is preparing further tools and assessing safeguards for chemicals and machinery.</p>
-<p><strong>China’s reaction (linked):</strong> No MOFCOM statement on this case was found by 05:45 Madrid. MOFCOM has already criticised France and Germany’s request for stronger EU trade-defence tools (10 October) and reports of a European “Section 301”-style instrument (30 September). Watch MOFCOM’s next briefing.</p>
-<p><strong>Why it matters for Europe.</strong> This is the EU using its own legal toolbox to protect a strategic industry (12 producing member states, more than 8,600 jobs), rather than copying Washington’s tariffs. The duties hit partners, not China directly, so the real test is whether Brussels uses the same reasoning against the source of the overcapacity, and against anyone else, including the US, whose subsidies distort markets. A Union of 27 can set precedents like this. No member state alone could.</p>
-<p><strong>What to watch.</strong> MOFCOM reaction; whether the new trade-defence tools and the chemicals and machinery safeguards are announced; whether partners such as India or Japan challenge the duties at the WTO.</p>
-<p><strong>Sources</strong></p>
+<p>No MOFCOM statement on this case was found by 05:45 Madrid. MOFCOM has already criticised France and Germany’s request for stronger EU trade-defence tools (10 October) and reports of a European “Section 301”-style instrument (30 September). Watch MOFCOM’s next briefing.</p>
+<p>This is the EU using its own legal toolbox to protect a strategic industry (12 producing member states, more than 8,600 jobs), rather than copying Washington’s tariffs. The duties hit partners, not China directly, so the real test is whether Brussels uses the same reasoning against the source of the overcapacity, and against anyone else, including the US, whose subsidies distort markets. A Union of 27 can set precedents like this. No member state alone could.</p>
+<p>MOFCOM reaction; whether the new trade-defence tools and the chemicals and machinery safeguards are announced; whether partners such as India or Japan challenge the duties at the WTO.</p>
 <ul>
 <li><a href="https://policy.trade.ec.europa.eu/news/commission-imposes-anti-dumping-duties-certain-cold-rolled-flat-steel-products-2026-11-16_en">policy.trade.ec.europa.eu</a></li>
 <li><a href="https://www.gide.com/en/news-insights/trade-relations-between-the-eu-and-the-rest-of-the-world-the-case-published-today-in-the-cold-rolled-flat-steel-crf-case-sets-a-landmark-precedent/">gide.com</a></li>
@@ -365,10 +423,9 @@ figcaption {
 <h2 id="s2">Update: The chip rule hits Asian markets as Trump’s aides fight over China</h2>
 <p><strong>New facts since the 20:30 edition: Monday’s sell-off in Taiwan was the second-largest one-day point loss in the TAIEX’s history, at −6.03% to 41,040.</strong></p>
 <p>TSMC fell 5.74%, Foxconn 9.34% and MediaTek 7.89%, with 17 high-priced stocks limit-down (Taiwan News). Barclays blamed forced retail liquidation. On Tuesday morning, after the BIS rule, the Nikkei was down 0.9% (Advantest −3.9%, SoftBank −3.8%), the Kospi was down 1.0% (Samsung −2.0%, SK hynix −1.1%) and Singapore was down 0.6% (Dow Jones/MarketScreener). UOB estimates that the move erased about $960 bn in US tech market value. Bloomberg reports that Chinese model developer Z.ai has fallen 85% from its peak as chip fears hit Chinese AI firms. In Washington, the Washington Post and WSJ describe an open feud between Treasury Secretary Bessent and Commerce Secretary Lutnick over Nvidia chips. Hours after the crackdown, Trump said he understood “both sides”.</p>
-<p><strong>China’s reaction (linked):</strong> Still no MOFCOM statement on the final rule by 05:45 Madrid. The latest official line found is the Foreign Ministry’s of 13 November: China “opposes abuse of export control measures” and urges both sides to deliver on the “common understandings between the two presidents”. Watch the Shenzhen summit.</p>
-<p><strong>Why it matters for Europe.</strong> Washington’s chip policy now moves markets across Asia and is being made through a personal fight inside the cabinet. That is a fragile base for European clouds and for ASML, which must comply with it. Europe still has no equivalent lever of its own.</p>
-<p><strong>What to watch.</strong> Trump–Xi summit in Shenzhen; MOFCOM; European chip stocks (ASML, Infineon, STMicro) at today’s open.</p>
-<p><strong>Sources</strong></p>
+<p>Still no MOFCOM statement on the final rule by 05:45 Madrid. The latest official line found is the Foreign Ministry’s of 13 November: China “opposes abuse of export control measures” and urges both sides to deliver on the “common understandings between the two presidents”. Watch the Shenzhen summit.</p>
+<p>Washington’s chip policy now moves markets across Asia and is being made through a personal fight inside the cabinet. That is a fragile base for European clouds and for ASML, which must comply with it. Europe still has no equivalent lever of its own.</p>
+<p>Trump–Xi summit in Shenzhen; MOFCOM; European chip stocks (ASML, Infineon, STMicro) at today’s open.</p>
 <ul>
 <li><a href="https://www.taiwannews.com.tw/news/6477193">taiwannews.com.tw</a></li>
 <li><a href="https://www.marketscreener.com/news/asian-equities-fall-as-u-s-commerce-department-cracks-down-on-chip-shipments-ce785edfdf8cff23">marketscreener.com</a></li>
@@ -386,9 +443,8 @@ figcaption {
 <h2 id="s3">Macron in Kuala Lumpur: rare earths and defence, as Malaysia questions Western suppliers</h2>
 <p><strong>President Emmanuel Macron is meeting Prime Minister Anwar Ibrahim on 17 November, on his first visit to Malaysia since 2017, to upgrade relations to a “strategic partnership” and sign several MoUs on defence, trade, the energy transition and critical minerals.</strong></p>
 <p>Macron said that a key aim is to diversify France’s sources of rare earths: “having several sources of supply means reducing the risk of having to halt production lines”. The French firm Carester and the Malaysian miner Malaco are working on a mining and processing project that includes a separation plant in Perak with an estimated capacity of about 13,000 tonnes of rare earths a year. France is also offering help on Malaysia’s move from chip packaging into chip design. Malaysia is reassessing foreign arms suppliers after Norway revoked an export licence for missiles for its navy. Its defence minister said this raised questions about the trustworthiness of Western and NATO partners (France 24/Reuters).</p>
-<p><strong>Why it matters for Europe.</strong> It is a concrete European move to break China’s grip on rare earths without relying on US-led clubs. But it is still one member state acting alone, and it competes with Germany’s and others’ efforts. The Norway episode shows how export-licence politics can close markets to European industry. Pooled EU purchasing and stockpiling of critical raw materials, and predictable European export rules, would carry more weight than national deals.</p>
-<p><strong>What to watch.</strong> Texts of the MoUs signed today; any defence contract; EU Critical Raw Materials Act projects.</p>
-<p><strong>Sources</strong></p>
+<p>It is a concrete European move to break China’s grip on rare earths without relying on US-led clubs. But it is still one member state acting alone, and it competes with Germany’s and others’ efforts. The Norway episode shows how export-licence politics can close markets to European industry. Pooled EU purchasing and stockpiling of critical raw materials, and predictable European export rules, would carry more weight than national deals.</p>
+<p>Texts of the MoUs signed today; any defence contract; EU Critical Raw Materials Act projects.</p>
 <ul>
 <li><a href="https://www.france24.com/en/asia-pacific/20261117-macron-malaysia-france-defence-rare-earths-trade-energy">france24.com</a></li>
 <li><a href="https://x.com/i/status/2122536660022018281">France 24</a></li>
@@ -398,9 +454,8 @@ figcaption {
 <h2 id="s4">Update: Oil drops below $93 despite more tanker attacks; Houthis close in on Bab el-Mandeb</h2>
 <p><strong>New facts since the 20:30 edition: Brent settled down 3.6% at $92.44 a barrel on Monday and WTI 3.2% lower at $85.72.</strong></p>
 <p>In Asian trading on Tuesday Brent was around $92. Recovering Middle East exports point to a surplus: the IEA expects the market to return to surplus in Q4, and Saudi Arabia pumped 10.5 mb/d in October (ANZ). The risks have not gone away, though. The IRGC claims that two more tankers hit mines (not independently verified), UKMTO reported two tanker attacks off Khasab, Oman, and the IMO has recorded 136 security incidents involving vessels in the region since 1 March, 35 of them in October. In Yemen, Houthi fighters have advanced to about 100 km from Aden after government forces left positions near the Bab el-Mandeb, the strait used by Saudi crude shipped from Yanbu, which has been the kingdom’s main export outlet since the Iran war began. Iran warns of severe gas shortages this winter (Al Jazeera, Reuters).</p>
-<p><strong>Why it matters for Europe.</strong> Cheaper oil hides a fragile supply: both chokepoints feeding Europe and Asia are contested at once. Europe has no naval or energy-security instrument of its own at that scale, and it depends on Saudi rerouting and on US decisions. The US Strategic Petroleum Reserve is at its lowest since 1982 after a 172 m-barrel release, so Washington’s buffer is thinner too.</p>
-<p><strong>What to watch.</strong> TTF and EU storage today; OPEC+ on 29 November; Houthi moves around Aden.</p>
-<p><strong>Sources</strong></p>
+<p>Cheaper oil hides a fragile supply: both chokepoints feeding Europe and Asia are contested at once. Europe has no naval or energy-security instrument of its own at that scale, and it depends on Saudi rerouting and on US decisions. The US Strategic Petroleum Reserve is at its lowest since 1982 after a 172 m-barrel release, so Washington’s buffer is thinner too.</p>
+<p>TTF and EU storage today; OPEC+ on 29 November; Houthi moves around Aden.</p>
 <ul>
 <li><a href="https://www.iranintl.com/en/202611177182">iranintl.com</a></li>
 <li><a href="https://www.cnbc.com/2026/11/17/oil-slips-on-supply-surplus-outlook-despite-gulf-tensions.html">cnbc.com</a></li>
@@ -417,9 +472,8 @@ figcaption {
 <h2 id="s5">A US Pentagon loan props up Wolfspeed, Infineon’s silicon carbide wafer supplier</h2>
 <p><strong>Wolfspeed (Durham, North Carolina), the silicon carbide (SiC) materials and power-chip maker, reported revenue of $155 m for the quarter to 27 September.</strong></p>
 <p>That is down 21% year on year but up 3.6% on the previous quarter. Its net loss was $111.4 m. AI data centres were its fastest-growing market. The company is building its recovery on a conditional 30-year, $1.5 bn loan commitment from the US Department of War “to advance the domestic supply chain for wide-bandgap semiconductors”. The first $600 m tranche refinances costly debt, and later tranches would fund domestic GaN power devices, GaN-on-SiC RF materials and radiation-hardening capabilities. During the quarter Wolfspeed extended its long-term SiC wafer supply agreement with Germany’s Infineon from 150 mm to 200 mm wafers (Semiconductor Today).</p>
-<p><strong>Why it matters for Europe.</strong> Washington treats SiC and GaN, which are key to electric vehicles, radar and electronic warfare, as national security and funds its champion through the defence budget. Europe’s largest power-semiconductor maker, Infineon, deepens its reliance on that US-backed supplier. Europe has SiC capacity of its own (STMicro in Catania, Soitec), and the EU Chips Act and EDF should treat this as a sovereignty issue in the same way.</p>
-<p><strong>What to watch.</strong> Final terms of the US government loan; Infineon’s SiC sourcing strategy.</p>
-<p><strong>Sources</strong></p>
+<p>Washington treats SiC and GaN, which are key to electric vehicles, radar and electronic warfare, as national security and funds its champion through the defence budget. Europe’s largest power-semiconductor maker, Infineon, deepens its reliance on that US-backed supplier. Europe has SiC capacity of its own (STMicro in Catania, Soitec), and the EU Chips Act and EDF should treat this as a sovereignty issue in the same way.</p>
+<p>Final terms of the US government loan; Infineon’s SiC sourcing strategy.</p>
 <ul>
 <li><a href="https://www.semiconductor-today.com/news_items/2026/nov/wolfspeed-161126.shtml">semiconductor-today.com</a></li>
 <li><a href="https://x.com/i/status/2122435892346560978">Semiconductor Today, R&amp;D list</a></li>
@@ -435,5 +489,6 @@ figcaption {
 <p>CEAFE daily briefing — Economy. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

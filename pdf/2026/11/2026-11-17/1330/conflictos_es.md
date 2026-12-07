@@ -1,20 +1,14 @@
 # Conflictos — 17 de noviembre de 2026
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** novedades desde la edición de las 07:30, de 05:45 a 11:55 aproximadamente del 17 de noviembre de 2026, hora de Madrid.
-- **Compiled from:** publicaciones ya recogidas esta mañana por los bots de seguimiento de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE (el informe escrito de la sección Conflictos no estaba listo para esta edición).
-
 ## Actualización: Zelenski celebra una «operación sin precedentes» contra el puente de Crimea; analistas OSINT dicen que el mar de Azov queda cortado
 
 **El presidente Zelenski agradeció el 17 de noviembre al Servicio de Seguridad de Ucrania (SBU), a las Fuerzas de Defensa y a los fabricantes ucranianos de armas «una operación sin precedentes en respuesta a» los ataques rusos contra las infraestructuras de Ucrania, en referencia al ataque nocturno contra el puente de Crimea (Kerch) recogido en la edición de las 07:30.**
 
 La cuenta OSINT AMK Mapping escribió que, además de destruir el tramo de calzada e impedir el paso de vehículos, los restos del vano derrumbado bloquean el paso de barcos por el canal inferior, lo que «corta de hecho el mar de Azov» y sus puertos. CEAFE no ha podido verificar esa afirmación de forma independiente. Rusia atacó los puentes Norte y Sur de Kiev el lunes por la noche, como recogió la edición de las 07:30.
 
-**Por qué importa a Europa.** Si se confirma, el cierre del estrecho de Kerch golpearía la logística rusa hacia Crimea y los puertos de Azov, mientras siguen las conversaciones de paz y Moscú aún no acepta al equipo negociador europeo.
+Si se confirma, el cierre del estrecho de Kerch golpearía la logística rusa hacia Crimea y los puertos de Azov, mientras siguen las conversaciones de paz y Moscú aún no acepta al equipo negociador europeo.
 
-**Qué vigilar.** Declaraciones oficiales rusas o imágenes por satélite sobre el estado del canal, y posibles represalias rusas contra infraestructuras ucranianas.
-
-**Fuentes**
+Declaraciones oficiales rusas o imágenes por satélite sobre el estado del canal, y posibles represalias rusas contra infraestructuras ucranianas.
 
 - [Volodímir Zelenski en X](https://x.com/i/status/2122623023488393517)
 - [AMK Mapping en X](https://x.com/i/status/2122577821516399058)
@@ -28,11 +22,9 @@ La cuenta OSINT AMK Mapping escribió que, además de destruir el tramo de calza
 
 El portavoz del Ministerio de Exteriores de Catar, Majed al Ansari, dijo que la mediación para poner fin a lo que Al Jazeera llama la «guerra de EE. UU. e Israel contra Irán» sigue en marcha, y que en las próximas horas habrá una reunión con representantes iraníes. La edición de las 07:30 recogió los ataques a petroleros en Ormuz y la llegada de un tercer portaaviones estadounidense.
 
-**Por qué importa a Europa.** Un ataque contra una instalación estadounidense en un Estado del Golfo extiende la guerra a las bases que también protegen el tráfico marítimo y el suministro energético europeos. Europa es espectadora de una mediación que pasa por Catar.
+Un ataque contra una instalación estadounidense en un Estado del Golfo extiende la guerra a las bases que también protegen el tráfico marítimo y el suministro energético europeos. Europa es espectadora de una mediación que pasa por Catar.
 
-**Qué vigilar.** La respuesta de EE. UU., los informes de daños en Baréin y el resultado de la reunión catarí con representantes iraníes.
-
-**Fuentes**
+La respuesta de EE. UU., los informes de daños en Baréin y el resultado de la reunión catarí con representantes iraníes.
 
 - [Al Jazeera English en X (reivindicación del CGRI)](https://x.com/i/status/2122592885505994840)
 - [Reuters en X](https://x.com/i/status/2122638438096638262)
@@ -47,11 +39,9 @@ El portavoz del Ministerio de Exteriores de Catar, Majed al Ansari, dijo que la 
 
 Las centrales nucleares dependen de un suministro eléctrico estable para la refrigeración y los sistemas de seguridad, por eso los reguladores vinculan el riesgo a los ataques contra la red.
 
-**Por qué importa a Europa.** Un accidente nuclear en Ucrania afectaría directamente al territorio de la UE. Es un recordatorio de que la seguridad de Ucrania es seguridad europea.
+Un accidente nuclear en Ucrania afectaría directamente al territorio de la UE. Es un recordatorio de que la seguridad de Ucrania es seguridad europea.
 
-**Qué vigilar.** Las declaraciones del OIEA y nuevos ataques contra subestaciones y centrales de Ucrania.
-
-**Fuentes**
+Las declaraciones del OIEA y nuevos ataques contra subestaciones y centrales de Ucrania.
 
 - [Reuters en X](https://x.com/i/status/2122635859958632823)
 - [Reuters: aumenta el riesgo de accidente nuclear en Ucrania](https://reut.rs/3UZkLBy)
@@ -64,11 +54,9 @@ Las centrales nucleares dependen de un suministro eléctrico estable para la ref
 
 Según el ministerio, el ataque ruso contra la localidad del 2 de noviembre fue uno de los más mortíferos de la invasión a gran escala y mató a 72 personas, entre ellas rescatadores, policías y personal escolar y administrativo.
 
-**Por qué importa a Europa.** El balance llega mientras los europeos intentan asegurarse un papel en las conversaciones de paz; cualquier acuerdo tendrá que abordar la rendición de cuentas por los ataques contra civiles.
+El balance llega mientras los europeos intentan asegurarse un papel en las conversaciones de paz; cualquier acuerdo tendrá que abordar la rendición de cuentas por los ataques contra civiles.
 
-**Qué vigilar.** Las reacciones internacionales y cualquier investigación de la Corte Penal Internacional o de la ONU.
-
-**Fuentes**
+Las reacciones internacionales y cualquier investigación de la Corte Penal Internacional o de la ONU.
 
 - [Ministerio de Exteriores de Ucrania en X](https://x.com/i/status/2122632559376908719)
 

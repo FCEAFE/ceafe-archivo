@@ -331,6 +331,65 @@ figcaption {
   }
 }
 
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
   </style>
 </head>
 <body>
@@ -342,17 +401,16 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> Defence Industry / Industria de Defensa</li>
-<li><strong>Window covered:</strong> Friday 13 November 2026, 05:45 to Monday 16 November 2026, 05:45 Europe/Madrid (2026-11-13T04:45Z to 2026-11-16T04:45Z)</li>
-<li><strong>Compiled from:</strong> the CEAFE Defence Industry section brief, the shared logs and @F_CEAFE posts.</li>
-</ul>
+<!-- ceafe-meta
+section: Defence Industry / Industria de Defensa
+window covered: Friday 13 November 2026, 05:45 to Monday 16 November 2026, 05:45 Europe/Madrid (2026-11-13T04:45Z to 2026-11-16T04:45Z)
+compiled from: the CEAFE Defence Industry section brief, the shared logs and @F_CEAFE posts.
+-->
 <h2 id="s1">Bruegel: Europe&rsquo;s bet on US technology for air superiority &ldquo;is unravelling&rdquo;</h2>
 <p><strong>A Bruegel analysis published on 10 November (Burilkov, Ospital, Wolff), flagged on the European list by @AresGroup_EU, says that relying on the US industrial base for air and missile defence has become &ldquo;a major strategic liability&rdquo;.</strong></p>
 <p>European countries ordered 1,519 Patriot missiles between February 2022 and the end of 2025, against 1,026 in the previous seven years. Europe accounted for 84% of Patriots ordered worldwide in 2022–2025. PAC-3 MSE deliveries rose from 385 (2023) to 620 (2025), but the backlog reached 4,300 missiles in May 2026, at least 35% of them for Europe. At current rates that is close to seven years of production. The US also told Europeans in early 2026 to expect further delays because of the Iran war. Patriots make up 67% of Europe&rsquo;s long-range air-defence launchers (182 of 304, using IISS data). France and Italy, which operate the European SAMP/T (Aster 30, Eurosam), have no Patriot orders.</p>
-<p><strong>Why it matters for Europe.</strong> This is CEAFE&rsquo;s argument in figures. Buying American was meant to secure availability and US commitment. Instead it created a technological path dependency and a seven-year queue controlled by another country&rsquo;s priorities. Bruegel concludes that, had Europe invested decisively in home-grown alternatives in 2022, &ldquo;it would have made a major difference already by now&rdquo;. It calls for long-term order books for SAMP/T and the new 10-nation <strong>Freyja</strong> system (a prototype is possible by mid-2027). Germany, with 70 Patriot launchers, is the biggest exposed operator. The European alternative already exists but lacks orders.</p>
-<p><strong>What to watch.</strong> Freyja prototype timeline and funding (EDF/SAFE). German decisions on further Patriot or IRIS-T SLM/SAMP/T purchases. Bruegel recommends lobbying the US Congress elected in November 2026 for timely deliveries.</p>
-<p><strong>Sources</strong></p>
+<p>This is CEAFE&rsquo;s argument in figures. Buying American was meant to secure availability and US commitment. Instead it created a technological path dependency and a seven-year queue controlled by another country&rsquo;s priorities. Bruegel concludes that, had Europe invested decisively in home-grown alternatives in 2022, &ldquo;it would have made a major difference already by now&rdquo;. It calls for long-term order books for SAMP/T and the new 10-nation <strong>Freyja</strong> system (a prototype is possible by mid-2027). Germany, with 70 Patriot launchers, is the biggest exposed operator. The European alternative already exists but lacks orders.</p>
+<p>Freyja prototype timeline and funding (EDF/SAFE). German decisions on further Patriot or IRIS-T SLM/SAMP/T purchases. Bruegel recommends lobbying the US Congress elected in November 2026 for timely deliveries.</p>
 <ul>
 <li><a href="https://x.com/i/status/2121175629060022704">X post 2121175629060022704</a></li>
 <li><a href="https://www.bruegel.org/analysis/europes-strategic-bet-us-technology-air-superiority-unravelling">bruegel.org</a></li>
@@ -361,9 +419,8 @@ figcaption {
 <h2 id="s2">GLOBSEC: 71% of Europeans back an EU army</h2>
 <p><strong>POLITICO (13 Nov) reports GLOBSEC&rsquo;s 2026 Trends survey of 14 countries (11 EU member states, Ukraine, the UK and the US).</strong></p>
 <p>It finds that 71% of respondents want the EU to have its own army, rising to 82% in Romania, 78% in Lithuania and 75% in France. The figures are 70% in Poland and Bulgaria and 69% in Germany. In the EU countries surveyed, 78% back developing the bloc&rsquo;s own defence capabilities alongside NATO, and 77% in NATO countries would vote to stay in the Alliance. More than a third of European respondents now see the United States as a security threat. That share is around half in Germany, France and Britain, and Germany is the only country where a majority holds that view. Commissioner Andrius Kubilius shared the story on the list: &ldquo;Europeans want &lsquo;more Europe&rsquo; and &lsquo;stronger Europe&rsquo; inside of NATO&rdquo;.</p>
-<p><strong>Why it matters for Europe.</strong> Public opinion is ahead of governments. A European army, and the European industrial base needed to equip it, has majority support even in member states usually wary of integration. This gives political cover to European-preference rules in EDIP/SAFE procurement.</p>
-<p><strong>What to watch.</strong> The full GLOBSEC Trends 2026 report. Whether the Commission&rsquo;s defence-union proposals cite it.</p>
-<p><strong>Sources</strong></p>
+<p>Public opinion is ahead of governments. A European army, and the European industrial base needed to equip it, has majority support even in member states usually wary of integration. This gives political cover to European-preference rules in EDIP/SAFE procurement.</p>
+<p>The full GLOBSEC Trends 2026 report. Whether the Commission&rsquo;s defence-union proposals cite it.</p>
 <ul>
 <li><a href="https://x.com/i/status/2121321977881227680">X post 2121321977881227680</a></li>
 <li><a href="https://www.politico.eu/article/european-citizens-overwhelmingly-back-creation-of-an-eu-army-survey-finds/">politico.eu</a></li>
@@ -372,9 +429,8 @@ figcaption {
 <h2 id="s3">Italy raises GCAP spending to €875m while cutting army vehicle funds (Defense News)</h2>
 <p><strong>Defense News (Tom Kington, 13 Nov) reports from Italy&rsquo;s delayed 2026 defence budget, sent to parliament this week.</strong></p>
 <p>Italy spent <strong>€875m on GCAP</strong> in 2026, against €625m in 2025 and a €275m forecast, and plans €696m in 2027. Spending on the Lynx/Panther programme with Rheinmetall (1,050 Lynx, 272 Panther, a €23bn deal) plus Ariete upgrades fell to €177m, against a €425m forecast. It is due to rise to €872m in 2027. Italy&rsquo;s F-35 programme (115 aircraft) cost €782m this year, below the €961m forecast. Programme outlays add up to about €12.8bn, up €307m.</p>
-<p><strong>Why it matters for Europe.</strong> Money is shifting towards a sovereign sixth-generation fighter built by European and allied industry (Leonardo, BAE Systems, with Japan) and away from the US F-35 line. That is positive for European R&amp;D and jobs. Defense News notes that Germany is reportedly considering joining GCAP after the collapse of FCAS with France. That would bring the leading European economy into a programme that also includes Japan, and leave France outside. For CEAFE&rsquo;s line, Europe still has two rival fighter efforts and no single European programme. Italy&rsquo;s and Germany&rsquo;s choices will decide whether consolidation happens.</p>
-<p><strong>What to watch.</strong> A German decision on GCAP (observer status first, as Italy proposed; see the 15 Nov brief). Parliamentary approval of the Italian budget.</p>
-<p><strong>Sources</strong></p>
+<p>Money is shifting towards a sovereign sixth-generation fighter built by European and allied industry (Leonardo, BAE Systems, with Japan) and away from the US F-35 line. That is positive for European R&amp;D and jobs. Defense News notes that Germany is reportedly considering joining GCAP after the collapse of FCAS with France. That would bring the leading European economy into a programme that also includes Japan, and leave France outside. For CEAFE&rsquo;s line, Europe still has two rival fighter efforts and no single European programme. Italy&rsquo;s and Germany&rsquo;s choices will decide whether consolidation happens.</p>
+<p>A German decision on GCAP (observer status first, as Italy proposed; see the 15 Nov brief). Parliamentary approval of the Italian budget.</p>
 <ul>
 <li><a href="https://www.defensenews.com/global/europe/2026/11/13/italy-boosts-gcap-fighter-spending-as-army-vehicles-take-a-hit-in-budget/">defensenews.com</a></li>
 <li><a href="https://www.aviomedia.net/gcap-nel-2026-l-italia-porta-lo-stanziamento-a-875-milioni-di-euro">aviomedia.net</a></li>
@@ -389,9 +445,8 @@ figcaption {
 <li><strong>UK–Norway:</strong> the UK will buy three Norwegian P1118-design vessels as motherships for uncrewed mine-hunting systems (£90m). The first is due in 2031, with an option for three more. The deal was confirmed by Wes Streeting and Tore O. Sandvik in Oslo on 12 November, just before this window (GOV.UK; Breaking Defense).</li>
 <li><strong>EDA</strong> ran its first operational experimentation campaign outside the EU, in Switzerland, testing drones and ground robots for urban resupply and casualty evacuation with Swiss and EU companies.</li>
 </ul>
-<p><strong>Why it matters for Europe.</strong> These are the positive cases in the editorial line: cross-border European capital and production (a Polish group buying German suppliers), European ammunition capacity, and national programmes framed as European autonomy. As Handelsblatt notes, production in Germany is seen as the price of access to Bundeswehr money. Europe is applying a &ldquo;local content&rdquo; logic among its own members, which is healthy when it keeps the work inside Europe.</p>
-<p><strong>What to watch.</strong> PEM amounts and programmes (BOE / Council of Ministers note). WB Germany&rsquo;s further acquisitions.</p>
-<p><strong>Sources</strong></p>
+<p>These are the positive cases in the editorial line: cross-border European capital and production (a Polish group buying German suppliers), European ammunition capacity, and national programmes framed as European autonomy. As Handelsblatt notes, production in Germany is seen as the price of access to Bundeswehr money. Europe is applying a &ldquo;local content&rdquo; logic among its own members, which is healthy when it keeps the work inside Europe.</p>
+<p>PEM amounts and programmes (BOE / Council of Ministers note). WB Germany&rsquo;s further acquisitions.</p>
 <ul>
 <li><a href="https://x.com/i/status/2121209758266917208">X post 2121209758266917208</a></li>
 <li><a href="https://www.wbgroup.pl/en/aktualnosci/wb-group-expands-into-germany/">wbgroup.pl</a></li>
@@ -413,9 +468,8 @@ figcaption {
 <li><strong>Lockheed Martin Europe</strong> ran F-16 posts (&ldquo;Strengthening Europe&rsquo;s defense&rdquo;) and reposted Belgian F-16 drone-intercept scrambles from Lithuania. LM also promoted ATACMS and <strong>PAC-3 ACE</strong> (warhead tests against Class 3 drones, first flight planned next year).</li>
 <li><strong>Redwire</strong> welcomed the US ambassador to its Riga facility, which the US Embassy calls &ldquo;a leading supplier of uncrewed aircraft systems in the Baltic region&rdquo;.</li>
 </ul>
-<p><strong>Why it matters for Europe.</strong> US primes are using local assembly and &ldquo;sovereign mission systems&rdquo; to win European budgets. Final design authority, export control (ITAR) and software stay in the US. Every Gambit or V-BAT order is one fewer for European alternatives, such as Airbus&rsquo;s and Helsing&rsquo;s uncrewed combat aircraft projects, or Schiebel&rsquo;s Austrian-built Camcopter S-100 VTOL drone for maritime ISR. Contrast with US rules: a European firm that wants Pentagon work must set up a US subsidiary under FOCI mitigation, with a US-citizen board, and its products then fall under ITAR. Greece buying through NSPA does not change who controls the technology.</p>
-<p><strong>What to watch.</strong> A Luftwaffe CCA decision. Greek V-BAT deliveries in January 2027.</p>
-<p><strong>Sources</strong></p>
+<p>US primes are using local assembly and &ldquo;sovereign mission systems&rdquo; to win European budgets. Final design authority, export control (ITAR) and software stay in the US. Every Gambit or V-BAT order is one fewer for European alternatives, such as Airbus&rsquo;s and Helsing&rsquo;s uncrewed combat aircraft projects, or Schiebel&rsquo;s Austrian-built Camcopter S-100 VTOL drone for maritime ISR. Contrast with US rules: a European firm that wants Pentagon work must set up a US subsidiary under FOCI mitigation, with a US-citizen board, and its products then fall under ITAR. Greece buying through NSPA does not change who controls the technology.</p>
+<p>A Luftwaffe CCA decision. Greek V-BAT deliveries in January 2027.</p>
 <ul>
 <li><a href="https://x.com/i/status/2121589104647319590">X post 2121589104647319590</a></li>
 <li><a href="https://www.ga-ats.com/de/news-und-messen/news/news-detail/ministerpraesident-soeder-besucht-general-atomics">ga-ats.com</a></li>
@@ -436,9 +490,8 @@ figcaption {
 <li><strong>Rocket Lab&rsquo;s 100th Electron</strong> (14 Nov, for Japan&rsquo;s iQPS) came after a HASTE launch for the US Space Force&rsquo;s <strong>VICTUS HAZE</strong> tactically responsive mission, 21 h 55 min apart. Rocket Lab says VICTUS HAZE lifted off 16 h 42 min after the Space Force call.</li>
 <li><strong>Europe:</strong> Avio&rsquo;s CEO said the third Vega C launch of 2026 (six Thales Alenia Space IRIDE satellites for Italy) is slipping &ldquo;very close to Christmas Day&rdquo; because of late satellites. Avio now targets four, then five launches a year (European Spaceflight). ESA and ArianeGroup said October&rsquo;s Prometheus tests were not connected to the long-delayed Themis hop. Commissioner Kubilius toured Italian space industry (Leonardo, Thales Alenia Space, Telespazio, ALTEC, Argotec) on his &ldquo;#EULaunchTour&rdquo;: &ldquo;Increased satellite production requires European solutions for access to space.&rdquo;</li>
 </ul>
-<p><strong>Why it matters for Europe.</strong> The US is moving towards fully reusable heavy lift (SpaceX: 127 launches and about 1,787 t to orbit so far in 2026, per Flight Atlas; see shared/launches.md), while Europe has flown 6 Ariane 6/Vega C missions. Vulcan&rsquo;s grounding and New Glenn&rsquo;s shows that Amazon&rsquo;s 24 Ariane 6 launches are a strategic commercial anchor for Europe. Reliable Ariane 6 cadence and reusable European launchers (Themis, the European Launcher Challenge) are a sovereignty issue, as both Kubilius and the German Space Command panel with ICEYE, Isar and OHB stressed (&ldquo;responsive space&rdquo;).</p>
-<p><strong>What to watch.</strong> The Vulcan failure investigation and its effect on US national-security launches (NSSL). The next Ariane 6 launch for Amazon Leo. The Vega C launch date.</p>
-<p><strong>Sources</strong></p>
+<p>The US is moving towards fully reusable heavy lift (SpaceX: 127 launches and about 1,787 t to orbit so far in 2026, per Flight Atlas; see shared/launches.md), while Europe has flown 6 Ariane 6/Vega C missions. Vulcan&rsquo;s grounding and New Glenn&rsquo;s shows that Amazon&rsquo;s 24 Ariane 6 launches are a strategic commercial anchor for Europe. Reliable Ariane 6 cadence and reusable European launchers (Themis, the European Launcher Challenge) are a sovereignty issue, as both Kubilius and the German Space Command panel with ICEYE, Isar and OHB stressed (&ldquo;responsive space&rdquo;).</p>
+<p>The Vulcan failure investigation and its effect on US national-security launches (NSSL). The next Ariane 6 launch for Amazon Leo. The Vega C launch date.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122034531658076417">X post 2122034531658076417</a></li>
 <li><a href="https://spaceflightnow.com/2026/11/15/ula-suffers-first-total-mission-failure-with-loss-of-vulcan-rocket-carrying-40-amazon-leo-satellites/">spaceflightnow.com</a></li>
@@ -460,5 +513,6 @@ figcaption {
 <p>CEAFE daily briefing — Defence Industry. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

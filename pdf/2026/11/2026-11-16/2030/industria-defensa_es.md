@@ -1,20 +1,14 @@
 # Industria de Defensa — 16 de noviembre de 2026
 
-- **Section:** Defence Industry / Industria de Defensa
-- **Window covered:** lunes 16 de noviembre de 2026, de 12:00 a 19:00 (hora de Madrid)
-- **Compiled from:** el informe diario de la sección Industria de Defensa de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.
-
 ## Italia asegura que apoya la entrada rápida de Alemania en el caza GCAP
 
 **El Ministerio de Defensa italiano emitió el 16 de noviembre un comunicado inusualmente largo para desmentir una información del Financial Times según la cual el ministro Guido Crosetto se habría opuesto a dar a Alemania la condición de socio del GCAP, el caza de sexta generación de Italia, Reino Unido y Japón.**
 
 Roma afirma que propuso para Alemania el estatus de observador solo como paso inmediato para compartir información con vistas a su plena adhesión posterior, con el fin de acelerarla sin retrasar el calendario. Berlín estudia sumarse tras el fracaso de sus conversaciones con Francia sobre el FCAS. Los tres socios adjudicaron en julio un contrato de desarrollo de 4.600 millones de libras (6.100 millones de dólares) a sus campeones nacionales, e Italia ha gastado este año 875 millones de euros. Canadá ya es observador.
 
-**Por qué importa a Europa.** Con el FCAS paralizado, el GCAP se convierte en el principal hogar europeo del caza de nueva generación, y la entrada de Alemania uniría en un programa dos de los tres mayores presupuestos de defensa de la UE: bueno para la escala europea. Pero el GCAP no es un programa de la UE: lo lidera un país de fuera de la UE (Reino Unido), incluye a un socio no europeo (Japón) y deja a Francia en otro camino. Dos cazas europeos paralelos repetirían la división Eurofighter–Rafale que Europa ya no puede permitirse.
+Con el FCAS paralizado, el GCAP se convierte en el principal hogar europeo del caza de nueva generación, y la entrada de Alemania uniría en un programa dos de los tres mayores presupuestos de defensa de la UE: bueno para la escala europea. Pero el GCAP no es un programa de la UE: lo lidera un país de fuera de la UE (Reino Unido), incluye a un socio no europeo (Japón) y deja a Francia en otro camino. Dos cazas europeos paralelos repetirían la división Eurofighter–Rafale que Europa ya no puede permitirse.
 
-**Qué vigilar.** la decisión alemana sobre el GCAP y la reacción francesa sobre el futuro del FCAS.
-
-**Fuentes**
+La decisión alemana sobre el GCAP y la reacción francesa sobre el futuro del FCAS.
 
 - [Defense News, 16 nov.). El artículo del Financial Times (14 nov.) no se consultó (de pago).](https://www.defensenews.com/global/europe/2026/11/16/italy-backs-rapid-german-membership-path-into-gcap-fighter-program/)
 
@@ -26,9 +20,7 @@ Roma afirma que propuso para Alemania el estatus de observador solo como paso in
 
 Financiará drones, munición y sistemas de defensa aérea, incluidos radares de alerta temprana y misiles, de fabricantes ucranianos y europeos; alrededor del 40 % irá a contratos con empresas establecidas en la UE. Quedan disponibles 23.600 millones de apoyo de la UE para el resto de 2026, de ellos unos 19.200 millones del préstamo (10.200 para la capacidad industrial de defensa ucraniana y 9.000 de apoyo presupuestario). El comisario Andrius Kubilius informó del pago al primer ministro ucraniano Koretskyi y ambos seguirán trabajando en el Pacto de Defensa UE–Ucrania y en la integración de sus industrias. Kubilius recibió además a la presidenta moldava, Maia Sandu: Moldavia ya participa en proyectos europeos de defensa y se integrará gradualmente en la arquitectura europea de defensa.
 
-**Por qué importa a Europa.** El dinero de la UE compra armas a empresas ucranianas y europeas, no a través de las ventas militares estadounidenses (FMS): la preferencia europea que defiende el CEAFE, y refuerza una industria ucraniana que la UE quiere integrar en la suya.
-
-**Fuentes**
+El dinero de la UE compra armas a empresas ucranianas y europeas, no a través de las ventas militares estadounidenses (FMS): la preferencia europea que defiende el CEAFE, y refuerza una industria ucraniana que la UE quiere integrar en la suya.
 
 - [X post 2122318907432177782](https://x.com/i/status/2122318907432177782)
 - [X post 2122356075425108351](https://x.com/i/status/2122356075425108351)
@@ -44,9 +36,7 @@ Financiará drones, munición y sistemas de defensa aérea, incluidos radares de
 
 Ambas lo contrataron. Donovan asesoró el acuerdo de 59.000 millones de dólares de Lockheed para triplicar en siete años la producción de interceptores Patriot y sus planes de venta récord de F-35, además de dos contratos de misiles de RTX por más de 45.000 millones. Algunos directivos habrían sentido presión del Pentágono; Goldman limitó sus honorarios tras una revisión interna. El portavoz Sean Parnell calificó las acusaciones de "completamente falsas". Los demócratas, que van a controlar el Congreso, prevén investigar posibles conflictos de interés.
 
-**Por qué importa a Europa.** Son los contratos que fijan precio y plazos de los interceptores Patriot que los gobiernos europeos hacen cola para comprar, negociados en Washington con reglas y presiones políticas en las que Europa no tiene voz. Otro argumento para producir en Europa la capacidad equivalente (SAMP/T NG, IRIS-T SLM) en condiciones que fijen los europeos.
-
-**Fuentes**
+Son los contratos que fijan precio y plazos de los interceptores Patriot que los gobiernos europeos hacen cola para comprar, negociados en Washington con reglas y presiones políticas en las que Europa no tiene voz. Otro argumento para producir en Europa la capacidad equivalente (SAMP/T NG, IRIS-T SLM) en condiciones que fijen los europeos.
 
 - [X post 2122333882427085287](https://x.com/i/status/2122333882427085287)
 - [e pago, solo entradill](https://news.bgov.com/mergers-and-acquisitions/goldman-banker-won-deals-after-backing-from-pentagons-feinberg)
@@ -61,9 +51,7 @@ Ambas lo contrataron. Donovan asesoró el acuerdo de 59.000 millones de dólares
 
 Northrop se convierte así en segunda fuente junto a L3Harris. El pedido forma parte de los acuerdos marco de más de 3.000 millones de agosto y respalda el plan de Lockheed de pasar de unos 600 a unos 2.000 PAC-3 MSE al año en siete años. No se han publicado cantidades ni ritmos de entrega.
 
-**Por qué importa a Europa.** Continúa el análisis de Bruegel sobre la dependencia europea del Patriot (nota de las 07:30): EE. UU. resuelve su cuello de botella en la propulsión, y los compradores europeos dependen de esa cadena y de sus prioridades (primero EE. UU.).
-
-**Fuentes**
+Continúa el análisis de Bruegel sobre la dependencia europea del Patriot (nota de las 07:30): EE. UU. resuelve su cuello de botella en la propulsión, y los compradores europeos dependen de esa cadena y de sus prioridades (primero EE. UU.).
 
 - [X post 2122344311362621687](https://x.com/i/status/2122344311362621687)
 - [news.northropgrumman.com](https://news.northropgrumman.com/missiles/northrop-grumman-lands-1-6-billion-award-to-scale-pac-3-mse-propulsion-production)
@@ -77,9 +65,7 @@ Northrop se convierte así en segunda fuente junto a L3Harris. El pedido forma p
 
 Fabricará cohetes guiados CGR-080 para los lanzadores Homar-K (K239 Chunmoo) polacos, con contratos plurianuales firmados en diciembre de 2025. Los primeros lotes de prueba llegarán en 2029 y la producción en serie hacia 2029/2030, con "varios miles de misiles al año", según un portavoz de WB citado por Janes. Incluye transferencia de tecnología, mantenimiento, más de 60 edificios y más de 250 empleos. WB dice que podrá abastecer a usuarios del Chunmoo de todo el mundo, "con especial atención al mercado europeo".
 
-**Por qué importa a Europa.** Fabricar en el país y recibir tecnología es mejor que comprar sin más, pero la autoridad de diseño y la mayoría del capital siguen siendo coreanas, y la planta aspira a vender cohetes coreanos a otros europeos: un misil no europeo que entra en la cadena de suministro europea. La alternativa europea en artillería de cohetes de largo alcance es el programa soberano francés FLP-T, y la industria polaca podría haber sido socia de un programa europeo.
-
-**Fuentes**
+Fabricar en el país y recibir tecnología es mejor que comprar sin más, pero la autoridad de diseño y la mayoría del capital siguen siendo coreanas, y la planta aspira a vender cohetes coreanos a otros europeos: un misil no europeo que entra en la cadena de suministro europea. La alternativa europea en artillería de cohetes de largo alcance es el programa soberano francés FLP-T, y la industria polaca podría haber sido socia de un programa europeo.
 
 - [X post 2122337623326769329](https://x.com/i/status/2122337623326769329)
 - [wbgroup.pl](https://www.wbgroup.pl/en/aktualnosci/groundbreaking-ceremony-for-rocket-production-facility-in-gorzow-wielkopolski/)

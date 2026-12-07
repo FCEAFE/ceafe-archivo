@@ -1,9 +1,5 @@
 # Conflicts / Conflictos — 30 November 2026, 14:30 edition
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** from about 07:00 to about 13:00 on Monday 30 November, Europe/Madrid: everything new since the 08:30 edition.
-- **Compiled from:** the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.
-
 ## Update: Hormuz and the Gulf of Oman: “double-tap” attacks, a tanker hit, and the US blockade widens
 
 - Al Jazeera, citing EOS Risk Group, says at least six ships have been struck multiple times by Iran in the past two months in “double-tap” attacks (https://x.com/i/status/2127367043712463158). UKMTO's late report of a tanker hit on 28 November (above). Jordanians held the funeral of sailor Mohammed al-Otaibi, reported dead after an attack on a cargo vessel in the strait (Reuters, https://x.com/i/status/2127330545126232289).
@@ -11,7 +7,7 @@
 - US blockade: Army Recognition reports that on 26 November a US aircraft disabled the Palau-flagged bulk carrier *Pacific Archer* (52,407 dwt, not under sanctions; crew unharmed) in the Gulf of Oman, the sixth commercial vessel disabled since the blockade resumed; CENTCOM counts 158 redirected ships since 14 July. AIS data showed a 23 November departure from Fujairah and did not corroborate the alleged Bandar Abbas call (https://www.armyrecognition.com/news/navy-news/2026/us-strikes-bulk-carrier-m-v-pacific-archer-in-gulf-of-oman-as-iran-naval-blockade-intensifies). This follows Washington's 18 November extension of the restrictions to third-country ships carrying Iranian-origin cargo.
 - Tehran's line: Supreme National Security Council secretary Mohsen Rezaei told CNN Iran is ready to inflict “the greatest economic crisis of the century” on the US and that “the new war will be prolonged” (https://x.com/i/status/2127292541665952208); he said Vice-President Vance signed the Islamabad MOU and Trump “tore it up” (https://x.com/i/status/2127305005824921833). Foreign Ministry spokesman Esmaeil Baghaei called US-supplied Starlink equipment “legitimate spoils” (@ClashReport https://x.com/i/status/2127343852247773376).
 
-**Background (CEAFE archive):** Hormuz appears in 283 @F_CEAFE posts: in February 2020 Germany sought an EU mission in the Strait (https://x.com/i/status/1229154750580613125), and in March 2026 oil passed $100 as tankers were attacked in the Gulf and the Strait (https://x.com/i/status/2032062752684933496); 270 of those posts date from 2026.
+Hormuz appears in 283 @F_CEAFE posts: in February 2020 Germany sought an EU mission in the Strait (https://x.com/i/status/1229154750580613125), and in March 2026 oil passed $100 as tankers were attacked in the Gulf and the Strait (https://x.com/i/status/2032062752684933496); 270 of those posts date from 2026.
 
 ## Italy: two Rheinmetall technicians killed in an attack on a base in Kuwait; Tehran asks what they were doing there
 

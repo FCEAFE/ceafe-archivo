@@ -1,9 +1,5 @@
 # Conflictos — 17 de noviembre de 2026
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** del 16 de noviembre de 2026, 18:54, al 17 de noviembre de 2026, 05:57, hora de Madrid (2026-11-16T17:54Z a 2026-11-17T04:57Z), a continuación de la edición de las 20:30
-- **Compiled from:** el informe diario de la sección Conflictos de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.
-
 > **ALERTA TEMPRANA**
 >
 > **Hechos observados / comunicados oficialmente**
@@ -28,11 +24,9 @@
 
 Serguéi Aksiónov, jefe de Crimea nombrado por Rusia, escribió en Telegram hacia la 01:34 hora local del 17 de noviembre que “el enemigo ha vuelto a atacar el puente de Crimea” y que el tráfico estaba cortado (difundido por TASS, agencia estatal rusa). Cuentas OSINT informaron de más de 15 impactos por la noche, varias oleadas después de medianoche e intenso fuego antiaéreo ruso. Un vídeo de Faytuks Network parece mostrar un movimiento estructural del tramo. Aún se desconoce el daño causado por los nuevos ataques. TWZ dice que no está claro, mientras que las imágenes de satélite tras el primer ataque del 16 de noviembre mostraban el arco de la carretera deformado, con una inclinación de unos 4,9 grados según las estimaciones, y la calzada dañada en al menos dos puntos. El Kremlin calificó ese daño de “menor”. Esa misma noche, drones ucranianos alcanzaron el complejo petroquímico Gazprom Neftekhim Salavat, en Baskortostán, en el interior de Rusia, y provocaron un incendio (Kyiv Independent).
 
-**Por qué importa a Europa.** El puente es el principal enlace por carretera y ferrocarril de Rusia con la Crimea ocupada y con su frente sur. Un corte duradero debilitaría a las fuerzas que amenazan la navegación frente a Rumanía y Bulgaria. Ucrania lo consigue sobre todo con drones de largo alcance propios, lo que demuestra que conviene financiar con dinero europeo armas de ataque fabricadas en Ucrania en lugar de esperar el permiso de EE. UU.
+El puente es el principal enlace por carretera y ferrocarril de Rusia con la Crimea ocupada y con su frente sur. Un corte duradero debilitaría a las fuerzas que amenazan la navegación frente a Rumanía y Bulgaria. Ucrania lo consigue sobre todo con drones de largo alcance propios, lo que demuestra que conviene financiar con dinero europeo armas de ataque fabricadas en Ucrania en lugar de esperar el permiso de EE. UU.
 
-**Qué vigilar.** Imágenes diurnas del tramo y del puente ferroviario; cifras del Ministerio de Defensa ruso sobre drones derribados; si Rusia cierra el canal de navegación Kerch–Yenikale. Cobertura anterior: ediciones de las 13:30 y las 20:30 del 16 de noviembre.
-
-**Fuentes**
+Imágenes diurnas del tramo y del puente ferroviario; cifras del Ministerio de Defensa ruso sobre drones derribados; si Rusia cierra el canal de navegación Kerch–Yenikale. Cobertura anterior: ediciones de las 13:30 y las 20:30 del 16 de noviembre.
 
 - [@FaytuksNetwork); (@shashj (1)](https://x.com/i/status/2122463622018273740)
 - [@FaytuksNetwork); (@shashj (2)](https://x.com/i/status/2122478132703965374)
@@ -53,11 +47,9 @@ Serguéi Aksiónov, jefe de Crimea nombrado por Rusia, escribió en Telegram hac
 
 Los ataques dañaron infraestructuras críticas y cortaron el agua y la calefacción en parte de la ciudad. Hubo también explosiones en Járkov, Zaporiyia (seis impactos, uno en una instalación industrial), Dnipró, Cherkasy, Smila (tres heridos) y Pavlogrado, y en la mañana del 17 de noviembre se oyeron más explosiones en Kiev (Kyiv Independent, Kyiv Post, BBC, France 24/Reuters). Horas antes, Zelenski había avisado de ataques inminentes y de un desarrollo de misiles norcoreanos “extremadamente peligroso”. Un alto cargo ucraniano dijo al FT que los misiles podrían proceder de Corea del Norte. El ISW consideró el 14 de noviembre que los ataques contra los puentes de Kiev pueden buscar partir la red eléctrica de la capital a lo largo del Dniéper.
 
-**Por qué importa a Europa.** Los tres millones de habitantes de Kiev dependen de ocho puentes sobre el Dniéper, y Rusia los ataca justo al empezar el invierno. La defensa antiaérea ucraniana depende mucho de interceptores estadounidenses escasos. El FMI cifra ya el agujero de financiación de Ucrania en 32.000–34.000 millones de dólares en 2027 (TASS, citando la revisión del FMI). Europa paga la mayor parte. Un nuevo tramo de 1.710 millones de euros del préstamo de apoyo a Ucrania de la UE, del que cerca del 40 % irá a material europeo según el Ministerio de Defensa ucraniano, va en la buena dirección: dinero europeo para defensa antiaérea y munición europeas.
+Los tres millones de habitantes de Kiev dependen de ocho puentes sobre el Dniéper, y Rusia los ataca justo al empezar el invierno. La defensa antiaérea ucraniana depende mucho de interceptores estadounidenses escasos. El FMI cifra ya el agujero de financiación de Ucrania en 32.000–34.000 millones de dólares en 2027 (TASS, citando la revisión del FMI). Europa paga la mayor parte. Un nuevo tramo de 1.710 millones de euros del préstamo de apoyo a Ucrania de la UE, del que cerca del 40 % irá a material europeo según el Ministerio de Defensa ucraniano, va en la buena dirección: dinero europeo para defensa antiaérea y munición europeas.
 
-**Qué vigilar.** Evaluación de daños en los puentes; confirmación o no de los misiles norcoreanos; entregas europeas de defensa antiaérea. Acción y reacción: los ataques a Kiev y al puente de Kerch se produjeron en la misma hora.
-
-**Fuentes**
+Evaluación de daños en los puentes; confirmación o no de los misiles norcoreanos; entregas europeas de defensa antiaérea. Acción y reacción: los ataques a Kiev y al puente de Kerch se produjeron en la misma hora.
 
 - [kyivindependent.com](https://kyivindependent.com/key-bridges-in-kyiv-struck-in-massive-russian-ballistic-missile-attack-across-ukraine/)
 - [kyivpost.com](https://www.kyivpost.com/post/90297)
@@ -76,11 +68,9 @@ Los ataques dañaron infraestructuras críticas y cortaron el agua y la calefacc
 
 El buque quedó inutilizado, con fuego en la sala de máquinas, y la tripulación está a salvo. Se suma al impacto de un proyectil a las 05:58 UTC del que informamos a las 13:30. La Armada iraní afirma que un cuarto petrolero en 24 horas chocó con una mina tras entrar en una “ruta restringida” con los sistemas de navegación apagados. UKMTO no ha confirmado ni la relación ni la causa. El portavoz del Ejército, general de brigada Mohammad Akraminia, dijo que el estrecho “solo se reabrirá aceptando las condiciones de Irán” (IRNA, medio estatal iraní). El ministro de Exteriores Araghchi viajó de Islamabad a Mascate para hablar de la navegación en Ormuz con el omaní Badr Al Busaidi, después de que varios países de la región apoyaran el alto el fuego de dos días propuesto por Teherán (Al Jazeera, Tasnim). En Washington, la CNN informó de que la inteligencia estadounidense cree que Irán prepara planes, aún preliminares, para atacar a altos cargos con una bomba sucia o un arma química. El vicepresidente Vance aseguró que la guerra no será “un compromiso de 10 o 15 años”, y un sondeo de Reuters/Ipsos sitúa el apoyo a la guerra en EE. UU. en el 31 %.
 
-**Por qué importa a Europa.** Europa paga la crisis de Ormuz con precios de la energía e inflación (según Euronews, la economía japonesa se estancó por ello), pero no tiene sitio en la mesa. El británico Andy Burnham dice que Londres apoya a los mediadores que buscan un acuerdo para acabar con la guerra de EE. UU. e Israel contra Irán y reabrir el estrecho. La UE como bloque no tiene un papel parecido, mientras Omán, Pakistán y China hacen de intermediarios. El enviado de China ante la ONU calificó de ilegal el ataque a las instalaciones nucleares iraníes (Tasnim).
+Europa paga la crisis de Ormuz con precios de la energía e inflación (según Euronews, la economía japonesa se estancó por ello), pero no tiene sitio en la mesa. El británico Andy Burnham dice que Londres apoya a los mediadores que buscan un acuerdo para acabar con la guerra de EE. UU. e Israel contra Irán y reabrir el estrecho. La UE como bloque no tiene un papel parecido, mientras Omán, Pakistán y China hacen de intermediarios. El enviado de China ante la ONU calificó de ilegal el ataque a las instalaciones nucleares iraníes (Tasnim).
 
-**Qué vigilar.** Identidad y bandera de los petroleros; resultado de la mediación omaní; respuesta de EE. UU. a las reivindicaciones sobre el MQM-170 y el MQ-1. Cobertura anterior: las tres ediciones del 16 de noviembre.
-
-**Fuentes**
+Identidad y bandera de los petroleros; resultado de la mediación omaní; respuesta de EE. UU. a las reivindicaciones sobre el MQM-170 y el MQ-1. Cobertura anterior: las tres ediciones del 16 de noviembre.
 
 - [ukmto.org](https://www.ukmto.org/-/media/ukmto/products/20261116-ukmto_warning_208-26.pdf)
 - [gcaptain.com](https://gcaptain.com/ukmto-reports-two-tanker-attacks-in-strait-of-hormuz/)
@@ -103,11 +93,9 @@ El buque quedó inutilizado, con fuego en la sala de máquinas, y la tripulació
 
 Es la primera violación de este tipo desde septiembre de 2024. El portavoz del Gobierno, Minoru Kihara, la calificó de “completamente inaceptable”, y el ministro de Defensa, Shinjiro Koizumi, prometió vigilar de cerca los movimientos militares rusos. Los aviones siguieron por el estrecho de Tsushima y entre Yonaguni y Taiwán. El Ministerio de Defensa taiwanés siguió a dos aviones militares rusos en su ADIZ, y Corea del Sur hizo despegar cazas cuando aviones rusos entraron en la KADIZ. Las relaciones entre Tokio y Moscú se han deteriorado tras la detención de un periodista japonés y la incautación de los activos rusos de Japan Tobacco. El vuelo se produjo en vísperas de la visita de Putin a China para APEC (18 y 19 de noviembre; Ministerio de Exteriores ruso).
 
-**Por qué importa a Europa.** Rusia demuestra que puede presionar a los aliados de EE. UU. en Asia a la vez que ataca Ucrania y hostiga el flanco de la OTAN en el mar Negro. La lección para Europa es que EE. UU. tiene que repartir sus fuerzas entre varios escenarios. Solo una defensa europea capaz de actuar por sí misma garantiza la seguridad de Europa.
+Rusia demuestra que puede presionar a los aliados de EE. UU. en Asia a la vez que ataca Ucrania y hostiga el flanco de la OTAN en el mar Negro. La lección para Europa es que EE. UU. tiene que repartir sus fuerzas entre varios escenarios. Solo una defensa europea capaz de actuar por sí misma garantiza la seguridad de Europa.
 
-**Qué vigilar.** Tipo de avión (Japón aún no lo ha publicado); posible explicación rusa; un eventual encuentro Takaichi–Putin en Shenzhen.
-
-**Fuentes**
+Tipo de avión (Japón aún no lo ha publicado); posible explicación rusa; un eventual encuentro Takaichi–Putin en Shenzhen.
 
 - [Kyodo](https://asia.nikkei.com/politics/defense/suspected-russian-aircraft-violate-japan-airspace-as-bilateral-ties-sour)
 - [Jiji](https://www.nippon.com/en/articles/-/57542)
@@ -124,11 +112,9 @@ Es la primera violación de este tipo desde septiembre de 2024. El portavoz del 
 
 Antes, el 16 de noviembre, se habían denunciado ataques en Saná (Bani al Hariz: un niño muerto y 11 heridos), Saada (un centro de acogida de migrantes), Taiz y Lahij. Son cifras de las autoridades de Saná que no pueden verificarse de forma independiente. Según Al Jazeera, los hutíes reivindican ya el control del estrecho de Bab el Mandeb. Las fuerzas del sur respaldadas por Arabia Saudí, las Brigadas de los Gigantes y el Escudo de la Nación anunciaron un “redespliegue” desde el aeropuerto de Dhubab hacia Jor Umaira y Lahij para proteger Adén. Los medios estatales iraníes lo presentan como una derrota saudí con “100 km liberados” (Tasnim). El portavoz hutí Yahya Saree ya había afirmado que cazas saudíes F-15 y Typhoon despegan para estos ataques desde Jamis Mushait y Taif.
 
-**Por qué importa a Europa.** Por Bab el Mandeb pasa, a través de Suez, el comercio de Europa con Asia. Si la costa yemení del estrecho queda en manos hutíes, los buques de la operación europea Aspides y las fuerzas desplegadas en Yibuti tendrán al lado una orilla hostil. Si lo que dice Saree es cierto, Typhoons de fabricación europea participan en la campaña saudí, lo que plantea problemas de control de exportaciones y de reputación para los socios del Eurofighter (Alemania, Reino Unido, Italia y España).
+Por Bab el Mandeb pasa, a través de Suez, el comercio de Europa con Asia. Si la costa yemení del estrecho queda en manos hutíes, los buques de la operación europea Aspides y las fuerzas desplegadas en Yibuti tendrán al lado una orilla hostil. Si lo que dice Saree es cierto, Typhoons de fabricación europea participan en la campaña saudí, lo que plantea problemas de control de exportaciones y de reputación para los socios del Eurofighter (Alemania, Reino Unido, Italia y España).
 
-**Qué vigilar.** Declaración saudí o de la coalición sobre los ataques a Saná; despliegue de Aspides; avisos a la navegación en Bab el Mandeb. Cobertura anterior: ediciones de las 07:30, 13:30 y 20:30 del 16 de noviembre.
-
-**Fuentes**
+Declaración saudí o de la coalición sobre los ataques a Saná; despliegue de Aspides; avisos a la navegación en Bab el Mandeb. Cobertura anterior: ediciones de las 07:30, 13:30 y 20:30 del 16 de noviembre.
 
 - [Saba, controlada por los hutíes (1)](https://www.saba.ye/ar/news3836316.htm)
 - [Saba, controlada por los hutíes (2)](https://www.saba.ye/en/news3835868.htm)

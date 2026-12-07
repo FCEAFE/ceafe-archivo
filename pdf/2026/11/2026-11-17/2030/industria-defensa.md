@@ -1,20 +1,14 @@
 # Defence Industry — 17 November 2026
 
-- **Section:** Defence Industry / Industria de Defensa
-- **Window covered:** Tuesday 17 November 2026, 06:00 to 18:58 Europe/Madrid (list posts read back to the last post seen by the 07:30 run)
-- **Compiled from:** the CEAFE Defence Industry section brief, the shared logs and @F_CEAFE posts.
-
 ## NATO starts the 11-nation Starlift launch programme, without France or the US
 
 **NATO began implementing Starlift, a multinational project to secure military satellite launches on commercial rockets from spaceports across NATO territory and South Korea.**
 
 Ten allies (Belgium, Canada, Finland, Germany, Italy, the Netherlands, Norway, Sweden, Turkey, the UK) and South Korea committed funding through the NATO Support and Procurement Agency (NSPA), agreed on the sidelines of the National Armaments Directors' meeting in late October. Four original participants, France, Hungary, Luxembourg and the United States, were not in the announcement; NATO gave no reason and disclosed no costs, according to Breaking Defense.
 
-**Why it matters for Europe.** Responsive launch is a gap Europe has long filled by buying SpaceX rides. Starlift could create demand for European small launchers and spaceports (Andøya in Norway, Spaceport Cornwall in the UK are named by Breaking Defense), but it is a NATO, not an EU, framework and includes South Korea; France, which owns Europe's main spaceport in Kourou, is absent. Read with topic 1, it shows the case for a European launch capability owned and procured by Europeans.
+Responsive launch is a gap Europe has long filled by buying SpaceX rides. Starlift could create demand for European small launchers and spaceports (Andøya in Norway, Spaceport Cornwall in the UK are named by Breaking Defense), but it is a NATO, not an EU, framework and includes South Korea; France, which owns Europe's main spaceport in Kourou, is absent. Read with topic 1, it shows the case for a European launch capability owned and procured by Europeans.
 
-**What to watch.** NSPA tender for launch services; whether French providers can bid.
-
-**Sources**
+NSPA tender for launch services; whether French providers can bid.
 
 - [X post 2122715781695729917](https://x.com/i/status/2122715781695729917)
 - [breakingdefense.com](https://breakingdefense.com/2026/11/nato-kicks-off-11-nation-starlift-satellite-launch-program/)
@@ -27,11 +21,9 @@ Ten allies (Belgium, Canada, Finland, Germany, Italy, the Netherlands, Norway, S
 
 Thales Alenia Space will build the whole system in-house, including the radar electronics and antenna. SAR-L will provide continuity with the L-band data Italy now gets from Argentina's SAOCOM satellites and complement the X-band COSMO-SkyMed constellation and Copernicus, for ground deformation, geological risks, civil protection and "territorial security". No contract value was published.
 
-**Why it matters for Europe.** It is a European-built sovereign Earth-observation asset with security uses, supplied entirely by a Franco-Italian company, and it ends a reliance on a non-European (Argentine) source for L-band data. Italy now has X-band (COSMO-SkyMed), and will have L-band, alongside Copernicus C-band.
+It is a European-built sovereign Earth-observation asset with security uses, supplied entirely by a Franco-Italian company, and it ends a reliance on a non-European (Argentine) source for L-band data. Italy now has X-band (COSMO-SkyMed), and will have L-band, alongside Copernicus C-band.
 
-**What to watch.** launch date and launcher choice (a Vega C would close the loop with topic 1).
-
-**Sources**
+Launch date and launcher choice (a Vega C would close the loop with topic 1).
 
 - [X post 2122701723395399762](https://x.com/i/status/2122701723395399762)
 - [thalesaleniaspace.com](https://www.thalesaleniaspace.com/en/press-releases/thales-alenia-space-develop-l-band-synthetic-aperture-radar-satellite-italian-space)
@@ -48,9 +40,7 @@ Thales Alenia Space will build the whole system in-house, including the radar el
 - **South Africa:** MBDA and Milkor signed an MoU (at AAD 2026, Pretoria) to integrate MBDA missiles on the Milkor 380 MALE drone, shown with two Sea Venom/ANL anti-ship missiles (120 kg, 30 kg warhead, up to 30 km). It is a framework, not a contract; integration, firing trials and export approvals remain (Military Africa, defenceWeb).
 - **France:** MBDA and the French atomic and alternative energies commission (CEA) presented IRRIS, an infrared-scene test system described as "sovereign and ITAR-free".
 
-**Why it matters for Europe.** European weapons win export markets where US, Turkish and Chinese suppliers compete (Military Africa notes African armed drones come mostly from Türkiye and China), and an ITAR-free product means no US veto on re-export. The India deal also shows how far co-production now goes: European firms are expected to transfer production, as US firms do in Poland (topic 6).
-
-**Sources**
+European weapons win export markets where US, Turkish and Chinese suppliers compete (Military Africa notes African armed drones come mostly from Türkiye and China), and an ITAR-free product means no US veto on re-export. The India deal also shows how far co-production now goes: European firms are expected to transfer production, as US firms do in Poland (topic 6).
 
 - [X post 2122655138116427788](https://x.com/i/status/2122655138116427788)
 - [fincantieri.com](https://www.fincantieri.com/en/newsroom/press-releases/2026/fincantieri-wass-submarine-system-and-bharat-dynamics-limited-sign-agreement-to-support-indian-underwater-defense-capabilities)
@@ -70,11 +60,9 @@ Thales Alenia Space will build the whole system in-house, including the radar el
 
 It is one of eight Lockheed Martin commitments (plus five by Raytheon, about 1bn złoty in total) attached to Poland's purchase of six more Patriot batteries (48 launchers), LTAMDS radars and up to 644 PAC-3 MSE missiles, according to Portal Obronny and defence24. @F_CEAFE reposted the announcement.
 
-**Why it matters for Europe.** Offsets are the consolation prize of buying American: some know-how stays in Poland, but the system, its source codes, upgrades and export permissions stay in the US. The European alternative existed: the Franco-Italian SAMP/T NG (Eurosam: MBDA and Thales), with Aster interceptors made in Europe. The same day, Germany's minister Pistorius said Germany and Norway will jointly buy a further package of US weapons for Ukraine (repost by @F_CEAFE of @GermanyNATO, https://x.com/i/status/2122658548798660659), another case of European money flowing to US industry. Israel's Elbit, a major supplier to European armies, also reported a record $33bn backlog and 17% revenue growth in Q3 (https://x.com/i/status/2122584225605943500).
+Offsets are the consolation prize of buying American: some know-how stays in Poland, but the system, its source codes, upgrades and export permissions stay in the US. The European alternative existed: the Franco-Italian SAMP/T NG (Eurosam: MBDA and Thales), with Aster interceptors made in Europe. The same day, Germany's minister Pistorius said Germany and Norway will jointly buy a further package of US weapons for Ukraine (repost by @F_CEAFE of @GermanyNATO, https://x.com/i/status/2122658548798660659), another case of European money flowing to US industry. Israel's Elbit, a major supplier to European armies, also reported a record $33bn backlog and 17% revenue growth in Q3 (https://x.com/i/status/2122584225605943500).
 
-**What to watch.** Patriot dependence thread ([2026-11-16_0730.md](2026-11-16_0730.md), [2026-11-16_2030.md](2026-11-16_2030.md)); CARD's long-range interceptor family (topic 2).
-
-**Sources**
+Patriot dependence thread ([2026-11-16_0730.md](2026-11-16_0730.md), [2026-11-16_2030.md](2026-11-16_2030.md)); CARD's long-range interceptor family (topic 2).
 
 - [X post 2122685864148865296](https://x.com/i/status/2122685864148865296)
 - [defence24.pl](https://defence24.pl/przemysl/lockheed-martin-i-mesko-pracuja-nad-programem-wisla-firma-o-postepach)

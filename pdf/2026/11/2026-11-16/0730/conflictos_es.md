@@ -1,9 +1,5 @@
 # Conflictos — 16 de noviembre de 2026
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** 15–16 de noviembre de 2026
-- **Compiled from:** el informe diario de la sección Conflictos de CEAFE, los registros compartidos y las publicaciones de @F_CEAFE.
-
 > **ALERTA TEMPRANA**
 >
 > **Hechos observados o comunicados oficialmente**
@@ -30,11 +26,9 @@ En el mar, la Armada de la Guardia Revolucionaria, a través de Tasnim (medio af
 
 En el plano diplomático y político, el presidente del Parlamento, Mohammad-Baqer Qalibaf, afirmó que Teherán «no aceptará un estado prolongado de ni guerra ni paz» y exigió a EE. UU. que acepte el plan iraní de siete puntos. El ministro de Exteriores, Abbas Araghchi, llegó a Islamabad para la reunión ministerial de la ECO (IRNA) y seguirá viaje a Omán (CGTN). El portavoz de Exteriores, Esmail Baghaei, rechazó la exigencia alemana de que Irán deje de enriquecer uranio (Al Jazeera, compartido por @F_CEAFE). La Guardia Revolucionaria se enfrentó además al grupo kurdo PJAK cerca de la frontera iraquí; el PJAK dijo que murió uno de sus combatientes (AP). @F_CEAFE compartió un análisis de 60 Minutes según el cual Irán ha alcanzado al menos 31 instalaciones militares y diplomáticas de EE. UU. desde el inicio de la guerra.
 
-**Por qué importa a Europa.** Europa paga en petróleo, GNL y fletes una guerra que no dirige, y su único papel son declaraciones como la exigencia alemana sobre el enriquecimiento y aportaciones navales sueltas de algunos países. Tres portaaviones estadounidenses frente a un puñado de comunicados europeos reflejan la distancia entre lo expuesta que está Europa y su capacidad real de influir.
+Europa paga en petróleo, GNL y fletes una guerra que no dirige, y su único papel son declaraciones como la exigencia alemana sobre el enriquecimiento y aportaciones navales sueltas de algunos países. Tres portaaviones estadounidenses frente a un puñado de comunicados europeos reflejan la distancia entre lo expuesta que está Europa y su capacidad real de influir.
 
-**Qué vigilar.** Posible comunicado del CENTCOM sobre Bandar Lengeh y Sirik, y respuesta de la Guardia Revolucionaria contra bases del Golfo. Vigilar la confirmación de los ataques a petroleros por parte de la UKMTO y el JMIC, las conversaciones de Araghchi en Mascate y el punto sobre Irán en la agenda de Shenzhen del 19 de noviembre.
-
-**Fuentes**
+Posible comunicado del CENTCOM sobre Bandar Lengeh y Sirik, y respuesta de la Guardia Revolucionaria contra bases del Golfo. Vigilar la confirmación de los ataques a petroleros por parte de la UKMTO y el JMIC, las conversaciones de Araghchi en Mascate y el punto sobre Irán en la agenda de Shenzhen del 19 de noviembre.
 
 - [@EricSchmittNYT vía @shashj (1)](https://x.com/i/status/2122063488436555926)
 - [@EricSchmittNYT vía @shashj (2)](https://www.nytimes.com/2026/11/15/world/middleeast/bahrain-iran-israel.html)
@@ -59,11 +53,9 @@ Reuters lo describe como el aparente final de una contraofensiva de seis semanas
 
 Los hutíes también han intensificado sus ataques contra Arabia Saudí. Su portavoz militar, Yahya Saree, se atribuyó el lanzamiento de dos misiles balísticos contra el aeropuerto internacional Rey Jalid de Riad y el distrito financiero Rey Abdalá, de drones contra las estaciones de bombeo 5 y 6 del oleoducto Este–Oeste y de seis misiles balísticos contra fuerzas de la coalición en Lahj. Son afirmaciones hutíes. La coalición dijo haber interceptado un dron sobre la región de Medina, y Reuters informó de caídas en las bolsas del Golfo. Saree afirmó que la aviación saudí llevó a cabo 75 bombardeos en 24 horas. El CICR confirmó que los hutíes liberaron de forma unilateral a 600 detenidos en Saná, al margen del acuerdo de Estocolmo. La embajada de EE. UU. advirtió a los estadounidenses en Baréin de posibles ataques de los hutíes respaldados por Irán.
 
-**Por qué importa a Europa.** Si los hutíes controlan las dos orillas del estrecho de Bab el Mandeb, el tráfico de Suez hacia los puertos europeos sigue siendo rehén, y la misión de la propia UE en el mar Rojo (EUNAVFOR Aspides) opera en un entorno más difícil. La presencia diaria denunciada de un avión cisterna británico en apoyo de la campaña aérea saudí es una implicación militar europea con muy poca visibilidad parlamentaria.
+Si los hutíes controlan las dos orillas del estrecho de Bab el Mandeb, el tráfico de Suez hacia los puertos europeos sigue siendo rehén, y la misión de la propia UE en el mar Rojo (EUNAVFOR Aspides) opera en un entorno más difícil. La presencia diaria denunciada de un avión cisterna británico en apoyo de la campaña aérea saudí es una implicación militar europea con muy poca visibilidad parlamentaria.
 
-**Qué vigilar.** Si los hutíes avanzan sobre Adén o se detienen para consolidar posiciones; los movimientos militares y diplomáticos de Riad; cualquier declaración hutí sobre la navegación por el estrecho (dicen que solo atacarán buques saudíes); y el despliegue de Aspides.
-
-**Fuentes**
+Si los hutíes avanzan sobre Adén o se detienen para consolidar posiciones; los movimientos militares y diplomáticos de Riad; cualquier declaración hutí sobre la navegación por el estrecho (dicen que solo atacarán buques saudíes); y el despliegue de Aspides.
 
 - [france24.com](https://www.france24.com/en/middle-east/20261115-yemen-houthis-advance-to-within-60-kilometres-of-aden-military-sources-say)
 - [bbc.com](https://www.bbc.com/news/articles/cqvg2xgyvnjpo)
@@ -84,11 +76,9 @@ Los hutíes también han intensificado sus ataques contra Arabia Saudí. Su port
 
 El carguero Larissa 1 había sido alcanzado el 13 de noviembre. Las tripulaciones apagaron los incendios y no hubo heridos (Ministerio de Defensa rumano, Reuters). El primer ministro, Luca Niculescu, calificó los ataques de «inaceptables» y de violación del derecho internacional, y los atribuyó al «deterioro de la seguridad causado por la guerra de Rusia contra Ucrania», sin señalar al autor. El ministro de Defensa, Ștefan-Radu Oprea, anunció que pedirá a los aliados en Bruselas aviones de vigilancia y equipos antidrones, y que Thales adelantará la entrega de los radares Gap Filler. Reuters recuerda que Rusia niega atacar a los vecinos de Ucrania. El canal de Telegram del Ministerio de Defensa ruso afirmó el 15 de noviembre haber atacado «instalaciones de infraestructura portuaria y buques utilizados en interés de las Fuerzas Armadas de Ucrania». Según Maritime Executive, Rusia ha reivindicado ataques contra 15 buques vinculados a Ucrania en la última semana.
 
-**Por qué importa a Europa.** Son ataques en aguas territoriales de un Estado miembro de la UE y de la OTAN, sobre la ruta Danubio–mar Negro que Ucrania usa para exportar. Ponen a prueba la capacidad de los europeos para defender sus propias rutas marítimas. Un avión francés y radares de Thales son una respuesta europea, pero Europa sigue sin una capacidad común de vigilancia marítima y defensa antidrones en el mar Negro.
+Son ataques en aguas territoriales de un Estado miembro de la UE y de la OTAN, sobre la ruta Danubio–mar Negro que Ucrania usa para exportar. Ponen a prueba la capacidad de los europeos para defender sus propias rutas marítimas. Un avión francés y radares de Thales son una respuesta europea, pero Europa sigue sin una capacidad común de vigilancia marítima y defensa antidrones en el mar Negro.
 
-**Qué vigilar.** Las reuniones de ministros de Defensa de la OTAN y la UE en Bruselas los días 17 y 18 de noviembre, una posible atribución por parte de Bucarest y las posiciones de Bulgaria y Turquía.
-
-**Fuentes**
+Las reuniones de ministros de Defensa de la OTAN y la UE en Bruselas los días 17 y 18 de noviembre, una posible atribución por parte de Bucarest y las posiciones de Bulgaria y Turquía.
 
 - [Reuters](https://www.nbcnews.com/world/europe/three-ships-struck-drones-black-sea-romanian-shipping-canal-rcna609077)
 - [politico.eu](https://www.politico.eu/article/romanian-pm-condemns-unacceptable-drone-strikes-black-sea-ships/)
@@ -108,11 +98,9 @@ El personal de seguridad y la policía lo impidieron. Fueron detenidos ocho resi
 
 La respuesta rusa: la portavoz de Exteriores, María Zajárova, dijo a TASS que Moscú «verificará todo esto para ver si es cierto», pero que, si Estonia cierra de verdad la frontera, sería «un nuevo arrebato de rusofobia agresiva y desenfrenada» (según AFP y Delfi, que citan a TASS). Rusia no respondió a la acusación contra el GRU. En el canal de Telegram del Ministerio de Exteriores no había nada al respecto en el momento de la consulta.
 
-**Por qué importa a Europa.** Los fabricantes europeos de defensa que abastecen a Ucrania son objetivo en suelo de la UE, y ya es la segunda empresa estonia de drones o robótica. Proteger la base industrial y coordinar la respuesta (Finlandia, Letonia y Lituania fueron informadas) es una tarea europea común, no solo nacional.
+Los fabricantes europeos de defensa que abastecen a Ucrania son objetivo en suelo de la UE, y ya es la segunda empresa estonia de drones o robótica. Proteger la base industrial y coordinar la respuesta (Finlandia, Letonia y Lituania fueron informadas) es una tarea europea común, no solo nacional.
 
-**Qué vigilar.** Las decisiones del Consejo de Asuntos Exteriores del 16 de noviembre, un comunicado formal del Ministerio de Exteriores ruso, lo que revele la investigación sobre cómo se reclutó al grupo y si Letonia o Finlandia adoptan medidas parecidas.
-
-**Fuentes**
+Las decisiones del Consejo de Asuntos Exteriores del 16 de noviembre, un comunicado formal del Ministerio de Exteriores ruso, lo que revele la investigación sobre cómo se reclutó al grupo y si Letonia o Finlandia adoptan medidas parecidas.
 
 - [vm.ee](https://www.vm.ee/en/news/foreign-minister-tsahkna-estonia-close-road-border-crossings-russia)
 - [politico.eu](https://www.politico.eu/article/estonia-accuses-russia-of-attempted-arson-attack-on-drone-maker/)
@@ -132,11 +120,9 @@ Son afirmaciones ucranianas que no se han verificado de forma independiente. El 
 
 En cuanto a las dependencias: tras la queja de Zelenski de que los límites de velocidad de Starshield entorpecen a los drones interceptores (véase el informe del 15 de noviembre), un comandante ucraniano, Kyrylo Veres (Brigada K-2), advirtió de que si Rusia despliega la constelación «Rassvet» de 347 satélites que prepara, «será el fin para nosotros». La cita la difundió @HavryshkoMarta y aún no se ha contrastado con la entrevista original. Zelenski anunció además una revisión de las coaliciones de apoyo a Ucrania para ver «cuáles cumplen de verdad su función y cuáles son cascarones vacíos».
 
-**Por qué importa a Europa.** La defensa aérea ucraniana depende del servicio de satélites de una empresa estadounidense cuyos límites Kiev no controla, mientras Rusia construye su propia constelación. Es el mejor argumento a favor de IRIS² y de las comunicaciones militares por satélite soberanas europeas, y para no repetir esa dependencia en las fuerzas europeas.
+La defensa aérea ucraniana depende del servicio de satélites de una empresa estadounidense cuyos límites Kiev no controla, mientras Rusia construye su propia constelación. Es el mejor argumento a favor de IRIS² y de las comunicaciones militares por satélite soberanas europeas, y para no repetir esa dependencia en las fuerzas europeas.
 
-**Qué vigilar.** Confirmación de paradas en refinerías rusas a partir de datos rusos o del sector, cualquier decisión de SpaceX o de EE. UU. sobre los límites de Starshield y las fechas de lanzamiento de Rassvet.
-
-**Fuentes**
+Confirmación de paradas en refinerías rusas a partir de datos rusos o del sector, cualquier decisión de SpaceX o de EE. UU. sobre los límites de Starshield y las fechas de lanzamiento de Rassvet.
 
 - [@F_CEAFE comparte a @clashreport](https://x.com/i/status/2122082673250460095)
 - [@KyivIndependent](https://x.com/i/status/2121973432073982369)

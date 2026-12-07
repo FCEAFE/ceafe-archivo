@@ -1,9 +1,5 @@
 # Conflicts — 17 November 2026
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** 16 November 2026, 18:54 to 17 November 2026, 05:57 Europe/Madrid (2026-11-16T17:54Z to 2026-11-17T04:57Z), continuing from the 20:30 edition
-- **Compiled from:** the CEAFE Conflicts section brief, the shared logs and @F_CEAFE posts.
-
 > **EARLY WARNING**
 >
 > **Observed / officially reported**
@@ -28,11 +24,9 @@
 
 Sergey Aksyonov, the Russian-installed head of Crimea, said on Telegram at about 01:34 local time on 17 November that “the enemy attacked the Crimean Bridge again” and that traffic was suspended (relayed by TASS, Russian state agency). OSINT accounts reported more than 15 strikes in the evening, several waves after midnight and intense Russian air-defence fire; a Faytuks Network clip appears to show structural movement of the span. The damage from the new strikes is not yet known: TWZ says it is unclear, while satellite imagery after the first strike on 16 November showed a deformed road arch, reportedly tilted about 4.9 degrees, and damaged roadway in at least two places. The Kremlin called the earlier damage “minor”. Overnight, Ukrainian drones also hit the Gazprom Neftekhim Salavat petrochemical complex in Bashkortostan, deep inside Russia, causing a fire (Kyiv Independent).
 
-**Why it matters for Europe.** The bridge is Russia's main road and rail link to occupied Crimea and its southern front. A lasting cut would weaken the forces that threaten Black Sea shipping off Romania and Bulgaria. Ukraine is doing this mostly with its own long-range drones, which shows the value of European funding for Ukrainian-made strike weapons over waiting for US permission.
+The bridge is Russia's main road and rail link to occupied Crimea and its southern front. A lasting cut would weaken the forces that threaten Black Sea shipping off Romania and Bulgaria. Ukraine is doing this mostly with its own long-range drones, which shows the value of European funding for Ukrainian-made strike weapons over waiting for US permission.
 
-**What to watch.** Daylight imagery of the span and rail section; Russian MoD figures on drones downed; whether Russia shuts the Kerch–Yenikale shipping channel. Earlier coverage: 13:30 and 20:30 editions of 16 November.
-
-**Sources**
+Daylight imagery of the span and rail section; Russian MoD figures on drones downed; whether Russia shuts the Kerch–Yenikale shipping channel. Earlier coverage: 13:30 and 20:30 editions of 16 November.
 
 - [X post 2122463622018273740](https://x.com/i/status/2122463622018273740)
 - [@FaytuksNetwork](https://x.com/i/status/2122478132703965374)
@@ -53,11 +47,9 @@ Sergey Aksyonov, the Russian-installed head of Crimea, said on Telegram at about
 
 Explosions were also reported in Kharkiv, Zaporizhzhia (six strikes, an industrial site hit), Dnipro, Cherkasy, Smila (three injured) and Pavlohrad, and further blasts were heard in Kyiv on the morning of 17 November (Kyiv Independent, Kyiv Post, BBC, France 24/Reuters). Zelensky had warned hours earlier of imminent strikes and of “extremely dangerous” North Korean missile development; a senior Ukrainian official told the FT the missiles used may have come from North Korea. ISW assessed on 14 November that strikes on Kyiv's bridges may aim to split the capital's power grid along the Dnipro.
 
-**Why it matters for Europe.** Kyiv's three million residents depend on eight Dnipro bridges, and Russia is now targeting them as winter starts. Ukraine's air defence relies heavily on scarce US interceptors; the IMF now puts Ukraine's funding gap at $32–34 billion in 2027 (TASS, citing the IMF review). Europe is paying for most of it. A new €1.71 billion tranche of the EU's Ukraine Support Loan, with about 40% for European-made items according to Ukraine's MoD, shows the right direction: European money for European air defence and ammunition.
+Kyiv's three million residents depend on eight Dnipro bridges, and Russia is now targeting them as winter starts. Ukraine's air defence relies heavily on scarce US interceptors; the IMF now puts Ukraine's funding gap at $32–34 billion in 2027 (TASS, citing the IMF review). Europe is paying for most of it. A new €1.71 billion tranche of the EU's Ukraine Support Loan, with about 40% for European-made items according to Ukraine's MoD, shows the right direction: European money for European air defence and ammunition.
 
-**What to watch.** Damage assessment of the bridges; any confirmation of North Korean missiles; EU air-defence deliveries. Linked action–reaction: the Kyiv strikes and the Kerch strikes came within the same hour.
-
-**Sources**
+Damage assessment of the bridges; any confirmation of North Korean missiles; EU air-defence deliveries. Linked action–reaction: the Kyiv strikes and the Kerch strikes came within the same hour.
 
 - [kyivindependent.com](https://kyivindependent.com/key-bridges-in-kyiv-struck-in-massive-russian-ballistic-missile-attack-across-ukraine/)
 - [kyivpost.com](https://www.kyivpost.com/post/90297)
@@ -76,11 +68,9 @@ Explosions were also reported in Kharkiv, Zaporizhzhia (six strikes, an industri
 
 That follows the 05:58 UTC projectile strike covered at 13:30. Iran's Navy claims a fourth tanker in 24 hours struck a mine after entering a “restricted route” with its navigation systems off; UKMTO has not confirmed the link or the cause. Army spokesman Brig. Gen. Mohammad Akraminia said the strait “will only be reopened by accepting Iran's conditions” (IRNA, Iranian state media). Foreign Minister Araghchi travelled from Islamabad to Muscat for talks with Oman's Badr Al-Busaidi on navigation in Hormuz, after regional support for Tehran's proposed two-day ceasefire (Al Jazeera, Tasnim). In Washington, CNN reported US intelligence that Iran is developing preliminary plans to target senior officials with a dirty bomb or chemical weapon; officials stressed the plotting appears preliminary. Vice President Vance said the war will not become a “10 or 15 year commitment”, and a Reuters/Ipsos poll puts US support for the war at 31%.
 
-**Why it matters for Europe.** Europe pays for the Hormuz crisis through energy prices and inflation (Euronews reports Japan's economy stalled because of it) but has no seat at the table. The UK's Andy Burnham says London supports mediators seeking a deal to end the US-Israel war on Iran and reopen the strait. The EU as a bloc has no comparable role, while Oman, Pakistan and China act as intermediaries; China's UN envoy called the attack on Iranian nuclear sites illegal (Tasnim).
+Europe pays for the Hormuz crisis through energy prices and inflation (Euronews reports Japan's economy stalled because of it) but has no seat at the table. The UK's Andy Burnham says London supports mediators seeking a deal to end the US-Israel war on Iran and reopen the strait. The EU as a bloc has no comparable role, while Oman, Pakistan and China act as intermediaries; China's UN envoy called the attack on Iranian nuclear sites illegal (Tasnim).
 
-**What to watch.** Identity and flag of the tankers; Oman mediation outcome; US response to the MQM-170 and MQ-1 claims. Earlier coverage: all three 16 November editions.
-
-**Sources**
+Identity and flag of the tankers; Oman mediation outcome; US response to the MQM-170 and MQ-1 claims. Earlier coverage: all three 16 November editions.
 
 - [ukmto.org](https://www.ukmto.org/-/media/ukmto/products/20261116-ukmto_warning_208-26.pdf)
 - [gcaptain.com](https://gcaptain.com/ukmto-reports-two-tanker-attacks-in-strait-of-hormuz/)
@@ -103,11 +93,9 @@ That follows the 05:58 UTC projectile strike covered at 13:30. Iran's Navy claim
 
 Chief Cabinet Secretary Minoru Kihara called it “completely unacceptable” and Defence Minister Shinjiro Koizumi promised close watch of Russian military movements. The aircraft continued through the Tsushima Strait and between Yonaguni and Taiwan; Taiwan's MND tracked two Russian military aircraft through its ADIZ, and South Korea scrambled fighters after Russian aircraft entered the KADIZ. Relations between Tokyo and Moscow have soured after a Japanese journalist's arrest and the seizure of Japan Tobacco's Russian assets, and the flight came on the eve of Putin's visit to China for APEC (18–19 November; Russian MFA).
 
-**Why it matters for Europe.** Russia is showing it can pressure US allies in Asia at the same time as it attacks Ukraine and harasses NATO's Black Sea flank. For Europe, the lesson is that the US must spread its forces across several theatres. Only a European defence able to act alone can guarantee Europe's own security.
+Russia is showing it can pressure US allies in Asia at the same time as it attacks Ukraine and harasses NATO's Black Sea flank. For Europe, the lesson is that the US must spread its forces across several theatres. Only a European defence able to act alone can guarantee Europe's own security.
 
-**What to watch.** Aircraft type (Japan has not yet published it); any Russian explanation; a possible Takaichi–Putin meeting in Shenzhen.
-
-**Sources**
+Aircraft type (Japan has not yet published it); any Russian explanation; a possible Takaichi–Putin meeting in Shenzhen.
 
 - [Kyodo](https://asia.nikkei.com/politics/defense/suspected-russian-aircraft-violate-japan-airspace-as-bilateral-ties-sour)
 - [Jiji](https://www.nippon.com/en/articles/-/57542)
@@ -124,11 +112,9 @@ Chief Cabinet Secretary Minoru Kihara called it “completely unacceptable” an
 
 These figures come from the Sanaa authorities and cannot be verified independently. Al Jazeera reports the Houthis now claim control of the Bab al-Mandab Strait, while Saudi-backed southern forces, the Giants Brigades and Nation's Shield announced a “redeployment” from Dhubab airport toward Khor Umayra and Lahj to protect Aden. Iranian state media present it as a Saudi defeat with “100 km liberated” (Tasnim). Houthi spokesman Yahya Saree earlier claimed Saudi F-15 and Typhoon jets fly the raids from Khamis Mushait and Taif.
 
-**Why it matters for Europe.** Bab al-Mandab carries Europe's trade with Asia through Suez. Losing its Yemeni coast to the Houthis would put EU Aspides ships and Djibouti-based forces next to a hostile shore. If Saree's claim is right, European-built Typhoons are part of the Saudi campaign, which raises export-control and reputational questions for the Eurofighter partners (Germany, the UK, Italy and Spain).
+Bab al-Mandab carries Europe's trade with Asia through Suez. Losing its Yemeni coast to the Houthis would put EU Aspides ships and Djibouti-based forces next to a hostile shore. If Saree's claim is right, European-built Typhoons are part of the Saudi campaign, which raises export-control and reputational questions for the Eurofighter partners (Germany, the UK, Italy and Spain).
 
-**What to watch.** Saudi or coalition statement on the Sanaa strikes; Aspides posture; shipping notices for Bab al-Mandab. Earlier coverage: 16 November, 07:30, 13:30 and 20:30.
-
-**Sources**
+Saudi or coalition statement on the Sanaa strikes; Aspides posture; shipping notices for Bab al-Mandab. Earlier coverage: 16 November, 07:30, 13:30 and 20:30.
 
 - [saba.ye](https://www.saba.ye/ar/news3836316.htm)
 - [Saba, Houthi-run](https://www.saba.ye/en/news3835868.htm)

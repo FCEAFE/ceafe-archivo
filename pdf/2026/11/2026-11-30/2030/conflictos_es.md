@@ -1,12 +1,8 @@
 # Conflictos / Conflicts — 30 de noviembre de 2026, edición de las 20:30
 
-- **Sección:** Conflictos / Conflicts
-- **Periodo cubierto:** desde las 13:00 aprox. hasta las 19:30 aprox. del lunes 30 de noviembre, hora de Madrid: todo lo nuevo desde la edición de las 14:30.
-- **Elaborado a partir de:** los informes de sección de CEAFE, las publicaciones y reposts de @F_CEAFE y el archivo de CEAFE en X.
-
 ## Actualización: Ormuz: se informa de una salva antibuque récord y de ataques de EE. UU. en el sur de Irán
 
-- Véase Alerta temprana. Afirmaciones OSINT (sin verificar) de un lanzamiento masivo de misiles antibuque por la Armada del CGRI y de ataques de EE. UU. contra puntos costeros, incluido Chabahar (https://x.com/i/status/2127459586462405087 ; https://x.com/i/status/2127460536006636002). Antes, @FotrosYadegaar informó de lanzamientos de misiles en el sur de Irán, «o pruebas o rumbo a objetivos en el estrecho de Ormuz» (https://x.com/i/status/2127446662024925385).
+- Véase Alerta temprana. Afirmaciones OSINT (sin verificar) de un lanzamiento masivo de misiles antibuque por la Armada del CGRI y de ataques de EE. UU. contra puntos costeros, incluido Chabahar (https://x.com/i/status/2127459586462405087; https://x.com/i/status/2127460536006636002). Antes, @FotrosYadegaar informó de lanzamientos de misiles en el sur de Irán, «o pruebas o rumbo a objetivos en el estrecho de Ormuz» (https://x.com/i/status/2127446662024925385).
 - Versión de Teherán: el portavoz del CGRI Hossein Mohebi asegura que Irán dejó «inutilizables» las bases de EE. UU. en la región y que EE. UU. e Israel no lograron sus objetivos (Al Jazeera, https://x.com/i/status/2127450081565532227). Reuters: Teherán prevé cortes eléctricos diarios por escasez de energía (https://x.com/i/status/2127458945220440154) y califica de «botín legítimo» los terminales Starlink incautados, sin aclarar su presunto uso militar (https://x.com/i/status/2127422559608090654).
 - Dentro de Irán: Al Jazeera informa de una reorganización del aparato de seguridad (https://x.com/i/status/2127431610912092542); una cuenta sin verificar afirma que el líder supremo Mojtaba Jamenei ordenó reformar los servicios de inteligencia y que el Parlamento aprobó en primera instancia un proyecto que permitiría un ministro de Inteligencia no clérigo (https://x.com/i/status/2127460109848883264).
 
@@ -35,4 +31,3 @@
 - Sur del Líbano: se informa de avances israelíes pese al alto el fuego (fuente partidista, https://x.com/i/status/2127376281750913395).
 - **Actualización: Espacio / contraespacio:** Janes: el Gobierno alemán se toma «muy en serio» los informes de que Rusia podría lanzar un satélite con carga nuclear antes de fin de 2026 (portavoz Kornelius, 23 de noviembre, https://x.com/i/status/2127425420240810114). Un astronauta paquistaní ha regresado de la estación china Tiangong (CGTN, medio estatal, https://x.com/i/status/2127417368779608200).
 - **Asia:** Patrullas «de aplicación de la ley» de la Guardia Costera china cerca de Kinmen y al este de Taiwán el 30 de noviembre (https://x.com/i/status/2127435256043032808); el referéndum taiwanés para abolir la política de «patria sin energía nuclear» sale adelante según resultados preliminares (https://x.com/i/status/2127455118131925096). Kim Jong-un hará su segunda visita a China en pocos meses (AFP, https://x.com/i/status/2127440320887730434).
-

@@ -1,17 +1,12 @@
 # Conflictos — 25 de noviembre de 2026, edición de las 20:30
 
-- **Sección:** Conflictos / Conflicts
-- **Periodo cubierto:** miércoles 25 de noviembre, de las 13:30 a las 20:00 aprox. (hora de Madrid): todo lo nuevo desde la edición de las 14:30.
-- **Elaborado a partir de:** el informe de la sección Conflictos de CEAFE, las publicaciones de @F_CEAFE y el archivo de CEAFE en X.
-
 ## Actualización: guerra de Irán — Teherán afirma que varios petroleros chocaron con minas en Ormuz y exige un paso «coordinado»
 
 La Armada iraní asegura que un petrolero chocó con una mina naval al este del estrecho de Ormuz y se incendió, tras ignorar supuestamente los avisos y apagar su transpondedor (Al Jazeera English, https://x.com/i/status/2125607765234106736). Según Reuters, Irán afirma que varios buques chocaron con minas y les advierte que coordinen su paso (https://x.com/i/status/2125620778058055951). La Armada de la Guardia Revolucionaria habló de dos petroleros «ilegales» en llamas y difundió imágenes de un dron (https://x.com/i/status/2125568864217936305). El secretario del Tesoro de EE. UU., Scott Bessent, sostiene que Irán no ha cargado ni un solo petrolero desde que Washington lanzó la «Operación Economic Outcast» en agosto (Al Jazeera English, https://x.com/i/status/2125608823326945706). En Washington, la CNN atribuye en parte a la guerra de Irán la subida de la inflación de octubre (vía @atrupar, https://x.com/i/status/2125625301686276125).
 
+Las minas en Ormuz son un hilo recurrente del archivo de CEAFE: informaciones sobre el minado iraní del corredor omaní meridional respaldado por EE. UU. (27 sep. 2026) y la afirmación de la Armada del CGRI de que dos superpetroleros se incendiaron tras chocar con minas en el sur del estrecho (Al Jazeera, 19 nov. 2026).
 
-**Antecedentes (archivo de CEAFE):** Las minas en Ormuz son un hilo recurrente del archivo de CEAFE: informaciones sobre el minado iraní del corredor omaní meridional respaldado por EE. UU. (27 sep. 2026) y la afirmación de la Armada del CGRI de que dos superpetroleros se incendiaron tras chocar con minas en el sur del estrecho (Al Jazeera, 19 nov. 2026).
-
-**Por qué importa a Europa:** una amenaza de minas declarada en Ormuz afecta directamente al suministro energético europeo y a los seguros marítimos; Europa no tiene allí una presencia propia de medidas contra minas bajo bandera común.
+Una amenaza de minas declarada en Ormuz afecta directamente al suministro energético europeo y a los seguros marítimos; Europa no tiene allí una presencia propia de medidas contra minas bajo bandera común.
 
 ## El canal discreto de Finlandia y Noruega con Putin sobre el Báltico
 

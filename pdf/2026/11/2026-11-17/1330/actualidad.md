@@ -1,9 +1,5 @@
 # World — 17 November 2026
 
-- **Section:** World / Actualidad
-- **Window covered:** new items since the 07:30 edition, about 05:45 to 11:55 on 17 November 2026, Europe/Madrid.
-- **Compiled from:** the CEAFE World section's monitoring of the Estados Def-AE / OOII and EU lists, the shared logs and @F_CEAFE posts (the section's written brief was not ready for this edition).
-
 ## EU defence ministers approve the 2026 defence review: "cooperate earlier", from the planning stage
 
 **EU defence ministers met in Brussels on 17 November at the Foreign Affairs Council (Defence) and the European Defence Agency (EDA) Steering Board.**
@@ -12,11 +8,9 @@ According to the EDA, ministers approved the 2026 Coordinated Annual Review on D
 
 If Europe wants to sit as an equal, it has to pool what is today fragmented.
 
-**Why it matters for Europe.** The CARD diagnosis repeats what CEAFE has long argued: fragmented national planning is the root of Europe's capability gaps. At the same time, the German contribution goes through PURL, the NATO mechanism that pays for US-made weapons for Ukraine, so European money keeps feeding the US industrial base. An EDA budget of €78 million is tiny next to national defence budgets.
+The CARD diagnosis repeats what CEAFE has long argued: fragmented national planning is the root of Europe's capability gaps. At the same time, the German contribution goes through PURL, the NATO mechanism that pays for US-made weapons for Ukraine, so European money keeps feeding the US industrial base. An EDA budget of €78 million is tiny next to national defence budgets.
 
-**What to watch.** Whether the eight CARD opportunities turn into funded joint programmes, and how much of Europe's Ukraine aid keeps flowing to US suppliers rather than European ones.
-
-**Sources**
+Whether the eight CARD opportunities turn into funded joint programmes, and how much of Europe's Ukraine aid keeps flowing to US suppliers rather than European ones.
 
 - [EDA on X](https://x.com/i/status/2122629800036868518)
 - [EDA on X (security of supply, 2027 budget)](https://x.com/i/status/2122629803299819897)
@@ -34,11 +28,9 @@ If Europe wants to sit as an equal, it has to pool what is today fragmented.
 
 ASEAN published a leaders' statement on critical minerals, which stresses the region's "significant critical mineral endowment" and its growing role as a producer, refiner and consumer of minerals. Russia's foreign minister Sergey Lavrov also attended the East Asia Summit and gave a press conference afterwards. Japan's foreign minister Motegi briefed on the Japan–India "2+2" meeting and the Quad leaders' meeting. The 07:30 edition covered the ASEAN–UN summit and Trump's arrival.
 
-**Why it matters for Europe.** Southeast Asia's minerals are a key prize in the US-led critical-minerals coalitions, and the Quad is one of the US-led blocs that group allies under Washington's leadership. Europe is not at the table in Manila. Its own access to these minerals depends on bilateral deals such as France–Malaysia rather than on a single EU voice.
+Southeast Asia's minerals are a key prize in the US-led critical-minerals coalitions, and the Quad is one of the US-led blocs that group allies under Washington's leadership. Europe is not at the table in Manila. Its own access to these minerals depends on bilateral deals such as France–Malaysia rather than on a single EU voice.
 
-**What to watch.** The text of the Quad leaders' statement, and whether ASEAN's minerals statement favours any one bloc or keeps the region open to all partners.
-
-**Sources**
+The text of the Quad leaders' statement, and whether ASEAN's minerals statement favours any one bloc or keeps the region open to all partners.
 
 - [ASEAN on the East Asia Summit](https://x.com/i/status/2122629556003893646)
 - [ASEAN statement on critical minerals](https://x.com/i/status/2122634690246930517)
@@ -53,11 +45,9 @@ ASEAN published a leaders' statement on critical minerals, which stresses the re
 
 According to Bloomberg, Mexican President Claudia Sheinbaum also reached out to Xi during a meeting in Shenzhen, seeking to overcome a recent trade spat. These meetings follow the Carney–Xi meeting covered in the 07:30 edition: Canada, Mexico and Vietnam, all deeply tied to the US economy, are each negotiating their own terms with Beijing.
 
-**Why it matters for Europe.** While US neighbours and partners rebalance their ties with China, the EU is absent from APEC and has no comparable channel at this summit. CEAFE's view is that Europeans should cooperate with all global actors on their own terms, and do it as a bloc.
+While US neighbours and partners rebalance their ties with China, the EU is absent from APEC and has no comparable channel at this summit. Europeans should cooperate with all global actors on their own terms, and do it as a bloc.
 
-**What to watch.** Any tariff or investment announcements from the Sheinbaum–Xi meeting, and the APEC leaders' meeting later this week.
-
-**Sources**
+Any tariff or investment announcements from the Sheinbaum–Xi meeting, and the APEC leaders' meeting later this week.
 
 - [Vietnam Government Portal on X](https://x.com/i/status/2122611146217914616)
 - [Vietnam Government Portal: To Lam–Xi summit](https://en.baochinhphu.vn/to-lam-holds-summit-meeting-with-xi-jinping-ahead-of-33rd-apec-economic-leaders-week-11126111714454026.htm)
@@ -72,11 +62,9 @@ According to Bloomberg, Mexican President Claudia Sheinbaum also reached out to 
 
 "We will not be bystanders in the destruction of the two-state solution," the post says. Separately, Al Jazeera reported that Israeli settlers opened fire in the village of al-Duyuk near Jericho, killing a woman.
 
-**Why it matters for Europe.** London acts on its own, outside the EU, while the Twenty-Seven remain divided on measures against settlement expansion. Each European capital acting alone carries less weight than a common EU position would.
+London acts on its own, outside the EU, while the Twenty-Seven remain divided on measures against settlement expansion. Each European capital acting alone carries less weight than a common EU position would.
 
-**What to watch.** The names on the UK list, and whether EU member states follow with national or EU-level measures.
-
-**Sources**
+The names on the UK list, and whether EU member states follow with national or EU-level measures.
 
 - [FCDO on X (Ed Miliband)](https://x.com/i/status/2122640076467249554)
 - [Al Jazeera on X (al-Duyuk)](https://x.com/i/status/2122542745948508263)

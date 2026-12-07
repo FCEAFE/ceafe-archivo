@@ -331,6 +331,65 @@ figcaption {
   }
 }
 
+
+/* Extra clearance for the stamped steel bar is reserved on the last page only,
+   via .steel-footer-spacer. Base @page bottom margin stays 14 mm. */
+@media print {
+  .steel-footer { display: none !important; }
+  .steel-footer-spacer {
+    display: block;
+    height: 10mm;
+  }
+}
+.steel-footer {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 8mm;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+.steel-footer .steel-bar {
+  width: 148mm;
+  max-width: 100%;
+  height: 6.8mm;
+  box-sizing: border-box;
+  border-radius: 1.6mm;
+  background: linear-gradient(to right, #6d6661 0%, #6b6a6c 45%, #848389 100%);
+  box-shadow: inset 0 0.35mm 0.6mm rgba(255,255,255,0.20),
+              inset 0 -0.3mm 0.5mm rgba(0,0,0,0.22);
+  color: #e4e4e4;
+  font-family: "Source Sans Pro", "Calibri", Arial, sans-serif;
+  font-size: 8.5pt;
+  line-height: 6.8mm;
+  letter-spacing: 0.01em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4mm;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.steel-footer .steel-bar .steel-copy {
+  margin-left: auto;
+}
+.steel-footer .steel-bar a {
+  color: #e4e4e4;
+  text-decoration: none;
+}
+@media screen {
+  .steel-footer {
+    position: relative;
+    bottom: auto;
+    margin: 12mm auto 4mm;
+  }
+  .steel-footer-spacer { display: none; }
+}
+
   </style>
 </head>
 <body>
@@ -342,18 +401,17 @@ figcaption {
       <hr class="masthead-rule" />
     </header>
     <article>
-<ul>
-<li><strong>Section:</strong> World / Actualidad</li>
-<li><strong>Window covered:</strong> 15 November 2026, 15:00 Europe/Madrid (14:00 UTC) to 16 November 2026, about 05:10 Europe/Madrid (the end of the previous brief to this run).</li>
-<li><strong>Compiled from:</strong> the CEAFE World section brief, the shared logs and @F_CEAFE posts.</li>
-</ul>
+<!-- ceafe-meta
+section: World / Actualidad
+window covered: 15 November 2026, 15:00 Europe/Madrid (14:00 UTC) to 16 November 2026, about 05:10 Europe/Madrid (the end of the previous brief to this run).
+compiled from: the CEAFE World section brief, the shared logs and @F_CEAFE posts.
+-->
 <h2 id="s1">Ukraine peace talks: Europe&rsquo;s &ldquo;E5 + EU&rdquo; team takes shape as Russia tests whether it gets a seat</h2>
 <p><strong>European leaders meeting in Dublin on 13 November named Europe&rsquo;s team for any Russia–Ukraine talks.</strong></p>
 <p>It is made up of the E5 of the Coalition of the Willing (France, Germany, Italy, Poland and the UK, at national-security-adviser level) plus the European Commission and the European Council, &ldquo;in full coordination with NATO&rdquo; (António Costa, as reported by Agence Europe, Euronews and Kyiv Independent). On the evening of 15 November Ursula von der Leyen said she had discussed the peace talks with Finland&rsquo;s President Alexander Stubb, and that &ldquo;Europe will closely engage in this process through the E5 + EU format&rdquo;, while keeping &ldquo;maximum support for Ukraine and maximum pressure on Russia&rdquo;. Former Commissioner Thierry Breton objected that leaders had named &ldquo;7 representatives&rdquo; for the talks &ldquo;in place of the one provided for by the treaties&rdquo;. A Reuters podcast post says Zelenskyy has stated that US negotiators floated the idea of Kyiv ceding Donbas in return for NATO membership. UK Defence Secretary Wes Streeting answered that &ldquo;Russia is in no position to dictate policy&rdquo; (Sky News) and said Britain&rsquo;s nuclear deterrent is &ldquo;not up for negotiation&rdquo; as HMS Vengeance came home from what the Daily Mail called a record-length patrol. EU foreign ministers meet in Brussels today (16 Nov) with Ukrainian FM Andrii Sybiha. According to Ireland&rsquo;s foreign ministry, the meeting will adopt 113 new sanctions listings.</p>
-<p><strong>Russia&rsquo;s side:</strong> TASS reported von der Leyen&rsquo;s statement as &ldquo;European countries are seeking a role&rdquo; in the talks. It also gave space to a US op-ed (The American Conservative) arguing that &ldquo;Russia has, in fact, won&rdquo;. The Kremlin had earlier said it first wanted to understand Europe&rsquo;s &ldquo;real intentions&rdquo; (AFP, quoted by Kyiv Post). @F_CEAFE reposted a post mocking the line &ldquo;Russia must have no seat at the table&rdquo; as &ldquo;European diplomacy in the age of incompetent warmongers&rdquo; (a quote of Estonian MP @markomihkelson).</p>
-<p><strong>Why it matters for Europe.</strong> Europe is finally at the table, but as an ad hoc group of five capitals (one of them, the UK, outside the EU) plus two institutions, with the High Representative left out. Breton&rsquo;s point is CEAFE&rsquo;s: the treaties already provide a single EU voice. A continent of 27 split into national envoys is easier to divide, and harder for Washington or Moscow to take seriously. Streeting&rsquo;s &ldquo;not up for negotiation&rdquo; deterrent rests on US-supplied Trident II D5 missiles, a reminder that Europe&rsquo;s ultimate security guarantee is still not fully sovereign.</p>
-<p><strong>What to watch.</strong> FAC conclusions and the 113 listings today; whether Moscow accepts European negotiators; the 26–27 Nov summit on Ukraine financing and frozen Russian assets (Belgium&rsquo;s position).</p>
-<p><strong>Sources</strong></p>
+<p>TASS reported von der Leyen&rsquo;s statement as &ldquo;European countries are seeking a role&rdquo; in the talks. It also gave space to a US op-ed (The American Conservative) arguing that &ldquo;Russia has, in fact, won&rdquo;. The Kremlin had earlier said it first wanted to understand Europe&rsquo;s &ldquo;real intentions&rdquo; (AFP, quoted by Kyiv Post). @F_CEAFE reposted a post mocking the line &ldquo;Russia must have no seat at the table&rdquo; as &ldquo;European diplomacy in the age of incompetent warmongers&rdquo; (a quote of Estonian MP @markomihkelson).</p>
+<p>Europe is finally at the table, but as an ad hoc group of five capitals (one of them, the UK, outside the EU) plus two institutions, with the High Representative left out. Breton&rsquo;s point is CEAFE&rsquo;s: the treaties already provide a single EU voice. A continent of 27 split into national envoys is easier to divide, and harder for Washington or Moscow to take seriously. Streeting&rsquo;s &ldquo;not up for negotiation&rdquo; deterrent rests on US-supplied Trident II D5 missiles, a reminder that Europe&rsquo;s ultimate security guarantee is still not fully sovereign.</p>
+<p>FAC conclusions and the 113 listings today; whether Moscow accepts European negotiators; the 26–27 Nov summit on Ukraine financing and frozen Russian assets (Belgium&rsquo;s position).</p>
 <ul>
 <li><a href="https://x.com/i/status/2122077019080970406">von der Leye</a></li>
 <li><a href="https://x.com/i/status/2122059338764386690">Breto</a></li>
@@ -374,9 +432,8 @@ figcaption {
 <h2 id="s2">Xi to host Putin and Trump in Shenzhen on 19 November, with Europe absent</h2>
 <p><strong>China&rsquo;s foreign ministry announced that President Xi Jinping will hold a &ldquo;China-Russia-U.S.</strong></p>
 <p>Summit&rdquo; with Vladimir Putin and Donald Trump in Shenzhen on 19 November, alongside the APEC Economic Leaders&rsquo; Meeting (18–19 Nov). Kremlin spokesman Dmitry Peskov confirmed it to TASS. Xinhua and Global Times (Chinese state media) frame APEC around &ldquo;openness, innovation, and cooperation&rdquo;. Reuters says Ukraine, trade and AI will hang over the meeting. Bloomberg says Trump arrives &ldquo;politically weakened at home, yet perhaps even more eager to flex his power abroad&rdquo;. @F_CEAFE reposted the Chinese MFA announcement. Canada&rsquo;s Mark Carney will meet Xi on Tuesday and said Canada &ldquo;has other partners for auto manufacturing&rdquo; if Washington does not want an integrated North American supply chain (Bloomberg).</p>
-<p><strong>Why it matters for Europe.</strong> The three powers whose choices decide the war in Ukraine, global trade rules and AI will meet without any European present, just days after the EU finally named its negotiating team. The lesson for CEAFE: only a Union that acts as one actor, with its own defence, technology and trade weight, gets invited to tables like this. Canada&rsquo;s open hedging with China is the kind of collective leverage the EU rarely uses with Washington.</p>
-<p><strong>What to watch.</strong> whether Ukraine terms are discussed over Europe&rsquo;s head; any US–China trade or export-control deal (chips, rare earths) that EU firms would then have to follow.</p>
-<p><strong>Sources</strong></p>
+<p>The three powers whose choices decide the war in Ukraine, global trade rules and AI will meet without any European present, just days after the EU finally named its negotiating team. The lesson for CEAFE: only a Union that acts as one actor, with its own defence, technology and trade weight, gets invited to tables like this. Canada&rsquo;s open hedging with China is the kind of collective leverage the EU rarely uses with Washington.</p>
+<p>Whether Ukraine terms are discussed over Europe&rsquo;s head; any US–China trade or export-control deal (chips, rare earths) that EU firms would then have to follow.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122138273137275282">MFA Chi</a></li>
 <li><a href="https://x.com/i/status/2122041706187313357">Peskov via Russian Embassy USA, reposted by Russian MFA</a></li>
@@ -390,9 +447,8 @@ figcaption {
 <h2 id="s3">Gaza: Australia, Canada, Italy and the UK say 150,000 tents are held at the border</h2>
 <p><strong>On 15 November the foreign ministers of Australia, Canada, Italy and the UK urged Israel&rsquo;s government to &ldquo;stop the delays now and allow immediate, rapid and unimpeded humanitarian access throughout Gaza&rdquo;.</strong></p>
 <p>They said &ldquo;150,000 tents and other vital supplies are being held at the border&rdquo; as winter floods hit, asked for dual-use items for early recovery to be let in, and called on all parties to implement the Comprehensive Plan for Gaza. The EU issued its own statement on 14 November urging Israel to reopen all crossings (Al Jazeera). Ireland&rsquo;s Helen McEntee will press the FAC today to &ldquo;intensify pressure&rdquo; on Israel. Haaretz reports that Israel&rsquo;s own figures show aid deliveries fell far short of its commitments. Israel&rsquo;s MFA amplified an Israeli diplomat&rsquo;s UN speech calling UNRWA &ldquo;the arsonist&rdquo; and criticised the Palestinian Authority. Inside Israel, Haaretz reports coalition talks between Netanyahu&rsquo;s camp and Gadi Eisenkot&rsquo;s bloc. @F_CEAFE reposted Eisenkot&rsquo;s post calling Netanyahu&rsquo;s conduct a direct threat to Israeli democracy.</p>
-<p><strong>Why it matters for Europe.</strong> Italy is the only EU member among the four signatories. The EU again speaks through separate national statements and a Council text, not one policy with consequences. Europe is Israel&rsquo;s first trading partner, so its leverage is real but unused.</p>
-<p><strong>What to watch.</strong> FAC language on Israel; whether crossings open; Israeli coalition outcome.</p>
-<p><strong>Sources</strong></p>
+<p>Italy is the only EU member among the four signatories. The EU again speaks through separate national statements and a Council text, not one policy with consequences. Europe is Israel&rsquo;s first trading partner, so its leverage is real but unused.</p>
+<p>FAC language on Israel; whether crossings open; Israeli coalition outcome.</p>
 <ul>
 <li><a href="https://www.gov.uk/government/news/joint-foreign-ministers-statement-on-gaza--2">gov.uk</a></li>
 <li><a href="https://www.canada.ca/en/global-affairs/news/2026/11/joint-foreign-ministers-statement-on-gaza.html">canada.ca</a></li>
@@ -407,9 +463,8 @@ figcaption {
 <h2 id="s4">Rubio: &ldquo;Stop quoting laws to men with swords&rdquo;, and the ICC drops US troops from its Afghanistan probe</h2>
 <p><strong>In a keynote at the Federalist Society on 13 November, Secretary of State Marco Rubio said that &ldquo;for this global elite, international law is not a neutral body of rules… it is an instrument&rdquo;.</strong></p>
 <p>He defended the US sanctions on the International Criminal Court and warned that if the court tries to enforce &ldquo;paper decrees&rdquo; on Americans, the answer will be Pompey&rsquo;s: &ldquo;Stop quoting laws to men with swords&rdquo; (transcript, Reuters, AFP). The State Department&rsquo;s X account then amplified friendly coverage from Breitbart, Daily Caller and American Greatness. Iran&rsquo;s FM Abbas Araghchi replied that the Roman general behind that phrase died &ldquo;beheaded after fleeing the battlefield&rdquo;. Separately, ICC judges are closing the parts of the Afghanistan investigation that could have looked at US troops, to focus only on the Taliban (Defense News). Reuters says the US sanctions on the ICC take effect in April unless the court&rsquo;s supporters reach an agreement with Washington.</p>
-<p><strong>Why it matters for Europe.</strong> The ICC sits in The Hague and is funded mainly by European states. Washington&rsquo;s message is that law binds others, not the US, while it asks Europe to follow its sanctions on third countries. This is the double standard CEAFE highlights. Europe has a legal tool (the EU Blocking Statute) and the economic weight to protect institutions it hosts; whether it uses them before April is a test of strategic autonomy.</p>
-<p><strong>What to watch.</strong> EU/Dutch response to the April sanctions deadline.</p>
-<p><strong>Sources</strong></p>
+<p>The ICC sits in The Hague and is funded mainly by European states. Washington&rsquo;s message is that law binds others, not the US, while it asks Europe to follow its sanctions on third countries. This is the double standard CEAFE highlights. Europe has a legal tool (the EU Blocking Statute) and the economic weight to protect institutions it hosts; whether it uses them before April is a test of strategic autonomy.</p>
+<p>EU/Dutch response to the April sanctions deadline.</p>
 <ul>
 <li><a href="https://singjupost.com/transcript-secretary-rubios-keynote-remarks-at-the-federalist-society-national-lawyers-convention/">singjupost.com</a></li>
 <li><a href="https://www.reuters.com/3fec1b0a85a0/world/us/rubio-assails-international-court-speech-conservative-legal-group-2026-11-14/">Reuters pages often return 401 to automated reads; snippet via search</a></li>
@@ -424,8 +479,7 @@ figcaption {
 <h2 id="s5">Asia: ASEAN and China fail to close the South China Sea code, Canada concludes an FTA with ASEAN</h2>
 <p><strong>At the 49th ASEAN Summit in Manila, ASEAN and China failed to conclude the South China Sea code of conduct despite tentative agreement on about 80% of the draft.</strong></p>
 <p>The Philippine FM Theresa Lazaro said key issues remain, including whether the code is legally binding (Al Jazeera). The 29th ASEAN–China Summit was held with Premier Li Qiang. Canada announced the substantial conclusion of a free trade agreement with ASEAN, a market of &ldquo;nearly 700 million people&rdquo; (Carney). Bloomberg says leaders came to Manila seeking trade links &ldquo;as a hedge against the rising US protectionism&rdquo;. Taiwan&rsquo;s defence ministry reported 4 PLA aircraft sorties, 7 PLAN vessels and 3 official ships around Taiwan; all 4 sorties crossed the median line. Hundreds of protesters against the Middle East conflict and Trump&rsquo;s expected visit clashed with police in Manila (Reuters).</p>
-<p><strong>Why it matters for Europe.</strong> Middle powers (Canada, ASEAN, India) are diversifying away from US trade pressure. The EU, the world&rsquo;s largest trading bloc, should be leading this, not following.</p>
-<p><strong>Sources</strong></p>
+<p>Middle powers (Canada, ASEAN, India) are diversifying away from US trade pressure. The EU, the world&rsquo;s largest trading bloc, should be leading this, not following.</p>
 <ul>
 <li><a href="https://x.com/i/status/2122177891148697612">Al Jazeer</a></li>
 <li><a href="https://x.com/i/status/2122173674912633218">ASEAN</a></li>
@@ -446,5 +500,6 @@ figcaption {
 <p>CEAFE daily briefing — World. Centro de Estudios y Análisis sobre el Futuro de Europa · <a href="https://ceafe.eu">ceafe.eu</a></p>
     </footer>
   </div>
+<div class="steel-footer-spacer" aria-hidden="true"></div><div class="steel-footer" aria-label="CEAFE"><div class="steel-bar"><a href="mailto:info@ceafe.eu">info@ceafe.eu</a><span class="steel-copy">© 2026 CEAFE</span></div></div>
 </body>
 </html>

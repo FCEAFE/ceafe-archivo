@@ -1,22 +1,17 @@
 # Conflicts / Conflictos — 30 November 2026, 08:30 edition
 
-- **Section:** Conflicts / Conflictos
-- **Window covered:** from about 19:15 on Sunday 29 November to about 07:00 on Monday 30 November, Europe/Madrid: everything new since the 20:30 edition.
-- **Compiled from:** the CEAFE section briefs, the posts and reposts of @F_CEAFE and the CEAFE X archive.
-
 ## Update: Hormuz: US destroys an Iranian mine-laying drone boat; IRGC says three tankers on fire
 
 US Central Command said that on 29 November American forces watched the IRGC launch an unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, and that "a U.S. military aircraft launched a precision munition that destroyed the vessel before any sea mines were laid." Earlier the IRGC Navy said a third oil tanker had struck a mine off Ghanam Island, causing an explosion and fire (Anadolu); Al Jazeera reports IRGC claims that three more ships hit mines. Foreign Minister Abbas Araghchi said there is "no new development" in the indirect talks with Washington. Tehran's two-day proposal, to reopen the Strait within 48 hours if the US lifts its naval blockade and sanctions and then start negotiations, "remains on the table". Iran's top security official warned that Iran would cause the "greatest economic crisis of the century" if Trump restarts the war (CNN). Trump, for his part, re-posted on Truth Social a claim that Iran's currency has fallen to 3 million rials per dollar: "The blockade and sanctions imposed by President Trump are working!!!"
 
-**Context:** the 20:30 edition reported that Iran's army was weighing "military options" to break the blockade. Separately, the Pentagon said it has "no record" of a CENTCOM report on Iran using Starlink against US forces, and SpaceX rejected the Washington Post story. Asked about it, Trump said it was "possible".
+The 20:30 edition reported that Iran's army was weighing "military options" to break the blockade. Separately, the Pentagon said it has "no record" of a CENTCOM report on Iran using Starlink against US forces, and SpaceX rejected the Washington Post story. Asked about it, Trump said it was "possible".
 
-**Why it matters for Europe:** a mined Hormuz hits Europe's energy prices and shipping directly, yet the blockade, the talks and the military response are all run between Washington and Tehran. No EU actor has a role, even though the EU is one of the main economies exposed.
+A mined Hormuz hits Europe's energy prices and shipping directly, yet the blockade, the talks and the military response are all run between Washington and Tehran. No EU actor has a role, even though the EU is one of the main economies exposed.
 
-**What to watch:** more mine strikes or US strikes; any US reply to the 48-hour offer; the effect on oil and LNG prices this week.
+More mine strikes or US strikes; any US reply to the 48-hour offer; the effect on oil and LNG prices this week.
 
-**Sources:** CENTCOM https://x.com/i/status/2127225056077988254 ; Anadolu https://x.com/i/status/2127135990619750838 , https://x.com/i/status/2127281508243152943 , https://www.aa.com.tr/en/middle-east/iran-s-foreign-minister-says-no-new-developments-in-us-talks-iranian-proposal-still-on-table/4142281 ; Al Jazeera live https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit ; CNN https://x.com/i/status/2127273931878900153 ; Pentagon on Starlink (Anadolu) https://x.com/i/status/2127107828716556301 ; SCMP https://x.com/i/status/2127108606445121585 ; Trump on Truth Social https://truthsocial.com/@realDonaldTrump/117701811795631185
+CENTCOM https://x.com/i/status/2127225056077988254; Anadolu https://x.com/i/status/2127135990619750838, https://x.com/i/status/2127281508243152943, https://www.aa.com.tr/en/middle-east/iran-s-foreign-minister-says-no-new-developments-in-us-talks-iranian-proposal-still-on-table/4142281; Al Jazeera live https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit; CNN https://x.com/i/status/2127273931878900153; Pentagon on Starlink (Anadolu) https://x.com/i/status/2127107828716556301; SCMP https://x.com/i/status/2127108606445121585; Trump on Truth Social https://truthsocial.com/@realDonaldTrump/117701811795631185
 
-**Also:**
 - CENTCOM released footage of the strike on the IRGC unmanned surface vessel on 29 November (https://x.com/i/status/2127225056077988254; Al Jazeera https://x.com/i/status/2127255281734459450). The previous edition reported an IRGC claim of two tankers hitting mines; the IRGC Navy now speaks of three tankers on fire (claim) (https://x.com/i/status/2127148994417565824).
 - Economic pressure: the Iranian rial passed 3 million to the US dollar, per @IranObserver0 (https://x.com/i/status/2127125155495424389); US Treasury Secretary Scott Bessent said the rial “tells the story of a regime that has squandered its country’s economic potential” (via @Osint613 https://x.com/i/status/2127224884677763113; not checked against the Treasury original).
 - Iran's parliament reportedly approved intelligence reforms ordered by Supreme Leader Mojtaba Khamenei (repost of @dana916 https://x.com/i/status/2127099445632504136; unverified).

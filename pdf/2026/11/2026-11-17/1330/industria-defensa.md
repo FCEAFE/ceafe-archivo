@@ -1,9 +1,5 @@
 # Defence Industry — 17 November 2026
 
-- **Section:** Defence Industry / Industria de Defensa
-- **Window covered:** new items since the 07:30 edition, about 05:45 to 11:55 on 17 November 2026, Europe/Madrid.
-- **Compiled from:** the European, US and RoW Defense Industry lists already collected by the section bot this morning, the shared logs and @F_CEAFE posts (the section's written brief was not ready for this edition).
-
 ## ICEYE bids €2.05bn for Avio S.p.A., the Vega rocket maker, to build a European space champion
 
 **Finland's ICEYE, a satellite builder and operator, launched on 17 November an all-cash tender offer for all the shares of Avio S.p.A., the Italian launcher company based in Colleferro that builds the Vega rocket.**
@@ -14,11 +10,9 @@ Avio S.p.A. is not Avio Aero, the aero-engine maker owned by GE Aerospace. Accor
 
 Acting together is not a political ornament: it is the only way to reach a scale that others already have.
 
-**Why it matters for Europe.** This is an intra-European takeover in a strategic sector, of the kind CEAFE supports: a satellite company and a launcher maker joined under European ownership, at a time when Europe's launch capacity is far behind that of the United States. The fact that clearances are reported to involve Washington shows how far US rules reach into European deals.
+This is an intra-European takeover in a strategic sector, of the kind CEAFE supports: a satellite company and a launcher maker joined under European ownership, at a time when Europe's launch capacity is far behind that of the United States. The fact that clearances are reported to involve Washington shows how far US rules reach into European deals.
 
-**What to watch.** The Avio board's response, the Italian government's position under its golden-power rules, and the reaction of Avio's main shareholders.
-
-**Sources**
+The Avio board's response, the Italian government's position under its golden-power rules, and the reaction of Avio's main shareholders.
 
 - [ICEYE on X](https://x.com/i/status/2122578032825372934)
 - [Rafal Modrzewski on X](https://x.com/i/status/2122593217648771216)
@@ -33,11 +27,9 @@ Acting together is not a political ornament: it is the only way to reach a scale
 
 Elbit also reported GAAP net earnings per share of $3.70 and non-GAAP EPS of $4.36, and said EPS grew by more than 30%.
 
-**Why it matters for Europe.** European governments are among the buyers of Israeli systems; the 07:30 edition reported that Prague is looking at Israel's Arrow 3 and Barak. Every such purchase is money that does not go to the European defence industrial base.
+European governments are among the buyers of Israeli systems; the 07:30 edition reported that Prague is looking at Israel's Arrow 3 and Barak. Every such purchase is money that does not go to the European defence industrial base.
 
-**What to watch.** How much of Elbit's backlog comes from European customers, which the company breaks down in its quarterly report.
-
-**Sources**
+How much of Elbit's backlog comes from European customers, which the company breaks down in its quarterly report.
 
 - [Elbit Systems on X](https://x.com/i/status/2122584225605943500)
 
@@ -49,11 +41,9 @@ Elbit also reported GAAP net earnings per share of $3.70 and non-GAAP EPS of $4.
 
 ITAR is the US regulation on the export of defence articles; equipment that contains US-controlled parts needs Washington's approval before it can be re-exported. The companies say IRRIS was developed jointly by their teams.
 
-**Why it matters for Europe.** "ITAR-free" means that the US cannot block the export of systems tested with it. It is a small but concrete example of European technological sovereignty.
+"ITAR-free" means that the US cannot block the export of systems tested with it. It is a small but concrete example of European technological sovereignty.
 
-**What to watch.** Whether IRRIS is offered to other European missile and sensor makers.
-
-**Sources**
+Whether IRRIS is offered to other European missile and sensor makers.
 
 - [MBDA on X](https://x.com/i/status/2122607130955927772)
 
